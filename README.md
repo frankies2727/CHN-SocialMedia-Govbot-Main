@@ -562,6 +562,8 @@ Persisting a refreshed token means updating the `THREADS_ACCESS_TOKEN` repo secr
 
 Issues and PRs welcome — new topics, better keyword models, additional state deep-link builders, and prompt improvements are all great contributions. To propose a new topic, open a PR adding `topics/<name>/config.yml` and run `sync_topic_choices.py`. Use the `samples/` records and `DRY_RUN=1` to validate filtering and summaries before publishing.
 
+**Something hard to use?** [ACCESSIBILITY.md](ACCESSIBILITY.md) says what the posts do for accessibility, what they don't yet, and how to report a barrier: email chn.govbot@gmail.com or use the "Accessibility barrier" issue form.
+
 ## Credits & license
 
 - Legislative data: [chihacknight/govbot](https://github.com/chihacknight/govbot) (Chi Hack Night).
