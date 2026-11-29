@@ -9,7 +9,7 @@ Every post should make sense to someone who can't see its picture. Our [dashboar
 ## What the posts do today
 
 - **Text first:** on Bluesky, X and Threads every post is text, a plain-English summary of the bill, with a link to its official page.
-- **Instagram images carry alt text:** each bill card is described for screen readers as "<topic> bill <number> in <state>: <summary>".
+- **Instagram images carry alt text:** each bill card, daily and in the weekly digest, is described for screen readers as "<topic> bill <number> in <state>: <summary>", and the digest's cover lists every bill in it.
 - **Plain language:** summaries are written in plain English, avoiding legislative shorthand where possible.
 - **Readable hashtags:** multi-word hashtags keep a capital letter at the start of each word (#NewYork, #ReproductiveRights), so screen readers say them as words.
 
@@ -19,8 +19,7 @@ We publish through each platform's own tools, so how a post reads also depends o
 
 ## Known limitations
 
-- **The weekly Instagram digest's slides have no alt text yet.** Every bill on them is also listed as text in the digest's caption.
-- **If Instagram rejects a card's alt text, the post goes out without it,** so the bill still gets posted. The caption carries the same summary.
+- **If Instagram rejects a card's alt text, the post goes out without it,** so the bill still gets posted. The caption carries the same summary, and the weekly digest's caption lists every bill.
 - **Summaries are written by an AI model** and can miss detail. Every post links the bill's official page.
 - **Linked official pages aren't ours.** Legislatures' bill pages and PDFs belong to them, and some aren't accessible.
 

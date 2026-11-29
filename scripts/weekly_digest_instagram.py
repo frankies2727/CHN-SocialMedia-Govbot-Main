@@ -41,6 +41,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import time
 from collections import Counter
@@ -85,6 +86,8 @@ from post_to_instagram import (
     _internal_error_subcode,
     _log_stage,
     _repo_slug,
+    IG_ALT_TEXT_MAX,
+    alt_text_for,
     card_text,
     post_to_instagram,
     raw_url_for,
@@ -206,6 +209,8 @@ def _prepare_item(b: dict) -> dict:
             "bill": b, "topic": topic, "topic_name": b["_topic_name"],
             "headline": headline, "display": display, "url": url,
             "card_path": card_path,
+            # Screen-reader text for the slide, as the daily post gives its card.
+            "alt_text": alt_text_for(b, card_text(b)),
         }
     card_path = _to_jpeg(render_card(
         b,
@@ -222,6 +227,7 @@ def _prepare_item(b: dict) -> dict:
         "bill": b, "topic": topic, "topic_name": b["_topic_name"],
         "headline": headline, "display": display, "url": url,
         "card_path": card_path,
+        "alt_text": alt_text_for(b, headline),
     }
 
 
@@ -291,6 +297,11 @@ def _issue_no(today: datetime) -> int:
     return today.isocalendar()[1]
 
 
+def _alt_title() -> str:
+    """The digest's title for alt text, without its leading emoji (a screen reader would read it out)."""
+    return re.sub(r"^\W+", "", DIGEST_TITLE).strip()
+
+
 def render_cover(items: list[dict], today: datetime, window_days: int,
                  landscape: bool) -> dict:
     """Render the carousel's intro slide (title, the kind of bills, date range)
@@ -299,6 +310,13 @@ def render_cover(items: list[dict], today: datetime, window_days: int,
     (significance) order."""
     topics = list(dict.fromkeys(it["topic"].display_name for it in items))
     including = " · ".join(topics)
+    # The cover's screen-reader text: what it says, then every bill it lists.
+    listed = "; ".join(
+        f"{it['topic'].display_name} bill {display_identifier(it['bill']['state'], it['bill']['identifier'])} in "
+        f"{STATE_FULL_NAME.get((it['bill']['state'] or '').upper(), it['bill']['state'] or '')}"
+        for it in items)
+    alt = (f"{_alt_title()}, {_date_range_label(today, window_days, landscape)}: "
+           f"{len(items)} bill{'s' if len(items) != 1 else ''} this week. {listed}.")[:IG_ALT_TEXT_MAX]
     n_states = len({(it["bill"]["state"] or "?") for it in items})
     coverage = (f"{len(topics)} topic{'s' if len(topics) != 1 else ''} · "
                 f"{n_states} state{'s' if n_states != 1 else ''}")
@@ -314,7 +332,7 @@ def render_cover(items: list[dict], today: datetime, window_days: int,
         path = render_weekly_cover(
             entries, date_label=_date_range_label(today, window_days, landscape),
             issue_no=_issue_no(today), out_path=DIGEST_COVER_DIR / "cover.jpg")
-        return {"card_path": path, "topic_name": "cover",
+        return {"card_path": path, "topic_name": "cover", "alt_text": alt,
                 "bill": {"state": "", "identifier": "(cover)"}}
     path = _to_jpeg(render_cover_card(
         title=COVER_TITLE,
@@ -325,7 +343,7 @@ def render_cover(items: list[dict], today: datetime, window_days: int,
         mode=CARD_MODE,
         out_path=DIGEST_COVER_DIR / f"cover-{CARD_MODE}.png",
     ))
-    return {"card_path": path, "topic_name": "cover",
+    return {"card_path": path, "topic_name": "cover", "alt_text": alt,
             "bill": {"state": "", "identifier": "(cover)"}}
 
 
@@ -410,24 +428,30 @@ def publish_digest_cards(paths: list[Path]) -> str | None:
 # Carousel publish (child containers -> parent CAROUSEL -> publish)
 # ---------------------------------------------------------------------------
 
-def _create_carousel_item(image_url: str) -> str | None:
+def _create_carousel_item(image_url: str, alt_text: str = "") -> str | None:
+    """One carousel slide. Its alt text is what a screen reader says for the
+    slide; if Instagram rejects the alt text, the slide is made without it (the
+    caption lists every bill), the same fallback as the daily poster."""
+    data = {
+        "image_url": image_url,
+        "is_carousel_item": "true",
+        "access_token": INSTAGRAM_ACCESS_TOKEN,
+    }
+    if alt_text:
+        data["alt_text"] = alt_text[:IG_ALT_TEXT_MAX]
     try:
-        resp = requests.post(
-            f"{IG_API}/{INSTAGRAM_USER_ID}/media",
-            data={
-                "image_url": image_url,
-                "is_carousel_item": "true",
-                "access_token": INSTAGRAM_ACCESS_TOKEN,
-            },
-            timeout=IG_TIMEOUT,
-        )
+        resp = requests.post(f"{IG_API}/{INSTAGRAM_USER_ID}/media", data=data, timeout=IG_TIMEOUT)
         resp.raise_for_status()
         return resp.json().get("id")
     except Exception as e:
-        stop_if_token_rejected(getattr(e, "response", None), "INSTAGRAM_ACCESS_TOKEN")
+        resp = getattr(e, "response", None)
+        stop_if_token_rejected(resp, "INSTAGRAM_ACCESS_TOKEN")
         print(f" ! carousel item creation failed: {e}", file=sys.stderr)
-        if getattr(e, "response", None) is not None:
-            print(f"   Response body: {e.response.text}", file=sys.stderr)
+        if resp is not None:
+            print(f"   Response body: {resp.text}", file=sys.stderr)
+            if alt_text and resp.status_code == 400 and "alt_text" in resp.text:
+                print("   retrying without alt_text.", file=sys.stderr)
+                return _create_carousel_item(image_url)
         return None
 
 
@@ -548,7 +572,7 @@ def post_carousel(slide_items: list[dict], caption: str, sha: str, slug: str) ->
         if not wait_for_url(image_url):
             print("  ! card URL not reachable; skipping this slide.", file=sys.stderr)
             continue
-        child = _create_carousel_item(image_url)
+        child = _create_carousel_item(image_url, it.get("alt_text", ""))
         if not child:
             print("  ! child container failed; skipping this slide.", file=sys.stderr)
             continue
@@ -674,7 +698,8 @@ def _post_no_activity_cover(today: datetime) -> int:
     if not wait_for_url(image_url):
         print(" ! cover URL not reachable; aborting.", file=sys.stderr)
         return 1
-    if not post_to_instagram(image_url, caption):
+    alt = f"{_alt_title()}, {range_str}: no statehouse activity this week."
+    if not post_to_instagram(image_url, caption, alt_text=alt):
         return 1
     print("\nDone. Posted Instagram no-activity cover.")
     return 0
@@ -733,6 +758,7 @@ def main() -> int:
           f"from {len(items)} featured bill(s).")
     for it in slide_items:
         print(f"  slide: {it['card_path'].relative_to(ROOT)}")
+        print(f"    alt text: {it.get('alt_text', '')}")
 
     if DRY_RUN:
         print("\n[DRY RUN] skipping card push + carousel publish.")
