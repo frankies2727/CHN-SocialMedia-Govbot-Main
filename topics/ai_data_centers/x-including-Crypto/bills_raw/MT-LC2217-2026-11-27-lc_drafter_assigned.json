@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC2217",
+    "legislative_session": "2027",
+    "subject": [
+      "Information Technology"
+    ],
+    "title": "Generally revise artificial intelligence laws"
+  },
+  "id": "LC2217",
+  "log": {
+    "action": {
+      "description": "(LC) Drafter Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-27T15:03:39+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC2217"
+        }
+      ]
+    },
+    "bill_id": "LC2217"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC2217/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC2217/action_logs.jsonl#20261127T150339Z_lc_drafter_assigned"
+  },
+  "timestamp": "20261127T150339Z",
+  "posted_text": "🧠 MT LC2217 — Generally revise artificial intelligence laws ...\n...",
+  "posted_link": "https://leg.mt.gov/",
+  "posted_url": "https://x.com/i/web/status/2127038861385535934"
+}

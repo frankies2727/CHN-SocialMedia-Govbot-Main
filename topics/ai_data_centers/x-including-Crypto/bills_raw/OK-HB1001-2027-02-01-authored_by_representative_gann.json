@@ -1,0 +1,39 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB1001",
+    "legislative_session": "2027",
+    "title": "Surveillance and biometric technology; Oklahoma Freedom of Movement and Government Surveillance Prohibition Act; governmental entities; automated license plate reader system; effective date."
+  },
+  "id": "HB1001",
+  "log": {
+    "action": {
+      "description": "Authored by Representative Gann",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2027-02-01",
+      "related_entities": [
+        {
+          "entity_type": "person",
+          "name": "Gann",
+          "person_id": "~{\"name\": \"Gann\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=HB1001&session=2700"
+        }
+      ]
+    },
+    "bill_id": "HB1001"
+  },
+  "sources": {
+    "bill": "ok-2027/country:us/state:ok/sessions/2027/bills/HB1001/metadata.json",
+    "log": "ok-2027/country:us/state:ok/sessions/2027/bills/HB1001/action_logs.jsonl#20270201T000000Z_authored_by_representative_gann"
+  },
+  "timestamp": "20270201T000000Z",
+  "posted_text": "👁️ OK HB1001 — Oklahoma: Your Location Could Be Watched – New Bill Limits Surveillance Tech\n\nOklahoma is considering a groundbreaking law to protect your movement. This bill, dubbed the ‘Freedom of Movement and Government Surveillance Prohibition Act’, slams the door on government use of automated license plate readers and other surveillance technologies – like facial recognition – for anything other than toll collection. ...\n...",
+  "posted_link": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB1001&Session=2700",
+  "posted_url": "https://x.com/i/web/status/2127040347725234635"
+}
