@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "B26-0836",
+    "legislative_session": "26",
+    "title": "Washington Metropolitan Area Transit Authority Gold Line Bus Rapid Transit Phase 1 Fiscal Year 2027 and 2028 Reimbursable Agreement Emergency Act of 2026"
+  },
+  "id": "B26-0836",
+  "log": {
+    "action": {
+      "description": "Act A26-0479 Published in DC Register Vol 73 and Page 014679, Expires on Feb 07, 2027",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-20T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0836"
+        }
+      ]
+    },
+    "bill_id": "B26-0836"
+  },
+  "sources": {
+    "bill": "dc-legislation/country:us/state:dc/sessions/26/bills/B26-0836/metadata.json",
+    "log": "dc-legislation/country:us/state:dc/sessions/26/bills/B26-0836/action_logs.jsonl#20261120T050000Z_act_a260479_published_in_dc_register_vol_73_and_page_014679_expires_on_feb_07_2027"
+  },
+  "timestamp": "20261120T050000Z"
+}

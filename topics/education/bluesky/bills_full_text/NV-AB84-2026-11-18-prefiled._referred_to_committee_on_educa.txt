@@ -1,0 +1,3222 @@
+AN ACT relating to education; requiring the Department of
+Education to establish standards of academic content and
+performance; revising provisions governing the duties of
+the Office of Parental Involvement and Family
+Engagement; revising provisions governing instruction in
+certain subject areas; establishing requirements for the
+approval and use of instructional materials; revising
+provisions
+governing
+early
+literacy
+screening
+assessments; revising provisions governing a plan to
+improve the literacy of pupils enrolled in elementary
+school; requiring the board of trustees of each school
+district and the governing body of each charter school to
+review courses of study to ensure compliance with the
+standards of academic content and performance; revising
+provisions governing the annual report of accountability
+for a school district; revising provisions relating to the
+qualifications and licensure requirements for certain
+teachers; revising provisions relating to the professional
+development of certain educational personnel; revising
+provisions governing examinations and assessment of
+pupils; revising provisions governing the retention and
+promotion of pupils; repealing provisions concerning
+certain courses of instruction and textbooks; and
+providing other matters properly relating thereto.
+
+-
+
+*AB84*
+
+Legislative Counsel’s Digest:
+Existing law designates certain academic subjects, including, without
+limitation, English language arts, mathematics, science and social studies, as core
+academic subjects that must be taught in all public schools. (NRS 389.018) Senate
+Bill No. 343 of the 2025 Legislative Session repealed certain provisions which
+required the Council to Establish Academic Standards for Public Schools to adopt
+standards of content and performance for certain courses of study, including
+courses in the core academic subjects. (Chapter 88, Statutes of Nevada 2025, at
+page 492) Section 17 of this bill requires the Department of Education to establish
+standards of academic content and performance for certain courses of study,
+including, without limitation, those designated as core academic subjects. Section
+additionally: (1) provides certain requirements governing such standards of
+academic content and performance; and (2) requires the State Board of Education
+to take certain actions before the Department adopts the standards. Section 18 of
+this bill requires the board of trustees of each school district and the governing
+body of each charter school to periodically review courses of study each entity
+offers to determine whether such courses comply with the standards of academic
+content and performance. Section 19 of this bill requires the Department to make
+recommendations and adopt regulations as necessary to support the provision of
+instruction that adheres to the standards of academic content and performance.
+Section 2 of this bill requires the courses of study prescribed for public schools by
+the State Board to comply with the standards of academic content and performance.
+(NRS 385.114) Section 52 of this bill makes a conforming change to reflect the
+usage of the term “standards of academic content and performance,” thereby
+requiring the Board of Regents of the University of Nevada to ensure certain
+students are provided instruction regarding such standards. (NRS 396.5195)
+Existing law: (1) establishes the Office of Parental Involvement and Family
+Engagement; and (2) prescribes the duties of the Office. (NRS 385.630, 385.635)
+Section 3 of this bill requires: (1) practices developed by the Office to the provision
+of certain resources in the primary language of the parent or family provided such
+resources; and (2) the Office to collaborate with the State Board in establishing
+certain guidelines to assist parents and families in helping their children achieve the
+standards of academic content and performance established pursuant to section 17.
+Sections 26 and 27 of this bill provide that the instruction in American
+government required to be provided in all public schools and state facilities for the
+detention of children, and the instruction in American history that must be provided
+in all public schools, respectively, must be aligned with the standards of academic
+content and performance established pursuant to section 17. (NRS 389.054,
+389.057) Section 28 of this bill provides that the required instruction on the history
+and contributions to science, the arts and humanities of certain groups of persons
+must adhere to the standards of academic content and performance established
+pursuant to section 17. (NRS 389.061) Section 17 additionally requires the
+standards of academic content and performance to incorporate the instruction in
+financial literacy that is required to be provided to certain pupils.(NRS 389.074)
+Section 29 of this bill makes a conforming change to refer to those standards.
+Existing law requires the State Board to make the final selection of all
+textbooks to be used in the public schools in this State. (NRS 389.850) Existing law
+also requires the board of trustees of each school district to enforce the use of
+textbooks prescribed and adopted by the State Board and generally prohibits the use
+of other textbooks as basic textbooks. (NRS 389.870, 389.880) Existing law also
+authorizes the State Board to make contracts for the purchase and use of textbooks
+in the name of the State. (NRS 389.860) Finally, existing law provides certain
+definitions for the terms “basic textbook,” “textbook” and “supplemental textbook.”
+(NRS 389.840) Section 55 of this bill repeals these definitions, and section 16 of
+this bill instead provides definitions for “instructional materials,” “supplemental
+
+-
+
+*AB84*
+
+instructional materials” and “unserviceable instructional materials.” Section 55
+additionally repeals the provisions authorizing the State Board to make such
+contracts for the purchase and use of textbooks. Section 20 of this bill requires the
+boards of trustees of school districts in this State to enforce the use of certain
+instructional materials in schools. Section 31 of this bill eliminates provisions
+requiring the State Board to make the final selection of all textbooks and instead
+requires the State Board to make the final approval of all instructional materials.
+Section 31 additionally sets forth the criteria the State Board must use when
+approving instructional materials. Section 33 of this bill: (1) makes conforming
+changes to remove references to “textbooks”; (2) requires public schools in this
+State to use instructional materials approved by the State Board; and (3) prohibits
+the use of instructional materials that have not received such approval. (NRS
+389.880) Sections 1, 5, 6, 12, 32, 41 and 51 of this bill make conforming changes
+to apply the provisions of those sections concerning textbooks to instructional
+materials.
+Existing law: (1) requires the State Board to develop a model curriculum for
+English language arts and mathematics for certain grade levels; and (2) sets for
+various requirements governing the use of the model curriculum. (NRS 389.026)
+Section 21 of this bill eliminates these provisions relating to the model curriculum
+and instead requires the State Board to, without limitation: (1) establish criteria for
+the approval of certain instructional materials for courses of study for which the
+Department has established standards of academic content and performance
+pursuant to section 17; (2) maintain and review lists of such instructional materials
+and provide such lists to certain entities; and (3) support school districts in the use
+of such instructional materials. Section 21 also: (1) authorizes teachers and
+administrators to use such instructional materials in developing class lesson plans;
+and (2) requires the governing body of each regional training program for the
+professional development of teachers and administrators to use such instructional
+materials in the provision of training to teachers and administrators. Section 22 of
+this bill requires the Department to review instructional materials and standards of
+academic content at least once every 3 years after their development for certain
+purposes. (NRS 389.031) Section 23 of this bill requires the Department to select,
+maintain and publish on an Internet website maintained by the Department a list of
+certain instructional materials and community resources instead of certain curricula
+and programs. (NRS 389.033) Section 25 of this bill requires the Superintendent of
+Public Instruction to establish programs and develop instructional materials and
+community resources to meet the special educational needs of American Indians in
+this State, rather than requiring the establishment of curricula for such purposes.
+(NRS 389.046) Section 14 of this bill makes conforming changes to require the
+subcommittee to review and make recommendations concerning certain instruction
+about the Holocaust and other genocides created by the State Board to include
+information concerning instructional materials in certain recommendations and
+standards. (NRS 388.887)
+Section 7 of this bill requires each prekindergarten program supported by
+certain grants of money to use instructional materials and a comprehensive
+curriculum aligned with standards of academic content and performance established
+pursuant to section 17. (NRS 387.652)
+Existing law: (1) requires the board of trustees of each school district and the
+governing body of each charter school to prepare a plan to improve the literacy of
+pupils enrolled in elementary school; and (2) authorizes the Department to
+prescribe assessments that must be used in a school district or charter school to
+assess the proficiency of a pupil in the subject area of reading if such an assessment
+is not included in the plan. (NRS 388.157) Section 8 of this bill expands the
+information required to be included in such a plan. Sections 8 and 49 of this bill
+authorize the State Board to select an assessment prescribed by the Department
+
+-
+
+*AB84*
+
+pursuant to section 8 as the examination used to measure the proficiency of certain
+pupils in the subject area of reading.
+Sections 9 and 10 of this bill apply certain provisions governing early literacy
+screening assessments to university schools for profoundly gifted pupils. (NRS
+388.439, 388.441) Section 11 of this bill eliminates the authorization for
+professional development regarding dyslexia to be provided to certain employees
+on the Internet or at a venue approved by the Department, thereby requiring such
+professional development to be provided by a learning strategist if a learning
+strategist has been designated. (NRS 388.445)
+Existing law requires the board of trustees of each school district to submit an
+annual report of accountability that includes information on the curriculum used by
+the school district and each charter school sponsored by the district. (NRS
+385A.070, 385A.300) Section 4 of this bill: (1) requires the annual report of
+accountability to instead include certain information on the use of instructional
+materials rather than curriculum; and (2) eliminates the requirement that such a
+report contain certain information for each school district as a whole. Section 4
+additionally requires the provision of such information concerning instructional
+materials used by the governing body of a charter school.
+Existing law requires the State Financial Literacy Advisory Council to develop
+a strategic plan for the development of educational resources in financial literacy to
+serve as a foundation for professional development for pupils. (NRS 388.5968)
+Section 13 of this bill requires the Council to: (1) coordinate with the Department
+in the development and facilitation of standards of academic content for economics
+and financial literacy; and (2) provide recommendations concerning the instruction
+and curriculum in financial literacy for use in certain professional development
+training.
+Existing law requires the State Board to prescribe criterion-referenced
+examinations to measure the achievement of pupils who are enrolled in grades 3 to
+12, inclusive. (NRS 390.105) Section 34 of this bill requires the Department to: (1)
+review the results of pupils on such examinations; (2) use such results to make
+certain determinations concerning the standards of academic content and
+performance established pursuant to section 17; and (3) report the results of the
+evaluation to certain entities. Section 35 of this bill: (1) makes conforming changes
+to reflect the establishment of such standards of academic content and performance;
+and (2) requires the writing examination prescribed by the State Board for grades 5
+and 8 be aligned with such standards.
+Existing law requires the Department to: (1) develop and make available to
+public schools an Internet repository of resources for providing instruction in
+computer science to pupils in all grades; and (2) assist such public schools as
+necessary to establish programs of instruction in computer science that meet the
+needs of the pupils enrolled therein. (NRS 389.0375) Section 24 of this bill instead
+requires the Department to develop and make available to public schools: (1)
+resources for providing instruction concerning computational thinking and
+computer coding; (2) the standards of academic content and performance for
+computer education and technology; (3) certain instructional materials; and (4)
+community resources related to instruction in computer science. Section 55 repeals
+provisions requiring the Department to review and make certain recommendations
+concerning certain courses and instruction in computer science and computer
+education and technology, respectively. (NRS 389.038)
+Existing law requires the board of trustees of each school district and the
+governing body of each charter school to provide instruction in financial literacy to
+pupils enrolled in grades 3 to 12, inclusive. (NRS 389.074) Section 30 of this bill
+instead requires, beginning July 1, 2028, such instruction be provided to pupils
+enrolled in kindergarten and grades 1 to 12, inclusive.
+
+-
+
+*AB84*
+
+Existing law creates the Commission on Professional Standards in Education
+and requires the Commission to adopt regulations prescribing the qualifications for
+licensing teachers and other educational personnel. (NRS 391.011, 391.019) The
+Commission is additionally, after consulting with other entities, required to review,
+evaluate and approve or reject a course of study and training that is designed to
+provide the education required for a person to receive certain licenses and
+endorsements. (NRS 391.038) Section 40 of this bill prohibits the Commission
+from approving such a course of study unless the course provides education that
+enables a person enrolled in the course to provide instruction aligned with the
+standards of academic content and performance established pursuant to section 17.
+Existing law requires, on or after July 1, 2028, the holder of a license to teach
+elementary education to complete a course in foundational literacy to be eligible to
+teach pupils in kindergarten or grade 1, 2 or 3. (NRS 391.031) Section 38 of this
+bill: (1) replaces requirements relating to a course of instruction in foundational
+literacy skills with references to a course of instruction in the science of reading;
+and (2) requires a teacher to satisfy such requirements to teach pupils enrolled in a
+program of early childhood education or elementary school rather than only those
+enrolled in kindergarten or grade 1, 2 or 3. Section 39 of this bill revises the
+requirements certain holders of a license to teach elementary education must satisfy
+on or after July 1, 2028, to teach certain pupils to: (1) require the holder of such a
+license to complete, as applicable, a course of instruction in the science of reading
+or certain professional development training to be eligible to teach pupils enrolled
+in elementary school; and (2) additionally apply such requirements to the holder of
+a license to teach early childhood education.
+Existing law requires each school district and governing body of a charter
+school to ensure that a course of professional development training in the science of
+reading is completed by a teacher and paraprofessional who teaches or directly
+serves, respectively, pupils enrolled in kindergarten or grade 1, 2 or 3 or an
+administrator of a school in which such pupils are enrolled. Existing law
+additionally: (1) sets forth authorized providers of such professional development
+training; (2) sets forth the date by which certain teachers, administrators and
+paraprofessionals are required to complete such professional development training;
+and (3) requires the preparation of an annual report of compliance. (NRS
+391A.386) Section 44 of this bill instead requires the professional development
+training to be completed by: (1) certain teachers, paraprofessionals or other
+educational personnel who provide instruction or direct services to pupils enrolled
+in a program of early childhood education, kindergarten or elementary school; and
+(2) administrators of elementary schools and schools in which pupils are enrolled in
+programs of early childhood education or kindergarten. Section 44 additionally: (1)
+authorizes additional providers of such professional development training; and (2)
+makes conforming changes to apply the provisions of that section to the additional
+teachers, administrators and other educational personnel required to complete such
+professional development training. Finally, section 44 requires the first iteration of
+the annual report of compliance to be posted on the Internet website of the
+Department and submitted to certain entities on or before July 1, 2028.
+Section 53 of this bill replaces the authorization for the Board of Regents to
+require institutions within the Nevada System of Higher Education that offer certain
+teacher preparation programs to develop with such a program a course of
+instruction in foundational literacy skills with a course of instruction in the science
+of reading. (NRS 396.5196)
+Existing law sets forth certain requirements governing the retention of pupils in
+the same grade rather than being promoted to the next higher grade for the
+succeeding school year. Under existing law, such requirements generally do not
+apply to charter schools. (NRS 392.125) Section 45 of this bill applies the
+
+-
+
+*AB84*
+
+provisions of that section to charter schools and university schools for profoundly
+gifted pupils.
+Existing law provides that, on or after July 1, 2028, a pupil enrolled in grade 3
+is required to be retained in grade 3, rather than promoted to grade 4, if the pupil
+does not: (1) obtain the score in the subject area of reading on a uniform
+examination in reading that meets the score prescribed by the State Board; or (2)
+receive a good-cause exemption from the superintendent of schools of the school
+district or governing body of the charter school. (NRS 392.780, 392.785) Existing
+law additionally requires the school district in which certain pupils deemed not
+academically ready for promotion to grade 4 to allow the parent or legal guardian
+of such pupils to place the pupil in a transitional setting while receiving remediation
+in the subject area of reading. (NRS 392.780) Existing law sets forth certain
+requirements governing the approval of such a good-cause exemption. (NRS
+392.785) Section 49 of this bill: (1) eliminates the usage of the word “uniform,”
+instead referring to an examination in reading; (2) authorizes, rather than requires
+the school district to allow the parent or legal guardian of certain pupils to place
+such a pupil in a transitional setting; and (3) requires such remediation to continue
+until such a pupil obtains a passing score on the criterion-referenced examination in
+the subject area of reading. Section 46 of this bill provides that the definition of
+“subject area of reading” includes, without limitation, instruction in the science of
+reading. Section 50 of this bill: (1) requires a good-cause exemption to be provided
+to a pupil who was previously retained in kindergarten or grades 1, 2 or 3; and (2)
+revises provisions governing the eligibility of a pupil who is an English learner to
+receive a good-cause exemption. Sections 47, 48 and 50 of this bill make
+conforming changes to reflect the elimination of the word “uniform.”
+Existing law establishes the requirements for a pupil with a disability to obtain
+an adjusted diploma or an alternative diploma. (NRS 390.600) Section 36 of this
+bill sets forth additional criteria such a pupil must satisfy to obtain an alternative
+diploma.
+Existing law requires the State Board to: (1) adopt regulations requiring certain
+schools to participate in the National Assessment of Educational Progress; and (2)
+report the results of the assessment to certain entities. (NRS 390.830) Section 37 of
+this bill requires the report to contain, without limitation, a comparison and
+evaluation of the academic content in certain subjects assessed by the National
+Assessment of Educational Progress with the standards of academic content
+established for such subjects by the Department.
+Existing law requires a regional training program for the professional
+development of teachers and administrators to provide certain training for
+educational personnel. (NRS 391A.125) Section 42 of this bill requires such
+training be provided in the: (1) standards of academic content and performance
+established pursuant to section 17; and (2) the use of instructional materials aligned
+with such standards of academic content and performance and approved by the
+State Board. Section 42 additionally requires the governing body of each regional
+training program to prepare and maintain a list that identifies programs for
+professional development that incorporate, without limitation, such standards of
+academic content and performance and instructional materials. Section 43 of this
+bill provides that the annual report the governing body of each regional training
+program is required to submit to certain entities must include, without limitation, an
+evaluation of whether the training provided by the governing body included the
+standards of academic content and performance and instructional materials
+established pursuant to section 17 instead of certain information concerning
+common core standards. (NRS 391A.190)
+
+-
+
+*AB84*
+
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+
+Section 1. NRS 385.007 is hereby amended to read as follows:
+385.007 As used in this title, unless the context otherwise
+requires:
+1. “Challenge school” has the meaning ascribed to it in
+NRS 388D.305.
+2. “Charter school” means a public school that is formed
+pursuant to the provisions of chapter 388A of NRS.
+3. “Department” means the Department of Education.
+4. “English learner” has the meaning ascribed to it in 20 U.S.C.
+§ 7801(20).
+5. “Homeschooled child” means a child who receives
+instruction at home and who is exempt from compulsory enrollment
+and attendance pursuant to NRS 392.070.
+6. “Local school precinct” has the meaning ascribed to it in
+NRS 388G.535.
+7. “Public schools” means all kindergartens and elementary
+schools, junior high schools and middle schools, high schools,
+charter schools and any other schools, classes and educational
+programs which receive their support through public taxation and,
+except for charter schools, whose [textbooks] instructional
+materials and courses of study are under the control of the State
+Board.
+8. “School bus” has the meaning ascribed to it in
+NRS 484A.230.
+9. “School counselor” or “counselor” means a person who
+holds a license issued pursuant to chapter 391 of NRS and an
+endorsement to serve as a school counselor issued pursuant to
+regulations adopted by the Commission on Professional Standards
+in Education or who is otherwise authorized by the Superintendent
+of Public Instruction to serve as a school counselor.
+10. “School psychologist” or “psychologist” means a person
+who holds a license issued pursuant to chapter 391 of NRS and an
+endorsement to serve as a school psychologist issued pursuant to
+regulations adopted by the Commission on Professional Standards
+in Education or who is otherwise authorized by the Superintendent
+of Public Instruction to serve as a school psychologist.
+11. “School social worker” or “social worker” means a social
+worker licensed pursuant to chapter 641B of NRS who holds a
+license issued pursuant to chapter 391 of NRS and an endorsement
+to serve as a school social worker issued pursuant to regulations
+adopted by the Commission on Professional Standards in Education
+
+-
+
+*AB84*
+
+or who is otherwise authorized by the Superintendent of Public
+Instruction to serve as a school social worker.
+12. “State Board” means the State Board of Education.
+13. “University school for profoundly gifted pupils” has the
+meaning ascribed to it in NRS 388C.040.
+Sec. 2. NRS 385.114 is hereby amended to read as follows:
+385.114 1. Except as otherwise provided in subsections 2 and
+3, the State Board shall prescribe and cause to be enforced the
+courses of study for the public schools of this State. The courses of
+study prescribed by the State Board must comply with the
+standards of academic content and performance established by the
+Department pursuant to section 17 of this act.
+2. For those courses of study prescribed by the State Board:
+(a) High schools may have modified courses of study, subject to
+the approval of the State Board; and
+(b) Any high school offering courses normally accredited as
+being beyond the level of the 12th grade shall, before offering such
+courses, have them approved by the State Board.
+3. A charter school is not required to offer the courses of study
+prescribed by the State Board except for those courses of study
+which are required for promotion to the next grade or graduation
+from high school.
+Sec. 3. NRS 385.635 is hereby amended to read as follows:
+385.635 1. The Office of Parental Involvement and Family
+Engagement created by NRS 385.630 shall:
+(a) Review and evaluate the programs implemented by the
+school districts and public schools, including, without limitation,
+programs which are supported in part with money received from the
+Federal Government, for carrying out and increasing parental
+involvement and family engagement in the public schools. The
+review and evaluation must include an identification of current
+strategies and practices for effective parental involvement and
+family engagement.
+(b) Develop a list of practices which have been proven effective
+in increasing the involvement of parents and the engagement of
+families in the education of their children, including, without
+limitation, practices that increase the ability of school districts and
+public schools to effectively reengage parents and families and
+provide those parents and families with the skills and resources
+necessary to support the academic achievement of their children.
+The list of practices must include, without limitation, practices to
+ensure that resources necessary to support the academic
+achievement of the pupil are made available in the primary
+language of the parent or family provided with such resources.
+
+-
+
+*AB84*
+
+(c) Work in cooperation with the Statewide Council for the
+Coordination of the Regional Training Programs in carrying out the
+duties of the Office, including, without limitation, the establishment
+of a statewide training program concerning parental involvement
+and family engagement required pursuant to NRS 391A.135.
+(d) Provide information to the school districts and public
+schools on the availability of competitive grants for programs which
+offer:
+(1) Professional development for educational personnel on
+practices to reengage disengaged parents and families in the
+education of their children;
+(2) Training for parents and families in skills of leadership
+and volunteerism;
+(3) Family literacy training;
+(4) Home visitation programs to encourage the involvement
+of parents and the engagement of families in the education of their
+children; and
+(5) Other innovative programs that are designed to increase
+the involvement of parents and the engagement of families in the
+academic achievement of their children.
+(e) Provide support to those school districts which have
+established an advisory council on parental involvement and family
+engagement pursuant to NRS 385.625 and encourage those school
+districts which have not established such an advisory council to
+consider creating an advisory council for the school district.
+(f) Build the capacity of public schools to work in collaboration
+with parents to establish policies for the involvement of parents and
+the engagement of families, including, without limitation, policies
+that focus on partnerships between public schools and the parents
+and families of children enrolled in public schools and the
+empowerment of parents and families in support of the education of
+their children.
+(g) Work in cooperation with the Commission on Professional
+Standards in Education in developing the regulations required by
+paragraph (g) of subsection 1 of NRS 391.019 and monitoring the
+implementation of those regulations.
+(h) Collaborate with the Nevada State Parent Information and
+Resource Center, the Parent Training and Information Centers, the
+Nevada Parent Teacher Association, the Advisory Council and the
+teachers who are trained to serve as liaisons to parents and legal
+guardians of pupils enrolled in public schools to plan and implement
+a statewide summit on parental involvement and family
+engagement, which must be held at least biennially. After each
+summit, the Office of Parental Involvement and Family Engagement
+
+-
+
+*AB84*
+
+shall evaluate the success of the summit in consultation with the
+entities identified in this paragraph.
+(i) Assist each school district and the public schools within the
+school district with incorporating strategies and practices for
+effective parental involvement and family engagement into the plans
+to improve the achievement of pupils prepared by the public schools
+pursuant to NRS 385A.650.
+(j) Work in partnership with the Advisory Council to:
+(1) Review and evaluate the annual reports of accountability
+prepared by the board of trustees of each school district pursuant to
+NRS 385A.070 relating to parental involvement and family
+engagement in the school districts and public schools;
+(2) Review and evaluate the plans to improve the
+achievement of pupils prepared by each public school pursuant to
+NRS 385A.650 relating to the strategies and practices for effective
+parental involvement and family engagement incorporated into the
+plans; and
+(3) Review the status of the implementation of the provisions
+of this section and the effectiveness of the Office in carrying out the
+duties prescribed in this section.
+(k) Establish, in collaboration with the State Board, guidelines
+to assist parents and families in helping their children achieve the
+standards of academic content and performance established by the
+Department pursuant to section 17 of this act.
+2. On or before August 1 of each year, the Office of Parental
+Involvement and Family Engagement shall prepare a report which
+includes a summary of the:
+(a) Status of the progress made by the school districts and public
+schools in effectively involving parents and engaging families in the
+education of their children and an identification of any areas where
+further improvement is needed; and
+(b) Activities of the Office during the immediately preceding
+school year, including the progress made by the Office, in
+consultation with the Advisory Council, in assisting the school
+districts and public schools with increasing the effectiveness of
+involving parents and engaging families in the education of their
+children.
+3. The Department shall post on its Internet website:
+(a) The list of practices developed by the Office of Parental
+Involvement and Family Engagement pursuant to paragraph (b) of
+subsection 1;
+(b) The report prepared by the Office pursuant to subsection 2;
+and
+
+-
+
+*AB84*
+
+(c) Any other information that the Office finds useful for the
+school districts, public schools, parents, families and general public
+relating to effective parental involvement and family engagement.
+Sec. 4. NRS 385A.300 is hereby amended to read as follows:
+385A.300 The annual report of accountability prepared
+pursuant to NRS 385A.070 must include information on the
+[curriculum] instructional materials and remedial and special
+programs, including, without limitation:
+1. The [curriculum] instructional materials used by [the] each
+school district [,] and the governing body of each charter school,
+as applicable, including [:
+(a) Any] any special programs for pupils at an individual school
+. [; and
+(b) The curriculum used by each charter school sponsored by the
+district.]
+2. A compilation of the programs of remedial study that are
+purchased in whole or in part with money received from this State,
+for each school in the district , [and the district as a whole,]
+including, without limitation, each charter school sponsored by the
+district. The compilation must include:
+(a) The amount and sources of money received for programs of
+remedial study for each school in the district , [and the district as a
+whole,] including, without limitation, each charter school sponsored
+by the district.
+(b) An identification of each program of remedial study, listed
+by subject area.
+Sec. 5. NRS 386.845 is hereby amended to read as follows:
+386.845 1. A board of trustees of a school district may:
+(a) Authorize for commercial advertising the use of buses owned
+by the school district; and
+(b) Establish the fees and other terms and conditions which are
+applicable to such advertising.
+2. Any advertising authorized pursuant to subsection 1:
+(a) Must conform with all applicable local ordinances regarding
+signs; and
+(b) Must not:
+(1) Promote hostility, disorder or violence;
+(2) Attack groups on the basis of their ethnicity, race,
+religion, sexual orientation, or gender identity or expression;
+(3) Invade the rights of others;
+(4) Inhibit the functioning of the school;
+(5) Override the school’s identity;
+(6) Promote the use of controlled substances, dangerous
+drugs, intoxicating liquor, tobacco or firearms;
+(7) Promote any religious organization;
+
+-
+
+*AB84*
+
+(8) Contain political advertising; or
+(9) Promote entertainment deemed improper or inappropriate
+by the board of trustees.
+3. The board of trustees of each school district that receives
+money pursuant to subsection 1 shall establish a special revenue
+fund and direct that the money it receives pursuant to subsection 1
+be deposited in that fund. Money in the fund must not be
+commingled with money from other sources. The board of trustees
+shall disburse the money in the fund to the schools within its district
+giving preference to the schools within the district that the district
+has classified as serving a significant proportion of pupils who are
+economically disadvantaged.
+4. A school that receives money pursuant to subsection 3 shall
+expend the money only to purchase [textbooks] instructional
+materials and laboratory equipment and to pay for field trips.
+5. As used in this section:
+(a) “Protective hairstyle” includes, without limitation, hairstyles
+such as natural hairstyles, afros, bantu knots, curls, braids, locks and
+twists.
+(b) “Race” includes traits associated with race, including,
+without limitation, hair texture and protective hairstyles.
+Sec. 6. NRS 387.12468 is hereby amended to read as follows:
+387.12468 1. On or before January 1 of each year, each
+school district shall create a report that includes a description of the
+personnel employed and services provided by the school district
+during the immediately preceding school year and any changes that
+the school district anticipates making to the personnel and services
+during the current school year. The school district shall post a copy
+of the report on the Internet website maintained by the school
+district.
+2. On or before January 1 of each year, each public school shall
+create a report that includes a description of the personnel employed
+and services provided by the school during the immediately
+preceding school year and any changes the school anticipates
+making to the personnel and services during the current school year.
+The public school shall post a copy of the report on the Internet
+website maintained by the public school or, if the public school does
+not maintain an Internet website, on the Internet website maintained
+by the school district or the governing body or sponsor of the public
+school, as applicable.
+3. The Department shall prescribe by regulation the format and
+contents of the information to be provided to create the report
+created by each school district pursuant to subsection 1 and each
+public school pursuant to subsection 2. The reports must include, as
+applicable and without limitation:
+
+-
+
+*AB84*
+
+(a) Each grade level at which the public school enrolls pupils;
+(b) The number of pupils attending the public school;
+(c) The average class size at the public school;
+(d) The number of persons employed by the public school to
+provide instruction, support to pupils, administrative support and
+other personnel including, without limitation, the number of
+employees in any subgroup of each type or classification of
+personnel as prescribed by the Department;
+(e) The professional development provided by the public school;
+(f) The amount of money spent per pupil for supplies, materials,
+equipment and [textbooks;] instructional materials;
+(g) For each category of pupils for which the public school
+receives any additional funding, including, without limitation, pupils
+with disabilities, pupils who are English learners, at-risk pupils and
+gifted and talented pupils:
+(1) The number of pupils in each category who attend the
+public school;
+(2) If the Department determines that pupils within a
+category must be divided based on severity of need, the number of
+pupils in each such subcategory; and
+(3) The number of persons employed to provide instruction,
+support to pupils, administrative support and other personnel
+employed by the public school and dedicated to providing services
+to each category or subcategory of pupils, including, without
+limitation, any subgroup of each kind of personnel prescribed by the
+Department;
+(h) The total amount of money received to support the
+operations of the public school, divided by the number of pupils
+enrolled in the public school and expressed as a per pupil amount;
+(i) The total amount of money received by the public school as
+adjusted base per pupil funding, divided by the number of pupils
+enrolled in the public school and expressed as a per pupil amount;
+and
+(j) The amount of money received by the public school as
+weighted funding for each category of pupils supported by weighted
+funding, divided by the number of pupils enrolled in the public
+school who are identified in the appropriate category and expressed
+as a per pupil amount for each category.
+4. The Department shall prepare any reports or provide any
+data necessary for a school district or public school to produce the
+reports required by subsections 1 and 2, respectively.
+Sec. 7. NRS 387.652 is hereby amended to read as follows:
+387.652 1. The Department shall, to the extent money is
+available, award grants of money to school districts, sponsors of
+charter schools, institutions within the Nevada System of Higher
+
+-
+
+*AB84*
+
+Education and nonprofit organizations to support prekindergarten
+programs. Each prekindergarten program supported by a grant
+awarded pursuant to this section must:
+(a) Employ at least one teacher per classroom who has a
+bachelor’s degree or higher in early childhood education and
+compensate those teachers with pay and benefits similar to those
+provided to licensed teachers by the school district in which the
+prekindergarten program is located;
+(b) To the extent practicable to ensure that the prekindergarten
+program serves as many children as possible, serve children who are
+years of age on or before August 1 of the school year and:
+(1) Whose household has a household income which is not
+more than 250 percent of the federally designated level signifying
+poverty;
+(2) Who have an individualized educational program;
+(3) Whose primary language is not English; or
+(4) Who are members of vulnerable and historically
+underserved populations;
+(c) Provide instruction in prekindergarten for at least 25 hours
+each week for the entire school year;
+(d) Maintain the size of each class at not more than 20 pupils
+and a ratio of not more than 10 pupils for each adult with
+supervision in the classroom;
+(e) Participate in any evaluation of the program or the pupils
+who participate in the program that is prescribed by the regulations
+adopted pursuant to NRS 387.656;
+(f) Effectively engage the parents or guardians of pupils and
+participate in any evaluation of such engagement that is required by
+the regulations adopted pursuant to NRS 387.656;
+(g) Serve pupils with disabilities at a rate that is not less than the
+percentage of pupils in this State or in the United States, whichever
+is greater, who are 4 years of age at the beginning of the school year
+who receive services funded pursuant to 20 U.S.C. § 1419;
+(h) Ensure that the percentage of pupils with disabilities in each
+class is less than 49 percent of the total number of pupils;
+(i) Provide appropriate individualized accommodations and
+supports for pupils with disabilities;
+(j) Provide the comprehensive services prescribed pursuant to
+NRS 387.656; [and]
+(k) Meet the minimum standards of performance prescribed
+pursuant to NRS 387.656 [.] ; and
+(l) Use instructional materials and a comprehensive
+curriculum for prekindergarten that are aligned with any
+standards of academic content and performance established for
+prekindergarten pursuant to section 17 of this act.
+
+-
+
+*AB84*
+
+2. The board of trustees of a school district, the sponsor of a
+charter school, an institution within the Nevada System of Higher
+Education or a nonprofit organization that wishes to receive a grant
+of money pursuant to this section must submit an application to the
+Department. The application must include, without limitation:
+(a) A detailed description of the manner in which the board of
+trustees, sponsor of a charter school, institution or nonprofit
+organization proposes to:
+(1) Ensure that the prekindergarten program supported by the
+grant meets the requirements of subsection 1; and
+(2) Use the grant of money; and
+(b) Any other information required by the Department.
+Sec. 8. NRS 388.157 is hereby amended to read as follows:
+388.157 1. The board of trustees of each school district and
+the governing body of each charter school shall prepare a plan to
+improve the literacy of pupils enrolled in an elementary school.
+Such a plan must include, without limitation:
+(a) A program , process or procedure to provide intervention
+services and intensive instruction to pupils who have been identified
+as deficient in the subject area of reading to ensure that those pupils
+achieve adequate proficiency in the requisite reading skills and
+reading comprehension skills necessary to perform at a level
+determined by a statewide assessment to be within a level
+determined by the State Board, or an equivalent level determined by
+an assessment administered by the board of trustees of a school
+district or governing body of a charter school, for a pupil enrolled in
+the same grade in which the pupil is enrolled. Such a program ,
+process or procedure must include, without limitation, regularly
+scheduled reading sessions in small groups and specific instruction
+in the science of reading designed to target any area of reading in
+which the pupil demonstrates a deficiency, including, without
+limitation, phonological and phonemic awareness, decoding skills,
+reading fluency and vocabulary and reading comprehension
+strategies;
+(b) Procedures for assessing a pupil’s proficiency in the subject
+area of reading using valid and reliable standards-based assessments
+during each grade level of the elementary school at which the pupil
+is enrolled as determined necessary;
+(c) A program to improve the proficiency in reading of pupils
+who are English learners [;] and pupils who have been identified as
+deficient in the subject area of reading, including, without
+limitation, pupils with dyslexia or indicators of dyslexia;
+(d) Procedures for facilitating collaboration between licensed
+teachers designated as literacy specialists and classroom teachers [.]
+which may include, without limitation, procedures for providing:
+
+-
+
+*AB84*
+
+(1) Instructional coaching resources to support teachers
+providing instruction in the subject area of reading; and
+(2) Professional development in the subject area of
+reading;
+(e) The procedures that each principal of a public elementary
+school, including a charter school, must use to designate a
+licensed teacher to serve as a literacy specialist pursuant to NRS
+388.159, including, without limitation, procedures for:
+(1) Determining whether a literacy specialist designated by
+the principal of a public elementary school should be a:
+(I) Person who serves in that position on a full-time
+basis; or
+(II) Classroom teacher who receives additional
+compensation pursuant to subsection 2 of NRS 388.159;
+(2) Filling a vacancy for a literacy specialist; and
+(3) Designating a literacy specialist when no licensed
+teacher assigned to the school meets the qualifications to serve as
+a literacy specialist;
+(f) The process or procedures to ensure that a licensed teacher
+designated to serve as a literacy specialist pursuant to NRS
+388.159 receives the professional development training in the
+science of reading required pursuant to NRS 391A.386 and any
+other professional development training prescribed by the State
+Board that a licensed teacher designated as a literacy specialist is
+required to complete; and
+(g) The process or procedures necessary to ensure that a
+licensed teacher designated to serve as a literacy specialist meets
+the requirements described in subsection 1 of NRS 388.159.
+2. The board of trustees of each school district or the governing
+body of a charter school, as applicable, shall:
+(a) Submit its plan to the Department for approval on or before
+the date prescribed by the Department on a form prescribed by the
+Department; [and]
+(b) Make such revisions to the plan as the Department
+determines are necessary [.] ; and
+(c) Post the approved plan on an Internet website maintained
+by the school district or charter school.
+3. The Department:
+(a) Shall adopt regulations that prescribe procedures for
+assessing the development across early learning domains of a pupil
+enrolled in kindergarten within the first 45 days of school in a
+school year.
+(b) May adopt regulations prescribing the manner by which the
+board of trustees of each school district and the governing body of a
+charter school are required to collect and report the results of any
+
+-
+
+*AB84*
+
+assessment used by the school district or charter school, as
+applicable, to assess a pupil’s proficiency in the subject area of
+reading.
+(c) May prescribe one or more valid and reliable standardsbased statewide assessments that [must] may be used in a school
+district or charter school to assess a pupil’s proficiency in the
+subject area of reading if the board of trustees of the school district
+or the governing body of the charter school, as applicable, fails to
+include such an assessment in the plan submitted pursuant to
+subsection 1. An assessment prescribed pursuant to this paragraph
+may be selected by the State Board pursuant to subsection 5 of
+NRS 392.780 as the examination administered to measure the
+proficiency of pupils in the subject area of reading for pupils
+enrolled in kindergarten and grades 1, 2 and 3.
+4. If the board of trustees of a school district or the governing
+body of a charter school administers an assessment to assess the
+proficiency of a pupil in the subject of reading other than a
+statewide assessment prescribed pursuant to paragraph (c) of
+subsection 3 and the Department has established a method to
+determine an equivalent score to a score on a statewide assessment
+for such an assessment, the Department shall award a grant to the
+school district or local educational agency for the charter school in
+an amount equal to the savings to the Department, on a proportional
+basis, for not administering the statewide assessment to pupils in the
+school district or charter school, as applicable. A grant to a school
+district or local educational agency awarded pursuant to this
+subsection must not exceed, on a per pupil basis, the cost of a
+statewide assessment prescribed pursuant to paragraph (c) of
+subsection 3.
+5. The State Board may adopt regulations to carry out the
+provisions of this section, including, without limitation,
+regulations establishing a framework for the improvement of the
+literacy skills of pupils.
+6. As used in this section, “dyslexia” has the meaning
+ascribed to it in NRS 388.417.
+Sec. 9. NRS 388.439 is hereby amended to read as follows:
+388.439 1. Except as otherwise provided in subsection 2, the
+board of trustees of each school district shall prescribe for use by the
+elementary schools located in the school district an early literacy
+screening assessment that meets the requirements set forth in
+subsection 3.
+2. The governing body of each charter school or university
+school for profoundly gifted pupils that serves pupils in
+kindergarten or grade 1, 2 or 3 shall prescribe an early literacy
+screening assessment for use by the charter school or university
+
+-
+
+*AB84*
+
+school for profoundly gifted pupils that meets the requirements set
+forth in subsection 3.
+3. The early literacy screening assessment prescribed pursuant
+to subsection 1 or 2 must include, without limitation, screening for:
+(a) Phonological and phonemic awareness;
+(b) Sound-symbol recognition;
+(c) Alphabet knowledge;
+(d) Decoding skills;
+(e) Rapid naming skills; and
+(f) Encoding skills.
+Sec. 10. NRS 388.441 is hereby amended to read as follows:
+388.441 1. The board of trustees of a school district or the
+governing body of a charter school [,] or university school for
+profoundly gifted pupils, as applicable, shall administer the early
+literacy screening assessment prescribed pursuant to NRS 388.439
+to each pupil enrolled in kindergarten or grade 1, 2 or 3 who:
+(a) Has indicators for dyslexia; [and] or
+(b) Needs intervention [.] in the subject area of reading.
+2. If an early literacy screening assessment administered
+pursuant to subsection 1 confirms that a pupil has indicators for
+dyslexia, the board of trustees of a school district or governing body
+of a charter school [,] or university school for profoundly gifted
+pupils, as applicable, shall address the needs of the pupil through the
+response to scientific, research-based intervention system of
+instruction.
+3. If the response to scientific, research-based intervention
+system of instruction determines that a pupil needs additional
+screening in order to determine whether the pupil has a specific
+learning disability, including, without limitation, dyslexia:
+(a) The pupil must receive additional testing by a trained
+professional using a norm-referenced test; and
+(b) The board of trustees of the school district or the governing
+body of the charter school [,] or university school for profoundly
+gifted pupils, as applicable, shall perform a comprehensive
+evaluation for the pupil in addition to the required response to
+scientific, research-based intervention system of instruction.
+Sec. 11. NRS 388.445 is hereby amended to read as follows:
+388.445 1. The principal of a public elementary school,
+including, without limitation, a charter school, shall designate a
+licensed teacher employed by the school to receive training in
+effective methods of intervention for pupils with dyslexia. If the
+principal has designated a licensed teacher to serve as a learning
+strategist, the learning strategist must be the person to receive such
+training.
+
+-
+
+*AB84*
+
+2. The board of trustees of each school district and the
+governing body of each charter school shall ensure that at least one
+employee who serves pupils in kindergarten or grade 1, 2 or 3 is
+designated at each school to receive professional development
+regarding dyslexia. Such professional development must include,
+without limitation, training in:
+(a) Methods to recognize indicators for dyslexia; and
+(b) The science related to teaching a pupil with dyslexia.
+3. The professional development required pursuant to
+subsection 2 [:
+(a) Must] must be provided by a learning strategist, if the
+principal has designated a licensed teacher to serve as a learning
+strategist . [; or
+(b) May be provided on the Internet or at another venue
+approved by the Department.]
+Sec. 12. NRS 388.560 is hereby amended to read as follows:
+388.560 Only courses of instruction approved by the State
+Board may be given in such local, regional or state facilities for the
+detention of children, alternative programs or juvenile forestry
+camps. Necessary [textbooks,] instructional materials, equipment
+and supplies must be furnished by the school district.
+Sec. 13. NRS 388.5968 is hereby amended to read as follows:
+388.5968 The State Financial Literacy Advisory Council
+created by NRS 388.5966 shall:
+1. Develop a strategic plan for the development of educational
+resources and instructional materials in financial literacy to serve
+as a foundation for professional development for [pupils;] teachers;
+2. [Identify learning activities targeted toward the standards
+and criteria of a curriculum in financial literacy;
+3.] Develop and facilitate, in coordination with the
+Department:
+(a) The Financial Literacy Month, including, without limitation,
+Student Smart Week, Money Week and the parent and family
+engagement summit established pursuant to NRS 388.5964; [and]
+(b) The annual summit for educators established pursuant to
+NRS 391A.210;
+[4. In accordance with NRS 388.5962, develop the]
+(c) Comprehensive standards of academic content for
+economics and financial literacy for pupils enrolled in
+kindergarten and grades 1 to 12, inclusive; and
+(d) The criteria a pupil must meet to be awarded the State Seal
+of Financial Literacy;
+[5.] 3. Apply for grants, gifts and donations of money to carry
+out the objectives of the Council; [and
+
+-
+
+*AB84*
+
+6.] 4. Prepare a written report which includes, without
+limitation, recommendations concerning the instruction and
+curriculum in financial literacy and the activities of the Council and,
+on or before January 31 of each even-numbered year, submit a copy
+of the report to the Superintendent of Public Instruction, the
+Chancellor of the Nevada System of Higher Education, the Joint
+Interim Standing Committee on Education and the Governor [.] ;
+and
+5. Provide the recommendations concerning the instruction
+and curriculum in financial literacy included in the report
+prepared pursuant to subsection 4 to the board of trustees of each
+school district and the governing body of each charter school for
+use in the professional development training required pursuant to
+NRS 391A.385.
+Sec. 14. NRS 388.887 is hereby amended to read as follows:
+388.887 1. The State Board shall create a subcommittee to
+review and make recommendations on the manner in which to
+provide age-appropriate and historically accurate instruction about
+the Holocaust and other genocides, such as the Armenian,
+Cambodian, Darfur, Guatemalan and Rwandan genocides, in social
+studies and language arts courses of study.
+2. The review conducted and any recommendations made by
+the subcommittee pursuant to this section must include, without
+limitation:
+(a) The manner in which to [modify] enhance the curricula or
+instructional materials of relevant courses in social studies and
+language arts to include the instruction described in this section;
+(b) An inventory of available classroom resources for educators
+to meet the requirements of this section;
+(c) The professional development that may be necessary or
+appropriate for a teacher who provides the instruction described in
+this section; and
+(d) Consideration of any similar instruction provided in another
+state or school district.
+3. The subcommittee shall link current standards with
+community resources and instructional materials that may assist in
+the implementation of the instruction described in subsection 1. The
+subcommittee shall review the manner in which the current
+standards support comprehensive education regarding the Holocaust
+and other genocides, such as the Armenian, Cambodian, Darfur,
+Guatemalan and Rwandan genocides, including, without limitation,
+by:
+(a) Preparing pupils to confront the immorality of the Holocaust,
+other genocides, such as the Armenian, Cambodian, Darfur,
+
+-
+
+*AB84*
+
+Guatemalan and Rwandan genocides, and other acts of mass
+violence and to reflect on the causes of related historical events;
+(b) Addressing the breadth of the history of the Holocaust,
+including, without limitation, the dictatorship of the Third Reich, the
+system of concentration camps, the persecution of both Jewish and
+non-Jewish people, the resistance to the Third Reich and the
+Holocaust by both Jewish and non-Jewish people and the various
+trials that occurred after the end of World War II;
+(c) Developing the respect of pupils for cultural diversity and
+helping pupils to gain insight into the importance of international
+human rights for all people;
+(d) Promoting the understanding of pupils of how the Holocaust
+contributed to the need for the term “genocide” and led to
+international legislation that recognized genocide as a crime;
+(e) Communicating the impact of personal responsibility, civic
+engagement and societal responsiveness;
+(f) Stimulating the reflection of pupils on the role and
+responsibility of citizens in democratic societies to combat
+misinformation, indifference and discrimination through the
+development of critical thinking skills and through tools of
+resistance such as protest, reform and celebration;
+(g) Providing pupils with opportunities to contextualize and
+analyze patterns of human behavior by persons and groups who
+belong in one or more categories, including, without limitation,
+perpetrator, collaborator, bystander, victim and rescuer;
+(h) Enabling pupils to understand the ramifications of prejudice,
+racism and stereotyping;
+(i) Preserving the memories of survivors of genocide and
+providing opportunities for pupils to discuss and honor the cultural
+legacies of survivors;
+(j) Providing pupils with a foundation for examining the history
+of discrimination in this State;
+(k) Including in curricula and instructional materials the use of
+personal narratives and multimedia primary source materials, which
+may include, without limitation, video testimony, photographs,
+artwork, diary entries, letters, government documents, maps and
+poems; and
+(l) Exploring the various mechanisms of transitional and
+restorative justice that help humanity move forward in the aftermath
+of genocide.
+4. The subcommittee must be composed of the Superintendent
+of Public Instruction, or his or her designee, and the following
+members appointed by the Superintendent:
+
+-
+
+*AB84*
+
+(a) Three members representing the Governor’s Advisory
+Council on Education Relating to the Holocaust created by
+NRS 233G.020;
+(b) Three members representing nonprofit organizations that
+have developed curricula regarding the Holocaust for use in public
+schools;
+(c) At least one member representing a school district in which
+60,000 or more pupils are enrolled;
+(d) At least one member representing a school district in which
+fewer than 60,000 pupils are enrolled;
+(e) At least one member representing a charter school located in
+this State;
+(f) At least one member representing nonprofit organizations
+that have developed curricula for use in public schools regarding the
+Armenian genocide; and
+(g) At least one member representing nonprofit organizations
+that have developed curricula for use in public schools regarding
+genocides other than the Holocaust and the Armenian genocide.
+5. On or before July 1 of each even-numbered year, the State
+Board shall report its findings and any recommendations to the Joint
+Interim Standing Committee on Education, including, without
+limitation, any recommendations made by the subcommittee
+pursuant to subsection 1, as well as any actions the State Board has
+taken or intends to take to include the instruction in the relevant
+courses pursuant to subsection 2.
+6. On or before August 31 of each even-numbered year, the
+Joint Interim Standing Committee on Education shall consider the
+report submitted by the State Board and prepare and submit a
+written report to the Director of the Legislative Counsel Bureau for
+transmittal to the Legislature concerning the Committee’s
+consideration of the matters described in this section and any
+recommendations for legislation to ensure the instruction described
+in this section is included in the curricula for the relevant courses.
+7. As used in this section:
+(a) “Genocide” means any of the following acts committed with
+intent to destroy, in whole or in part, a national, ethnic, racial or
+religious group and includes, without limitation, genocides and
+other acts of mass atrocities identified by the United States
+Holocaust Memorial Museum:
+(1) Killing members of the group;
+(2) Causing serious bodily or mental harm to members of the
+group;
+(3) Deliberately inflicting on the group conditions of life
+calculated to bring about its physical destruction in whole or in part;
+
+-
+
+*AB84*
+
+(4) Imposing measures intended to prevent births within the
+group; and
+(5) Forcibly transferring children of the group to another
+group.
+(b) “Holocaust” means the systematic, bureaucratic, statesponsored persecution and murder of approximately 6,000,000
+Jewish persons and 5,000,000 other persons by the Nazi regime and
+its collaborators.
+Sec. 15. Chapter 389 of NRS is hereby amended by adding
+thereto the provisions set forth as sections 16 to 19, inclusive, of this
+act.
+Sec. 16. As used in this chapter, unless the context otherwise
+requires:
+1. “Instructional materials” means any medium or manual of
+instruction, including, without limitation, a textbook and software
+for computers, containing a presentation of the principles of a
+subject and used to guide or support curriculum.
+2. “Supplemental instructional materials” means any
+medium or material, including, without limitation, a textbook and
+software for computers, used to reinforce or extend curriculum.
+3. “Unserviceable instructional materials” means any
+instructional materials that have been removed from the list of
+instructional materials approved by the State Board pursuant to
+NRS 389.850 for at least 2 years.
+Sec. 17. 1. The Department shall:
+(a) Establish standards of academic content and performance,
+including, without limitation, a prescription of the resulting level
+of achievement, for all grade levels based upon the content of each
+course, that is expected of pupils for the following courses of
+study:
+(1) English language arts;
+(2) Mathematics;
+(3) Science;
+(4) Social studies, which includes only the subjects of
+history, geography, economics, civics, financial literacy and
+multicultural education;
+(5) The arts;
+(6) Computer education and technology, which includes
+computer science and computational thinking;
+(7) Health;
+(8) Physical education;
+(9) A foreign or world language, which includes, without
+limitation, American Sign Language; and
+(10) American government.
+
+-
+
+*AB84*
+
+(b) Establish a schedule for the periodic review and, if
+necessary, revision of the standards of academic content and
+performance. The review must include, without limitation, the
+review required pursuant to section 34 of this act of the results of
+pupils on the examinations administered pursuant to
+NRS 390.105.
+2. The standards for computer education and technology
+must include a policy for ethical, safe and secure use of computers
+and other electronic devices. The policy must include, without
+limitation:
+(a) The ethical use of computers and other electronic devices,
+including, without limitation:
+(1) Rules of conduct for the acceptable use of the Internet
+and other electronic devices; and
+(2) Methods to ensure the prevention of:
+(I) Cyber-bullying;
+(II) Plagiarism; and
+(III) The theft of information or data in an electronic
+form;
+(b) The safe use of computers and other electronic devices,
+including, without limitation, methods to:
+(1) Avoid cyber-bullying and other unwanted electronic
+communication, including, without limitation, communication
+with a person engaging in predatory conduct to prepare a pupil for
+sexual activity or to foster an inappropriate personal or
+professional relationship with a pupil;
+(2) Recognize when an online electronic communication is
+dangerous or potentially dangerous; and
+(3) Report a dangerous or potentially dangerous online
+electronic communication to the appropriate school personnel;
+(c) The secure use of computers and other electronic devices,
+including, without limitation:
+(1) Methods to maintain the security of personally
+identifiable information and financial information, including,
+without
+limitation,
+identifying
+unsolicited
+electronic
+communication which is sent for the purpose of obtaining such
+information for an unlawful purpose;
+(2) The necessity for secure passwords or other unique
+identifiers;
+(3) The effects of a computer contaminant;
+(4) Methods to identify unsolicited commercial material;
+and
+(5) The dangers associated with social networking Internet
+websites; and
+
+-
+
+*AB84*
+
+(d) A designation of the level of detail of instruction that is
+appropriate based on the grade level of pupils who receive the
+instruction.
+3. The standards for social studies must include multicultural
+education, including, without limitation, information relating to
+contributions made by men and women from various racial and
+ethnic backgrounds. The Department shall consult with members
+of the community who represent the racial and ethnic diversity of
+this State in developing such standards.
+4. The standards for health must include mental health and
+the relationship between mental health and physical health.
+5. The Department shall ensure that the standards of
+academic content and performance established pursuant to this
+section incorporate, without limitation, the instruction required
+pursuant to NRS 389.061 and 389.074 for any course of study:
+(a) For which such standards of academic content and
+performance have been established; and
+(b) In which such instruction is provided.
+6. The Department shall forward to the State Board the
+standards of academic content and performance established by the
+Department for each course of study. The State Board shall:
+(a) Adopt the standards for each course of study, as submitted
+by the Department; or
+(b) If the State Board objects to the standards for a course of
+study or a particular grade level for a course of study, return those
+standards to the Department with a written explanation setting
+forth the reason for the objection.
+7. If the State Board returns to the Department the standards
+of academic content and performance for a course of study or a
+grade level, the Department shall:
+(a) Consider the objection provided by the State Board and
+determine whether to revise the standards based upon the
+objection; and
+(b) Return the standards or the revised standards, as
+applicable, to the State Board.
+ The State Board shall adopt the standards of academic content
+and performance or the revised standards, as applicable.
+8. The Department shall work in cooperation with the State
+Board to prescribe the examinations required by NRS 390.105.
+9. As used in this section:
+(a) “Computer contaminant” has the meaning ascribed to it in
+NRS 205.4737.
+(b) “Cyber-bullying” has the meaning ascribed to it in
+NRS 388.123.
+
+-
+
+*AB84*
+
+(c) “Electronic communication” has the meaning ascribed to it
+in NRS 388.124.
+(d) “Personally identifiable information” has the meaning
+ascribed to it in 34 C.F.R. § 99.3.
+Sec. 18. The board of trustees of each school district and the
+governing body of each charter school shall conduct a periodic
+review of the courses of study offered in the public schools of the
+school district or the charter school, as applicable, to determine
+whether the courses of study comply with the standards of
+academic content and performance established by the Department
+pursuant to section 17 of this act and if revision of the courses of
+study is necessary to ensure compliance.
+Sec. 19. The Department shall make recommendations to the
+board of trustees of each school district and the governing body of
+each charter school and adopt regulations, as necessary, to
+support a clear, comprehensive and structured framework for
+delivering instruction based on the standards of academic content
+and performance established pursuant to section 17 of this act.
+Sec. 20. NRS 389.003 is hereby amended to read as follows:
+389.003 1. Except as otherwise provided in NRS 389.041,
+boards of trustees of school districts in this State shall enforce in
+schools [the] :
+(a) The standards of academic content and performance
+established by the Department pursuant to section 17 of this act
+and the courses of study related to those standards;
+(b) The courses of study prescribed and adopted by the State
+Board [.] ;
+(c) For all courses of study in English language arts,
+mathematics and science, the use of approved high-quality
+instructional materials included on the list maintained pursuant to
+paragraph (b) of subsection 1 of NRS 389.026; and
+(d) For all other courses of study for which standards of
+academic content and performance have been established
+pursuant to section 17 of this act, the use of instructional
+materials that align with such standards, including, without
+limitation, instructional materials included in the list maintained
+pursuant to paragraph (c) of subsection 1 of NRS 389.026.
+2. The governing body of a charter school in this State shall
+enforce in the charter school the standards of academic content
+and performance established by the Department pursuant to
+section 17 of this act.
+Sec. 21. NRS 389.026 is hereby amended to read as follows:
+389.026 1. The State Board shall [develop a model
+curriculum for the subject areas of English language arts and
+
+-
+
+*AB84*
+
+mathematics for each grade level in kindergarten and grades 1 to 12,
+inclusive. The State Board shall use] :
+(a) Establish criteria for the approval of instructional
+materials pursuant to NRS 389.850 for all courses of study for
+which the Department has established standards of academic
+content and performance pursuant to section 17 of this act;
+(b) For all courses of study in English language arts,
+mathematics and science, maintain a list of high-quality
+instructional materials aligned with the standards of academic
+content and performance established by the Department pursuant
+to section 17 of this act which have been approved pursuant to
+paragraph (a) and NRS 389.850;
+(c) For all other courses of study for which the Department
+has established standards of academic content and performance
+pursuant to section 17 of this act, maintain a list of instructional
+materials aligned with the applicable standards for use in tier-one
+instruction which have been approved pursuant to paragraph (a)
+and NRS 389.850;
+(d) Support school districts in this State in the use of:
+(1) Approved high-quality instructional materials through
+professional learning systems for tier-one instruction in all
+courses of study in English language arts, mathematics and
+science; and
+(2) Approved instructional materials through professional
+learning systems for tier-one instruction in all other courses of
+study for which the Department has established standards of
+academic content and performance pursuant to section 17 of this
+act;
+(e) Conduct a review of the lists required to be maintained
+pursuant to paragraphs (b) and (c) at the frequency with which
+the related standards of academic content and performance are
+reviewed or revised by the Department pursuant to section 17 of
+this act to ensure such lists remain aligned with the applicable
+standards of academic content and performance; and
+(f) Use the results of the pilot program established pursuant to
+NRS 389.047 to determine whether the [model curriculum] highquality instructional materials included on the list maintained
+pursuant to paragraph (b) for the subject area of English language
+arts for each grade level in kindergarten and grades 1, 2 and 3
+should include, without limitation, phonics-based instruction and the
+integration of science, technology, engineering and mathematics
+into instruction in English language arts.
+2. The Department shall provide [each model curriculum
+developed] the lists maintained pursuant to paragraphs (b) and (c)
+of subsection 1 [,] to:
+
+-
+
+*AB84*
+
+(a) The board of trustees of each school district; [and]
+(b) The governing body of each regional training program for
+the professional development of teachers and administrators [.
+3. The Department shall provide to the] ; and
+(c) The governing body of each charter school [the model
+curriculum developed pursuant to subsection 1,] for the grade levels
+taught at the charter school.
+[4.] 3. The board of trustees of each school district shall make
+available to each public school within the school district [the model
+curriculum] for the grade levels taught at the public school [.
+5.] :
+(a) Approved high-quality instructional materials included on
+the list maintained pursuant to paragraph (b) of subsection 1 for
+all courses of study in English language arts, mathematics and
+science; and
+(b) Approved instructional materials included on the list
+maintained pursuant to paragraph (c) of subsection 1 for all other
+courses of study for which the Department has established
+standards of academic content and performance pursuant to
+section 17 of this act.
+4. The
+[model
+curriculum]
+approved
+high-quality
+instructional materials included in the list maintained pursuant to
+paragraph (b) of subsection 1 for all courses of study in English
+language arts, mathematics and science and the approved
+instructional materials included in the list maintained pursuant to
+paragraph (c) of subsection 1 for all other courses of study may be
+used as a guide by teachers and administrators in developing class
+lesson plans to ensure compliance with the [academic] standards
+[adopted for English language arts and mathematics.] of academic
+content and performance established by the Department pursuant
+to section 17 of this act.
+[6.] 5. The governing body of each regional training program
+for the professional development of teachers and administrators
+[may] shall use [the model curriculum] approved high-quality
+instructional materials included in the list maintained pursuant to
+paragraph (b) of subsection 1 for all courses of study in English
+language arts, mathematics and science and approved
+instructional materials included in the list maintained pursuant to
+paragraph (c) of subsection 1 for all other courses of study in the
+provision of training to teachers and administrators to ensure
+[compliance] :
+(a) Compliance with the [academic] standards [adopted for
+English language arts and mathematics.] of academic content and
+performance established by the Department pursuant to section 17
+of this act; and
+
+-
+
+*AB84*
+
+(b) Alignment with a program of multi-tiered systems of
+support.
+6. The State Board may adopt any regulations necessary to
+carry out the provisions of this section.
+7. As used in this section:
+(a) “Professional learning system” means a process and
+framework that ensures teachers and other educational personnel
+have the time, tools and resources to advance pupil learning.
+(b) “Tier-one instruction” means the core, universal
+instruction that all pupils receive as the foundational level of
+instruction before any supplemental supports are added to
+instruction.
+Sec. 22. NRS 389.031 is hereby amended to read as follows:
+389.031 1. The Department, in consultation with persons and
+organizations who possess knowledge and expertise in the teaching
+of personal safety of children, shall develop:
+(a) Age-appropriate [curriculum] instructional materials and
+standards of academic content based on best practices for teaching
+the personal safety of children to pupils in kindergarten and grades 1
+to 12, inclusive.
+(b) Recommendations to assist a school district or charter school
+in developing:
+(1) A training plan to ensure that at least one employee at
+each school, as designated by the principal, receives training on the
+personal safety of children;
+(2) Educational materials and information to be distributed to
+parents, guardians or other caretakers of pupils regarding the
+personal safety of children and how and when to teach and reinforce
+concepts and skills of the personal safety of children; and
+(3) Policies and procedures for the referral of a child who has
+reported or experienced an incident that did or could have
+threatened his or her personal safety, and his or her family or
+guardian, if appropriate, to various services, including, without
+limitation, counseling or any other available services or resources.
+(c) Recommendations of existing research-based programs and
+curriculum samples to be considered for implementation.
+2. The Department [will] shall review the instructional
+materials, standards of academic content and recommendations
+developed pursuant to subsection 1 [on an annual basis] at least
+once every 3 years after the development of such instructional
+materials, standards of academic content and recommendations to
+ensure that those instructional materials, standards of academic
+content and recommendations contain current information.
+
+-
+
+*AB84*
+
+3. The Department may apply for and accept grants, gifts,
+donations, bequests or devises from any public or private source to
+carry out the provisions of this section.
+4. As used in this section, “personal safety of children” means
+an age-appropriate recognition of various hazards and dangers that
+are particular to children, including, without limitation, the danger
+associated with unsafe persons, both known and unknown to the
+child, abuse, becoming lost or separated from a parent or guardian,
+and an awareness of age-appropriate steps a child may take to avoid,
+lessen or alleviate those hazards and dangers, including, without
+limitation, reporting threats of harm to a responsible adult.
+Sec. 23. NRS 389.033 is hereby amended to read as follows:
+389.033 The Department shall [develop,] select, maintain and
+publish on an Internet website maintained by the Department a list
+of evidence-based [curricula and programs] instructional materials
+and community resources concerning the prevention of substance
+misuse and substance use disorders.
+Sec. 24. NRS 389.0375 is hereby amended to read as follows:
+389.0375 1. The Department shall [:
+(a) Develop] develop and make available to school districts,
+charter schools and university schools for profoundly gifted pupils
+[an Internet repository of] resources for providing instruction in
+computer science to pupils in all grades. The [repository must
+contain, without limitation,] resources made available pursuant to
+this section must include, without limitation:
+(a) Resources
+providing
+instruction
+concerning
+computational thinking and computer coding ; [.]
+(b) [Assist school districts, charter schools and university
+schools for profoundly gifted pupils as necessary to establish
+programs of instruction in computer science, including, without
+limitation, the courses required by NRS 389.037, that meet the
+needs of pupils enrolled in the school district, charter school or
+university school for profoundly gifted pupils, as applicable.] The
+standards of academic content and performance for computer
+education and technology established by the Department pursuant
+to section 17 of this act;
+(c) The instructional materials included on the list maintained
+by the State Board pursuant to paragraph (c) of subsection 1 of
+NRS 389.026; and
+(d) Community resources related to instruction in computer
+science.
+2. As used in this section:
+(a) “Computational thinking” means problem-solving skills and
+techniques commonly used by software engineers when writing
+programs for computer applications. Such skills and techniques
+
+-
+
+*AB84*
+
+include, without limitation, decomposition, pattern recognition,
+pattern generalization and designing algorithms.
+(b) “Computer coding” means the process of writing script for a
+computer program or mobile electronic device.
+Sec. 25. NRS 389.046 is hereby amended to read as follows:
+389.046 The Superintendent of Public Instruction, working
+with the American Indian tribes, shall establish programs and
+[curricula] develop instructional materials and community
+resources designed to meet the special educational needs of
+American Indians in this state.
+Sec. 26. NRS 389.054 is hereby amended to read as follows:
+389.054 1. In all public schools, the Caliente Youth Center,
+the Nevada Youth Training Center and any other state facility for
+the detention of children that is operated pursuant to title 5 of NRS,
+instruction [must be given,] in American government [, including,]
+must be provided. Such instruction must be aligned with the
+standards of academic content and performance for courses of
+study in American government established by the Department
+pursuant to section 17 of this act and must include, without
+limitation, instruction on:
+(a) The essentials of:
+(1) The Constitution of the United States, including, without
+limitation, the Bill of Rights;
+(2) The Constitution of the State of Nevada; and
+(3) The Declaration of Independence;
+(b) The origin and history of the Constitutions;
+(c) The study of and devotion to American institutions and
+ideals; and
+(d) Civics.
+2. Except as otherwise provided in NRS 388C.120, the
+instruction required in subsection 1 must be given during at least 1
+year of the elementary school grades and for a period of at least 1
+year in all high schools.
+Sec. 27. NRS 389.057 is hereby amended to read as follows:
+389.057 Except as otherwise provided in NRS 388C.120,
+instruction in American history, [including,] aligned with the
+standards of academic content and performance established by the
+Department pursuant to section 17 of this act, must be provided in
+all public schools for a period of at least 1 year and include,
+without limitation, instruction on the history of the:
+1. Constitution of the United States, including, without
+limitation, the Bill of Rights;
+2. State of Nevada, including, without limitation, the
+Constitution of the State of Nevada; and
+3. Declaration of Independence . [,
+
+-
+
+*AB84*
+
+ must be taught in all of the public schools in the State of Nevada
+for a period of at least 1 year.]
+Sec. 28. NRS 389.061 is hereby amended to read as follows:
+389.061 1. The board of trustees of each school district and
+the governing body of each charter school shall ensure that
+instruction is provided to pupils enrolled in kindergarten through
+grade 12 in each public school within the school district or in the
+charter school, as applicable, on the history and contributions to
+science, the arts and humanities of:
+(a) Native Americans and Native American tribes;
+(b) Persons of marginalized sexual orientation or gender
+identity;
+(c) Persons with disabilities;
+(d) Persons from various racial and ethnic backgrounds,
+including, without limitation, persons who are African-American,
+Basque, Hispanic or Asian or Pacific Islander;
+(e) Persons from various socioeconomic statuses;
+(f) Immigrants or refugees;
+(g) Persons from various religious backgrounds; and
+(h) Any other group of persons the board of trustees of a school
+district or the governing body of a charter school deems appropriate.
+2. The instruction required by subsection 1 must : [be:]
+(a) [Age-appropriate; and] Be age-appropriate;
+(b) [Included] Be included within one or more courses of study
+for which the [Council] Department has established the relevant
+standards of academic content and performance [.] ; and
+(c) Adhere to standards of academic content and performance
+established for such instruction pursuant to section 17 of this act.
+Sec. 29. NRS 389.074 is hereby amended to read as follows:
+389.074 1. The board of trustees of each school district and
+the governing body of each charter school shall ensure that
+instruction in financial literacy is provided to pupils enrolled in
+grades 3 to 12, inclusive, in each public school within the school
+district or in the charter school, as applicable. The instruction must
+include, without limitation:
+(a) The skills necessary to develop financial responsibility,
+including, without limitation:
+(1) Making reasonable financial decisions by analyzing the
+alternatives and consequences of those financial decisions;
+(2) Locating and evaluating financial information from
+various sources;
+(3) Judging the quality of services offered by a financial
+institution;
+(4) Developing communication strategies to discuss financial
+issues;
+
+-
+
+*AB84*
+
+(5) Controlling personal information; and
+(6) Reviewing and summarizing federal and state consumer
+protection laws.
+(b) The skills necessary to manage finances, including, without
+limitation:
+(1) Developing a plan for spending and saving;
+(2) Developing a system for keeping and using financial
+records; and
+(3) Developing a personal financial plan.
+(c) The skills necessary to understand the use of credit and the
+incurrence of debt, including, without limitation:
+(1) Identifying the costs and benefits of various types of
+credit;
+(2) Understanding the methods to manage debt and the
+consequences of acquiring debt;
+(3) Understanding how interest rates, compounding
+frequency and the terms of a loan can affect the cost of credit;
+(4) Completing an application for a loan;
+(5) Understanding different types of loans, including, without
+limitation, payday loans, automobile loans, student loans and
+mortgages;
+(6) Explaining the purpose of a credit report, including,
+without limitation, the manner in which a credit report is used by
+lenders;
+(7) Describing the rights of a borrower regarding his or her
+credit report;
+(8) Identifying methods to avoid and resolve debt problems;
+and
+(9) Reviewing and summarizing federal and state consumer
+credit protection laws.
+(d) The skills necessary to understand the basic principles of
+saving and investing, including, without limitation:
+(1) Understanding how saving and investing contribute to
+financial well-being;
+(2) Understanding the methods of investing and alternatives
+to investing;
+(3) Understanding how to buy and sell investments;
+(4) Understanding compound interest, including, without
+limitation, in the context of investments;
+(5) Understanding various types of securities, including,
+without limitation, stocks and bonds; and
+(6) Understanding how the regulation of financial institutions
+protects investors.
+(e) The skills necessary to prevent and limit the consequences of
+identity theft and fraud.
+
+-
+
+*AB84*
+
+(f) The skills necessary to understand the basic assessment of
+taxes, including, without limitation, understanding the matter in
+which taxes are computed by local, state and federal governmental
+entities.
+(g) The skills necessary to understand the basic principles of
+insurance, including, without limitation:
+(1) Understanding the function of various insurance policies;
+and
+(2) Determining the quality of an insurance provider.
+(h) The skills necessary to plan for higher education and career
+choices, including, without limitation:
+(1) Information concerning institutions of higher education
+and college preparedness;
+(2) Information concerning career options;
+(3) Writing a resume;
+(4) Information concerning opportunities for financial aid,
+including the Free Application for Federal Student Aid and the
+programs of the Western Interstate Commission for Higher
+Education, and the manner in which to qualify for such
+opportunities;
+(5) Information concerning scholarship opportunities,
+including, without limitation, the Governor Guinn Millennium
+Scholarship Program and Silver State Opportunity Grant Program;
+and
+(6) Information concerning prepaid tuition and college
+savings programs and plans established pursuant to chapter 353B of
+NRS and section 529 of the Internal Revenue Code, 26 U.S.C. §
+529.
+2. The instruction required by subsection 1 must be:
+(a) Age-appropriate; and
+(b) Included within a course of study for which the [Council]
+Department has established the relevant standards of academic
+content and performance, including, without limitation, a course of
+study in economics, mathematics or social studies.
+3. The board of trustees of each school district and the
+governing body of each charter school in which pupils are enrolled
+in any grade of grades 3 to 12, inclusive, shall encourage:
+(a) Persons to volunteer time, expertise and resources to assist a
+school district, governing body of a charter school, public school or
+teacher in the provision of instruction in financial literacy; and
+(b) Partnerships between a school district or charter school and
+relevant persons, businesses or entities in which those persons,
+businesses or entities provide the resources necessary to provide
+instruction in financial literacy.
+
+-
+
+*AB84*
+
+Sec. 30. NRS 389.074 is hereby amended to read as follows:
+389.074 1. The board of trustees of each school district and
+the governing body of each charter school shall ensure that
+instruction in financial literacy is provided to pupils enrolled in
+kindergarten and grades [3] 1 to 12, inclusive, in each public
+school within the school district or in the charter school, as
+applicable. The instruction must include, without limitation:
+(a) The skills necessary to develop financial responsibility,
+including, without limitation:
+(1) Making reasonable financial decisions by analyzing the
+alternatives and consequences of those financial decisions;
+(2) Locating and evaluating financial information from
+various sources;
+(3) Judging the quality of services offered by a financial
+institution;
+(4) Developing communication strategies to discuss financial
+issues;
+(5) Controlling personal information; and
+(6) Reviewing and summarizing federal and state consumer
+protection laws.
+(b) The skills necessary to manage finances, including, without
+limitation:
+(1) Developing a plan for spending and saving;
+(2) Developing a system for keeping and using financial
+records; and
+(3) Developing a personal financial plan that includes,
+without limitation, understanding and budgeting for the costs of
+housing, transportation and health care.
+(c) The skills necessary to understand the use of credit and the
+incurrence of debt, including, without limitation:
+(1) Identifying the costs and benefits of various types of
+credit;
+(2) Understanding the methods to manage debt and the
+consequences of acquiring debt;
+(3) Understanding how interest rates, compounding
+frequency and the terms of a loan can affect the cost of credit;
+(4) Completing an application for a loan;
+(5) Understanding different types of loans, including, without
+limitation, payday loans, automobile loans, student loans and
+mortgages;
+(6) Explaining the purpose of a credit report, including,
+without limitation, the manner in which a credit report is used by
+lenders;
+(7) Describing the rights of a borrower regarding his or her
+credit report;
+
+-
+
+*AB84*
+
+(8) Identifying methods to avoid and resolve debt problems;
+and
+(9) Reviewing and summarizing federal and state consumer
+credit protection laws.
+(d) The skills necessary to understand the basic principles of
+saving and investing, including, without limitation:
+(1) Understanding how saving and investing contribute to
+financial well-being;
+(2) Understanding the methods of investing and alternatives
+to investing;
+(3) Understanding how to buy and sell investments;
+(4) Understanding compound interest, including, without
+limitation, in the context of investments;
+(5) Understanding various types of securities, including,
+without limitation, stocks and bonds; and
+(6) Understanding how the regulation of financial institutions
+protects investors.
+(e) The skills necessary to prevent and limit the consequences of
+identity theft and fraud.
+(f) The skills necessary to understand the basic assessment of
+taxes, including, without limitation, understanding the matter in
+which taxes are computed by local, state and federal governmental
+entities.
+(g) The skills necessary to understand the basic principles of
+insurance, including, without limitation:
+(1) Understanding the function of various insurance policies;
+and
+(2) Determining the quality of an insurance provider.
+(h) The skills necessary to plan for higher education and career
+choices, including, without limitation:
+(1) Information concerning institutions of higher education
+and college preparedness;
+(2) Information concerning career options;
+(3) Writing a resume;
+(4) Information concerning opportunities for financial aid,
+including the Free Application for Federal Student Aid and the
+programs of the Western Interstate Commission for Higher
+Education, and the manner in which to qualify for such
+opportunities;
+(5) Information concerning scholarship opportunities,
+including, without limitation, the Governor Guinn Millennium
+Scholarship Program and Silver State Opportunity Grant Program;
+and
+(6) Information concerning prepaid tuition and college
+savings programs and plans established pursuant to chapter 353B of
+
+-
+
+*AB84*
+
+NRS and section 529 of the Internal Revenue Code, 26 U.S.C. §
+529.
+2. The instruction required by subsection 1 must be:
+(a) Age-appropriate; and
+(b) Included within a course of study for which the Department
+has established the relevant standards of academic content and
+performance, including, without limitation, a course of study in
+economics, mathematics or social studies.
+3. The board of trustees of each school district and the
+governing body of each charter school in which pupils are enrolled
+in [any grade of] kindergarten and grades [3] 1 to 12, inclusive,
+shall encourage:
+(a) Persons to volunteer time, expertise and resources to assist a
+school district, governing body of a charter school, public school or
+teacher in the provision of instruction in financial literacy; and
+(b) Partnerships between a school district or charter school and
+relevant persons, businesses or entities in which those persons,
+businesses or entities provide the resources necessary to provide
+instruction in financial literacy.
+Sec. 31. NRS 389.850 is hereby amended to read as follows:
+389.850 1. The State Board shall make the final [selection]
+approval of all [textbooks] instructional materials to be used in the
+public schools in this State, except for charter schools. The State
+Board shall use the criteria established pursuant to paragraph (a)
+of subsection 1 of NRS 389.026 when determining whether to
+approve any instructional materials pursuant to this section. If the
+instructional materials proposed for approval are in a subject area
+for which standards of academic content and performance have
+been established by the Department pursuant to section 17 of this
+act, the State Board shall not approve the instructional materials
+unless the State Board determines that the instructional materials
+adequately support the standards of academic content and
+performance for that subject area.
+2. [A textbook] Instructional materials must not be [selected]
+approved by the State Board pursuant to subsection 1 for use in
+[the] public schools [in classes] in [literature, history or social
+sciences unless it] courses of study in English language arts and
+social studies unless the State Board determines that the
+instructional materials accurately [portrays] portray the cultural
+and racial diversity of our society, including lessons on the
+contributions made to our society by men and women from various
+racial and ethnic backgrounds.
+3. Instructional materials [, including, without limitation, a
+textbook,] must not be [selected] approved by the State Board
+pursuant to subsection 1 for use in [the] public schools unless the
+
+-
+
+*AB84*
+
+State Board determines that the instructional materials accurately
+portray the history and contributions to science, the arts and
+humanities of the groups of persons described in NRS 389.061.
+Sec. 32. NRS 389.870 is hereby amended to read as follows:
+389.870 Boards of trustees of school districts in this State shall
+enforce in the public schools, excluding charter schools, the use of
+[textbooks] instructional materials prescribed and [adopted]
+approved by the State Board [.] , including, without limitation, the
+use of instructional materials included on the lists maintained
+pursuant to paragraphs (b) and (c) of subsection 1 of
+NRS 389.026.
+Sec. 33. NRS 389.880 is hereby amended to read as follows:
+389.880 1. Except as otherwise provided in subsection 2, the
+[textbooks adopted] instructional materials approved by the State
+Board pursuant to NRS 389.850 must be used in the public schools
+in this State, and no other [books] instructional materials may be
+used as [basic textbooks.] instructional materials.
+2. This section does not prohibit:
+(a) The continued use of such [textbooks] instructional
+materials previously approved until they become unserviceable [.]
+instructional materials.
+(b) The use of supplemental [textbooks] instructional materials
+purchased by a school district with the approval of the
+Superintendent of Public Instruction.
+(c) After approval by the State Board, the temporary use of
+[textbooks] instructional materials for tryout purposes.
+(d) A charter school from using [textbooks] instructional
+materials other than those [adopted] approved for use by the State
+Board.
+3. Any school officer or teacher who violates the provisions of
+NRS [389.840 to] 389.850, 389.870 and 389.880 [, inclusive,] or
+knowingly fails to follow the regulations of the State Board relating
+to use of [textbooks] instructional materials shall be punished by a
+fine of not more than $250.
+4. All superintendents, principals, teachers and school officers
+are charged with the execution of this section.
+Sec. 34. Chapter 390 of NRS is hereby amended by adding
+thereto a new section to read as follows:
+1. Each year, the Department shall, for each school in a
+school district and each charter school that is located within a
+school district, review the results of pupils on the examinations
+administered pursuant to NRS 390.105, including, without
+limitation, results for the current school year and a comparison of
+the progress, if any, made by the pupils enrolled in the school from
+preceding school years.
+
+-
+
+*AB84*
+
+2. After the completion of the review required pursuant to
+subsection 1, the Department shall evaluate:
+(a) Whether the standards of academic content and
+performance established by the Department pursuant to section 17
+of this act require revision; and
+(b) The success of pupils, as measured by the results of the
+examinations, in achieving the standards of performance
+established by the Department pursuant to section 17 of this act.
+3. The Department shall report the results of the evaluation
+conducted pursuant to subsection 2 to the State Board and the
+Joint Interim Standing Committee on Education.
+Sec. 35. NRS 390.105 is hereby amended to read as follows:
+390.105 1. Except as otherwise provided in subsection 6, the
+State Board shall prescribe examinations that comply with 20
+U.S.C. § 6311(b)(2) and that measure the achievement and
+proficiency of pupils:
+(a) For grades 3, 4, 5, 6, 7 and 8, in the standards of academic
+content established by the [Council] Department pursuant to
+section 17 of this act for the subjects of English language arts and
+mathematics.
+(b) For grades 5 and 8, in the standards of academic content
+established by the [Council] Department pursuant to section 17 of
+this act for the subject of science.
+(c) For grades 9, 10, 11 and 12, in the standards of academic
+content established by the [Council] Department pursuant to
+section 17 of this act for the subjects required to comply with 20
+U.S.C. § 6311(b)(2).
+ The examinations prescribed pursuant to this subsection must be
+written, developed, printed and scored by a nationally recognized
+testing company.
+2. In addition to the examinations prescribed pursuant to
+subsection 1, the State Board shall prescribe a writing examination
+for grades 5 and 8 [.] aligned with the standards of academic
+content established by the Department pursuant to section 17 of
+this act.
+3. The Department shall ensure the availability of:
+(a) The examinations prescribed pursuant to subsections 1 and 2
+to pupils in any language in which those examinations are
+published; and
+(b) Authorized supports to pupils who are English learners for
+the examinations prescribed pursuant to subsections 1 and 2.
+4. The State Board shall prescribe:
+(a) The minimum number of school days that must take place
+before the examinations prescribed by the State Board pursuant to
+subsection 1 may be administered to pupils; and
+
+-
+
+*AB84*
+
+(b) The period during which the examinations prescribed by the
+State Board pursuant to subsection 1 must be administered.
+5. The board of trustees of each school district and the
+governing body of each charter school shall administer the
+examinations prescribed by the State Board at such times as
+prescribed by the State Board pursuant to subsection 4. The
+examinations must be:
+(a) Administered in each school in accordance with uniform
+procedures adopted by the State Board. The Department shall
+monitor the school districts and individual schools to ensure
+compliance with the uniform procedures.
+(b) Administered in each school in accordance with the plan
+adopted pursuant to NRS 390.270 by the Department and with the
+plan adopted pursuant to NRS 390.275 by the board of trustees of
+the school district in which the examinations are administered. The
+Department shall monitor the compliance of school districts and
+individual schools with:
+(1) The plan adopted by the Department; and
+(2) The plan adopted by the board of trustees of the
+applicable school district, to the extent that the plan adopted by the
+board of trustees of the school district is consistent with the plan
+adopted by the Department.
+6. The Department may temporarily waive or otherwise pause
+the requirement to administer examinations that comply with 20
+U.S.C. § 6311(b)(2) pursuant to this section if the United States
+Department of Education grants a waiver from or otherwise pauses
+the requirements of 20 U.S.C. § 6311(b)(2).
+Sec. 36. NRS 390.600 is hereby amended to read as follows:
+390.600 1. The State Board shall adopt regulations that
+prescribe the criteria for a pupil to receive a standard high school
+diploma, which must include, without limitation, the requirement
+that:
+(a) A pupil enrolled in grade 11 take the college and career
+readiness assessment administered pursuant to NRS 390.610; and
+(b) Commencing with the graduating class of 2022 and each
+graduating class thereafter, a pupil successfully complete a course of
+study designed to prepare the pupil for graduation from high school
+and for readiness for college and career.
+2. The criteria prescribed by the State Board pursuant to
+subsection 1 for a pupil to receive a standard high school diploma
+must not include the results of the pupil on the college and career
+readiness assessment administered to the pupil in grade 11 pursuant
+to NRS 390.610.
+3. A pupil with a disability who does not satisfy the
+requirements for receipt of a standard high school diploma
+
+-
+
+*AB84*
+
+prescribed by the State Board pursuant to subsection 1 may receive
+a diploma designated as an:
+(a) Adjusted diploma if the pupil satisfies the requirements set
+forth in his or her individualized education program; or
+(b) Alternative diploma if the pupil:
+(1) Has a significant cognitive disability; [and]
+(2) Participates in an alternate assessment prescribed by the
+State Board [.] ; and
+(3) Earns the minimum number of credits required for a
+pupil to receive an alternative diploma, including, without
+limitation, earning the minimum number of credits prescribed by
+the State Board in courses of study in subject areas for which
+standards of academic content and performance have been
+established by the Department pursuant to section 17 of this act.
+4. If a pupil does not satisfy the requirements to receive a
+standard high school diploma prescribed by the State Board
+pursuant to subsection 1, the pupil must not be issued a certificate of
+attendance or any other document indicating that the pupil attended
+high school but did not satisfy the requirements for such a diploma.
+The provisions of this subsection do not apply to a pupil who
+receives an adjusted diploma or an alternative diploma pursuant to
+subsection 3.
+5. As used in this section, “individualized education program”
+has the meaning ascribed to it in 20 U.S.C. § 1414(d)(1)(A).
+Sec. 37. NRS 390.830 is hereby amended to read as follows:
+390.830 1. The State Board shall:
+(a) In accordance with guidelines established by the National
+Assessment Governing Board and National Center for Education
+Statistics and in accordance with 20 U.S.C. §§ 6301 et seq. and the
+regulations adopted pursuant thereto, adopt regulations requiring the
+schools of this State that are selected by the National Assessment
+Governing Board or the National Center for Education Statistics to
+participate in the examinations of the National Assessment of
+Educational Progress.
+(b) Report the results of those examinations to the:
+(1) Governor;
+(2) Board of trustees of each school district of this State; and
+(3) Joint Interim Standing Committee on Education created
+pursuant to NRS 218E.320.
+(c) Include in the report required pursuant to paragraph (b) an
+analysis and comparison of the results of pupils in this State on the
+examinations required by this section with:
+(1) The results of pupils throughout this country who
+participated in the examinations of the National Assessment of
+Educational Progress; and
+
+-
+
+*AB84*
+
+(2) The results of pupils on the achievement and proficiency
+examinations administered pursuant to this chapter.
+2. If the report required by subsection 1 indicates that the
+percentage of pupils enrolled in the public schools in this State who
+are proficient on the National Assessment of Educational Progress
+differs by more than 10 percent of the pupils who are proficient on
+the examinations administered pursuant to NRS 390.105, the
+Department shall prepare a written report describing the
+discrepancy. The report must include, without limitation, a
+comparison and evaluation of the [standards] :
+(a) Academic content for English language arts, social studies
+and mathematics assessed by the National Assessment of
+Educational Progress with the standards of academic content for
+English language arts, social studies and mathematics established
+by the Department pursuant to section 17 of this act; and
+(b) Standards for proficiency established for the National
+Assessment with the standards for proficiency established for the
+examinations that are administered pursuant to NRS 390.105.
+3. The report prepared by the Department pursuant to
+subsection 2 must be submitted to the:
+(a) Governor; and
+(b) Joint Interim Standing Committee on Education.
+Sec. 38. NRS 391.019 is hereby amended to read as follows:
+391.019 1. The Commission shall adopt regulations:
+(a) Prescribing the qualifications for licensing teachers and other
+educational personnel and the procedures for the issuance and
+renewal of those licenses. The regulations:
+(1) Must include, without limitation, the qualifications for
+licensing teachers pursuant to an alternative route to licensure which
+provides that the required education and training may be provided
+by any qualified provider which has been approved by the
+Commission, including, without limitation, institutions of higher
+education and other providers that operate independently of an
+institution of higher education. The regulations adopted pursuant to
+this subparagraph must:
+(I) Establish the requirements for approval as a qualified
+provider;
+(II) Require a qualified provider to be selective in its
+acceptance of students;
+(III) Require a qualified provider to provide in-person or
+virtual supervised, school-based experiences and ongoing support
+for its students, such as mentoring and coaching;
+(IV) Significantly limit the amount of course work
+required or provide for the waiver of required course work for
+students who achieve certain scores on tests;
+
+-
+
+*AB84*
+
+(V) Allow for the completion in 2 years or less of the
+education and training required under the alternative route to
+licensure;
+(VI) Provide that a person who has completed the
+education and training required under the alternative route to
+licensure and who has satisfied all other requirements for licensure
+may apply for a regular license pursuant to sub-subparagraph (VII)
+regardless of whether the person has received an offer of
+employment from a school district, charter school or private school;
+and
+(VII) Upon the completion by a person of the education
+and training required under the alternative route to licensure and the
+satisfaction of all other requirements for licensure, provide for the
+issuance of a regular license to the person pursuant to the provisions
+of this chapter and the regulations adopted pursuant to this chapter.
+(2) Must include, without limitation, qualifications and
+procedures for licensed teachers and other licensed educational
+personnel to become licensed as an administrator without restricting
+the ability of a person who becomes an administrator pursuant to
+this subparagraph to serve as an administrator.
+(3) Must require an applicant for a license to teach middle
+school or junior high school education or secondary education to
+demonstrate proficiency in a field of specialization or area of
+concentration by successfully completing course work prescribed by
+the Department or completing a subject matter competency
+examination prescribed by the Department with a score deemed
+satisfactory.
+(4) Must not prescribe qualifications which are more
+stringent than the qualifications set forth in NRS 391.0315 for a
+licensed teacher who applies for an additional license in accordance
+with that section.
+(5) Must prescribe qualifications for the receipt of a
+secondary license with an endorsement in career and technical
+education that authorize an applicant to use work experience or a
+license in an area of career and technical education to satisfy
+requirements on the application if he or she has previously listed the
+information on an application for such a license that is no longer
+valid.
+(b) Identifying fields of specialization in teaching which require
+the specialized training of teachers.
+(c) Except as otherwise provided in NRS 391.125, requiring
+teachers to obtain from the Department an endorsement in a field of
+specialization to be eligible to teach in that field of specialization.
+(d) Setting forth the educational requirements a teacher must
+satisfy to qualify for an endorsement in each field of specialization.
+
+-
+
+*AB84*
+
+The regulations must require that, to teach pupils enrolled in
+[kindergarten or grade 1, 2 or 3,] a program of early childhood
+education or elementary school, a teacher must complete a course
+of instruction in [foundational literacy skills] the science of reading
+that satisfies the requirements set forth in regulations adopted by the
+Commission. Such regulations must require that, on or after July 1,
+2028, a person who applies for an initial license to teach [or for the
+renewal of such a license who will teach] pupils enrolled in
+[kindergarten or grade 1, 2 or 3] a program of early childhood
+education or elementary school must have completed a course
+required pursuant to this paragraph . [or professional development
+that is provided at no cost to the teacher or his or her employer by a
+regional training program, as defined in NRS 391A.105.] The
+Commission shall develop regulations to ensure that approved
+teacher preparation programs include in any program of preparation
+for teaching pupils enrolled in [kindergarten or grade 1, 2 or 3] a
+program of early childhood education or elementary school a
+course of instruction in [foundational literacy skills] the science of
+reading that satisfies the requirements set forth in regulations
+adopted by the Commission. The requirements for a course of
+instruction in [foundational literacy] the science of reading must
+include, without limitation:
+(1) Training and instruction in effective methods for teaching
+foundational literacy skills aligned with the science of reading,
+including, without limitation:
+(I) Phonological and phonemic awareness;
+(II) Phonics, including, without limitation, decoding and
+encoding;
+(III) Fluency;
+(IV) Vocabulary; and
+(V) Comprehension;
+(2) Techniques for differentiating literacy instruction, to
+meet the needs of pupils with advanced literacy skills, as well as
+pupils with reading deficiencies, including, without limitation,
+pupils with indicators of dyslexia and pupils with disabilities;
+(3) Implementation of effective literacy instruction using
+high-quality instructional materials in alignment with current
+research on the science of reading;
+(4) Classroom behavior management, trauma-informed
+practices and other developmentally appropriate supports to ensure a
+conducive learning environment for literacy instruction; and
+(5) The use of data concerning pupils, including, without
+limitation, literacy assessments, to make instructional decisions,
+including, without limitation, decisions about improving the
+
+-
+
+*AB84*
+
+effectiveness of classroom reading instruction and the design of
+reading interventions.
+(e) Setting forth the qualifications and requirements for
+obtaining a license or endorsement to teach American Sign
+Language, including, without limitation, being registered with the
+Aging and Disability Services Division of the Department of Human
+Services pursuant to NRS 656A.100 to engage in the practice of
+sign language interpreting in a primary or secondary educational
+setting.
+(f) Requiring teachers and other educational personnel to be
+registered with the Aging and Disability Services Division pursuant
+to NRS 656A.100 to engage in the practice of sign language
+interpreting in a primary or secondary educational setting if they:
+(1) Provide instruction or other educational services; and
+(2) Concurrently engage in the practice of sign language
+interpreting, as defined in NRS 656A.060.
+(g) Prescribing course work on parental involvement and family
+engagement. The Commission shall:
+(1) Work in cooperation with the Office of Parental
+Involvement and Family Engagement created by NRS 385.630 in
+developing the regulations required by this paragraph.
+(2) Establish standards for professional development training
+which may be used to satisfy any course work requirement
+prescribed pursuant to this paragraph.
+(h) Establishing the requirements for obtaining an endorsement
+on the license of a teacher, administrator or other educational
+personnel in cultural competency.
+(i) Authorizing the Superintendent of Public Instruction to issue
+a license by endorsement to an applicant who holds an equivalent
+license or authorization issued by a governmental entity in another
+country if the Superintendent determines that the qualifications for
+the equivalent license or authorization are substantially similar to
+those prescribed pursuant to paragraph (a).
+(j) Establishing the requirements for obtaining an endorsement
+on the license of a teacher, administrator or other educational
+personnel in teaching courses relating to financial literacy.
+(k) Authorizing a person who is employed as a paraprofessional
+and enrolled in a program to become a teacher to complete an
+accelerated program of student teaching in the same or a
+substantially similar area in which the person is employed as a
+paraprofessional while remaining employed as a paraprofessional.
+(l) Requiring the Department to accept a program of student
+teaching or other teaching experience completed in another state or
+foreign country by an applicant for a license if the Department
+
+-
+
+*AB84*
+
+determines that the program or experience substantially fulfills the
+standards of a program of student teaching in this State.
+(m) Authorizing a person who is employed by a public school in
+a position to provide support or other services relating to:
+(1) School psychology, if the person does not hold a license
+or endorsement as a school psychologist but is enrolled in a program
+that would allow the person to obtain such a license or endorsement,
+to complete a program of internship in school psychology or any
+required practicum hours for the purpose of obtaining a license or
+endorsement as a school psychologist while remaining employed in
+such a position.
+(2) School counseling, if the person does not hold a license
+or endorsement as a school counselor but is enrolled in a program
+that would allow the person to obtain such a license or endorsement,
+to complete any required internship or practicum hours for the
+purpose of obtaining a license or endorsement as a school counselor
+while remaining employed in such a position.
+(3) School social work, if the person does not hold a license
+or endorsement as a school social worker but is enrolled in a
+program that would allow the person to obtain such a license or
+endorsement, to complete any required internship or practicum
+hours for the purpose of obtaining a license or endorsement as a
+school social worker while remaining employed in such a position.
+(n) Authorizing a person who has applied for an endorsement as
+a school nurse or school social worker to, during the pendency of
+such application:
+(1) Serve as a school nurse without an endorsement as a
+school nurse if he or she holds a valid license as a registered nurse
+issued by the State Board of Nursing; or
+(2) Serve as a school social worker without an endorsement
+as a school social worker if he or she holds a valid license as a social
+worker issued by the Board of Examiners for Social Workers.
+(o) Requiring that, to teach pupils enrolled in a program of
+bilingual education, a teacher obtain an endorsement to teach pupils
+enrolled in a program of bilingual education. As used in this
+paragraph, “program of bilingual education” has the meaning
+ascribed to it in NRS 391.202.
+(p) Establishing the requirements for a person to obtain a
+provisional license with an endorsement as a registered apprentice,
+including, without limitation, requiring a person to complete a
+teacher preparation program for registered apprentices that is
+approved by the State Apprenticeship Council.
+(q) Establishing the requirements for obtaining an endorsement
+on the license of a teacher, administrator or other educational
+personnel to teach music or art, which must include, in addition to
+
+-
+
+*AB84*
+
+any coursework requirement, a requirement to successfully
+complete a competency test in the subject matter of music or art, as
+applicable, that has been approved by the Commission, at the level
+of competence specified by the Commission.
+(r) Except as otherwise provided in NRS 391.125, requiring a
+teacher to obtain from the Department an endorsement to teach
+music or art to be eligible to teach music or art, as applicable, at an
+elementary school, middle school, junior high school or secondary
+school, except that the Commission shall not require a teacher to
+obtain an endorsement to teach music or art to be eligible to teach
+music or art at an elementary school:
+(1) Located in a school district in which fewer than 200,000
+pupils are enrolled; or
+(2) In which fewer than 500 pupils are enrolled.
+(s) Authorizing a person who is a member of the Armed Forces
+of the United States or a veteran of the Armed Forces of the United
+States who has received certification as an instructor in the Junior
+Reserve Officers’ Training Corps program, as defined in NRS
+391.115, to receive an endorsement to teach pupils enrolled in the
+Junior Reserve Officers’ Training Corps program.
+(t) To carry out the provisions of NRS 391B.010.
+2. The Commission may adopt such other regulations as it
+deems necessary for its own government or to carry out its duties.
+3. Any regulation which increases the amount of education,
+training or experience required for licensing:
+(a) Must, in addition to the requirements for publication in
+chapter 233B of NRS, be publicized before its adoption in a manner
+reasonably calculated to inform those persons affected by the
+change.
+(b) Must not become effective until at least 1 year after the date
+it is adopted by the Commission.
+(c) Is not applicable to a license in effect on the date the
+regulation becomes effective.
+4. Any regulations adopted by the Commission pursuant to
+paragraphs (m) and (n) of subsection 1 must require a school district
+which hires a person pursuant to such regulations to, at the time the
+person is hired, report the hiring to the Department.
+5. When adopting the regulations required by this section, the
+Commission shall consider any changes necessary to improve
+access to licensure or endorsement. Such changes may include,
+without limitation, changes to streamline procedures, consolidate
+requirements or otherwise simplify and improve the process for a
+person who is enrolled in a program for an alternative route to
+licensure or who has completed the education and training required
+for licensure through an alternative route to licensure.
+
+-
+
+*AB84*
+
+Sec. 39. NRS 391.031 is hereby amended to read as follows:
+391.031 1. There are the following kinds of licenses for
+teachers and other educational personnel in this State:
+[1.] (a) A license to teach pupils in a program of early
+childhood education, which authorizes the holder to teach in any
+program of early childhood education in the State [.
+2. Except as otherwise provided in this subsection, a] , except
+as otherwise provided in subsection 2.
+(b) A license to teach elementary education, which authorizes
+the holder to teach in any elementary school in the State [. The
+holder of a license to teach elementary education must have
+completed a course in foundational literacy approved by the
+Commission pursuant to paragraph (d) of subsection 1 of NRS
+391.019 to be eligible to teach pupils in kindergarten or grade 1, 2 or
+on or after July 1, 2028.
+3.] , except as otherwise provided in subsection 2.
+(c) A license to teach middle school or junior high school
+education, which authorizes the holder to teach in his or her major
+or minor field of preparation or in both fields in any middle school
+or junior high school. He or she may teach only in these fields
+unless an exception is approved pursuant to regulations adopted by
+the Commission.
+[4.] (d) A license to teach secondary education, which
+authorizes the holder to teach in his or her major or minor field of
+preparation or in both fields in any secondary school. He or she may
+teach only in these fields unless an exception is approved pursuant
+to regulations adopted by the Commission.
+[5.] (e) A license to teach special education, which authorizes
+the holder to teach pupils with disabilities or gifted and talented
+pupils, or both.
+[6.] (f) A special license, which authorizes the holder to teach
+or perform other educational functions in a school or program as
+designated in the license.
+2. To be eligible to teach pupils enrolled in a program of
+early childhood education or elementary school on or after July 1,
+2028, the holder of the license to teach pupils in a program of
+early childhood education or a license to teach elementary
+education must complete, as applicable:
+(a) A course of instruction in the science of reading approved
+by the Commission pursuant to paragraph (d) of subsection 1 of
+NRS 391.019; or
+(b) Professional development training in the science of reading
+that is approved by the Department pursuant to NRS 391A.386.
+
+-
+
+*AB84*
+
+Sec. 40. NRS 391.038 is hereby amended to read as follows:
+391.038 1. The Commission, in consultation with educational
+institutions in this State which offer courses of study and training
+for the education of teachers, the board of trustees of each school
+district in this State and other educational personnel, shall review
+and evaluate a course of study and training offered by an
+educational institution which is designed to provide the education
+required for:
+(a) The licensure of teachers or other educational personnel;
+(b) The renewal of licenses of teachers or other educational
+personnel; or
+(c) An endorsement in a field of specialization.
+ If the course of study and training meets the requirements
+established by the Commission, it must be approved by the
+Commission. The Commission shall not approve a course of study
+and training unless the course of study and training provides
+education, to the extent deemed necessary by the Commission, to
+teachers or other educational personnel that enables such persons
+to provide instruction aligned with the standards of academic
+content and performance prescribed by the Department pursuant
+to section 17 of this act.
+2. The Commission may review and evaluate such courses of
+study and training itself or may recognize a course of study and
+training approved by a national agency for accreditation acceptable
+to the Commission.
+3. The Commission shall adopt regulations establishing fees
+for the review by the Commission of a course of study and training
+submitted to the Commission by an educational institution.
+4. The Commission, in consultation with educational
+institutions in this State which offer courses of study and training
+for the education of teachers and other educational personnel, shall
+adopt regulations governing the approval by the Commission of
+courses of study and training.
+5. If the Commission denies or withdraws its approval of a
+course of study or training, the educational institution is entitled to a
+hearing and judicial review of the decision of the Commission.
+Sec. 41. NRS 391.260 is hereby amended to read as follows:
+391.260 1. Except as otherwise provided in subsection 2,
+each teacher in the public schools shall enforce the course of study
+as prescribed by law, the use of legally authorized [textbooks,]
+instructional materials, and the rules and regulations prescribed for
+teachers and schools.
+2. The provisions of subsection 1 do not prohibit a charter
+school from:
+
+-
+
+*AB84*
+
+(a) Offering courses of study other than the courses of study
+prescribed by law;
+(b) Using [textbooks] instructional materials other than the
+[textbooks] instructional materials that are legally authorized for
+use in the school district; or
+(c) Enforcing rules and regulations other than the rules and
+regulations prescribed.
+Sec. 42. NRS 391A.125 is hereby amended to read as follows:
+391A.125 1. Based upon the assessment of needs for training
+within the region and priorities of training adopted by the governing
+body pursuant to NRS 391A.175, each regional training program
+shall provide:
+(a) Training for teachers and other licensed educational
+personnel in the:
+(1) Curriculum and instruction required for the standards
+adopted by the State Board;
+(2) Curriculum and instruction recommended by the
+Teachers and Leaders Council of Nevada;
+(3) Culturally relevant pedagogy, taking into account cultural
+diversity and demographic differences throughout this State; [and]
+(4) Whole school improvement and turnaround options
+described in NRS 388.113 to 388.116, inclusive [.] ;
+(5) Standards of academic content and performance
+established by the Department pursuant to section 17 of this act;
+and
+(6) Use of instructional materials aligned with the
+standards of academic content and performance established by
+the Department pursuant to section 17 of this act and approved by
+the State Board pursuant to NRS 389.026.
+(b) Through the Nevada Early Literacy Intervention Program
+established for the regional training program, training for teachers
+who teach kindergarten and grades 1, 2 or 3, literacy coaches,
+reading specialists, reading interventionists and teachers who teach
+English as a second language on methods to teach fundamental
+reading skills, including, without limitation:
+(1) Phonological and phonemic awareness;
+(2) Phonics, including, without limitation, decoding and
+encoding;
+(3) Vocabulary;
+(4) Fluency; and
+(5) Comprehension.
+(c) Training for administrators who conduct the evaluations
+required pursuant to NRS 391.685, 391.690, 391.705 and 391.710
+relating to the manner in which such evaluations are conducted.
+
+-
+
+*AB84*
+
+Such training must be developed in consultation with the Teachers
+and Leaders Council of Nevada created by NRS 391.455.
+(d) Training for teachers, administrators and other licensed
+educational personnel relating to correcting deficiencies and
+addressing recommendations for improvement in performance that
+are identified in the evaluations conducted pursuant to NRS
+391.685, 391.690, 391.705 or 391.710.
+(e) Training for teachers on methods to teach computer literacy
+or computer science to pupils.
+(f) At least one of the following types of training:
+(1) Training for teachers and school administrators in the
+assessment and measurement of pupil achievement and the effective
+methods to analyze the test results and scores of pupils to improve
+the achievement and proficiency of pupils.
+(2) Training for teachers in specific content areas to enable
+the teachers to provide a higher level of instruction in their
+respective fields of teaching. Such training must include instruction
+in effective methods to teach in a content area provided by teachers
+who are considered masters in that content area.
+(3) In addition to the training provided pursuant to paragraph
+(b), training for teachers in the methods to teach basic skills to
+pupils, such as providing instruction in reading with the use of
+phonics and providing instruction in basic skills of mathematics
+computation.
+(g) In accordance with the program established by the Statewide
+Council pursuant to paragraph (b) of subsection 2 of NRS
+391A.135, training for:
+(1) Teachers on how to engage parents and families,
+including, without limitation, disengaged families, in the education
+of their children and to build the capacity of parents and families to
+support the learning and academic achievement of their children.
+(2) Teachers and paraprofessionals on working with parent
+liaisons in public schools to carry out strategies and practices for
+effective parental involvement and family engagement.
+(h) Training and continuing professional development for
+teachers who receive an endorsement to teach courses relating to
+financial literacy pursuant to NRS 391.019 and 396.5198.
+2. The training required pursuant to subsection 1 must:
+(a) Include the activities set forth in 20 U.S.C. § 7801(42), as
+deemed appropriate by the governing body for the type of training
+offered.
+(b) Include appropriate procedures to ensure follow-up training
+for teachers and administrators who have received training through
+the program.
+(c) Incorporate training that addresses the educational needs of:
+
+-
+
+*AB84*
+
+(1) Pupils with disabilities who participate in programs of
+special education; and
+(2) Pupils who are English learners.
+(d) Include instructional practices and strategies that are
+evidence-based and tailored to improve the achievement and
+proficiency of pupils in the core academic subjects, as set forth in
+NRS 389.018.
+3. The governing body of each regional training program shall
+prepare and maintain a list that identifies programs for the
+professional development of teachers and administrators that
+successfully incorporate:
+(a) Fundamental reading skills; [and]
+(b) The standards of academic content and performance
+established by the Department pursuant to section 17 of this act;
+(c) The use of instructional materials aligned with the
+standards of academic content and performance established by
+the Department pursuant to section 17 of this act and approved by
+the State Board pursuant to NRS 389.026; and
+(d) Other training listed in subsection 1.
+ The governing body shall provide a copy of the list on an annual
+basis to school districts for dissemination to teachers and
+administrators.
+4. A regional training program may include model classrooms
+that demonstrate the use of educational technology for teaching and
+learning.
+5. A regional training program may contract with the board of
+trustees of a school district that is served by the regional training
+program as set forth in NRS 391A.120 to provide professional
+development to the teachers and administrators employed by the
+school district that is in addition to the training required by this
+section. Any training provided pursuant to this subsection must
+include the activities set forth in 20 U.S.C. § 7801(42), as deemed
+appropriate by the governing body for the type of training offered.
+6. To the extent money is available from legislative
+appropriation or otherwise, a regional training program may provide
+training to paraprofessionals.
+7. To the extent that money is available, the Department shall
+administer the training required pursuant to paragraph (h) of
+subsection 1.
+8. As used in this section, “paraprofessional” has the meaning
+ascribed to it in NRS 391.008.
+Sec. 43. NRS 391A.190 is hereby amended to read as follows:
+391A.190 1. The governing body of each regional training
+program shall:
+
+-
+
+*AB84*
+
+(a) Establish a method for the evaluation of the success of the
+regional training program, including, without limitation, the Nevada
+Early Literacy Intervention Program. The method must be consistent
+with the uniform procedures and criteria adopted by the Statewide
+Council pursuant to NRS 391A.135 and the standards for
+professional development training adopted by the State Board
+pursuant to subsection 1 of NRS 391A.370.
+(b) On or before September 1 of each year and before submitting
+the annual report pursuant to paragraph (c), submit the annual report
+to the Statewide Council for its review and incorporate into the
+annual report any revisions recommended by the Statewide Council.
+(c) On or before December 1 of each year, submit an annual
+report to the State Board, the board of trustees of each school district
+served by the regional training program, the Commission on
+Professional Standards in Education and the Joint Interim Standing
+Committee on Education that includes, without limitation:
+(1) The priorities for training adopted by the governing body
+pursuant to NRS 391A.175.
+(2) The type of training offered through the regional training
+program in the immediately preceding year.
+(3) The number of teachers and administrators who received
+training through the regional training program in the immediately
+preceding year.
+(4) The number of administrators who received training
+pursuant to paragraph (c) of subsection 1 of NRS 391A.125 in the
+immediately preceding year.
+(5) The number of teachers, administrators and other licensed
+educational personnel who received training pursuant to paragraph
+(d) of subsection 1 of NRS 391A.125 in the immediately preceding
+year.
+(6) The number of teachers who received training pursuant to
+subparagraph (1) of paragraph (g) of subsection 1 of NRS 391A.125
+in the immediately preceding year.
+(7) The number of paraprofessionals, if any, who received
+training through the regional training program in the immediately
+preceding year.
+(8) An evaluation of the effectiveness of the regional training
+program, including, without limitation, the Nevada Early Literacy
+Intervention Program, in accordance with the method established
+pursuant to paragraph (a).
+(9) An evaluation of whether the training included the:
+(I) [Curriculum and instruction required for the common
+core standards adopted] Standards of academic content and
+performance established by the [State Board;] Department
+pursuant to section 17 of this act;
+
+-
+
+*AB84*
+
+(II) Curriculum and instruction recommended by the
+Teachers and Leaders Council of Nevada created by NRS 391.455;
+[and]
+(III) Culturally relevant pedagogy, taking into account
+cultural diversity and demographic differences throughout this State
+[.] ; and
+(IV) Use of instructional materials aligned with the
+standards of academic content and performance established by
+the Department pursuant to section 17 of this act and approved by
+the State Board pursuant to NRS 389.026.
+(10) An evaluation of the effectiveness of training on
+improving the quality of instruction and the achievement of pupils.
+(11) A description of the gifts and grants, if any, received by
+the governing body in the immediately preceding year and the gifts
+and grants, if any, received by the Statewide Council during the
+immediately preceding year on behalf of the regional training
+program. The description must include the manner in which the gifts
+and grants were expended.
+(12) The 5-year plan for the regional training program
+prepared pursuant to NRS 391A.175 and any revisions to the plan
+made by the governing body in the immediately preceding year.
+2. The information included in the annual report pursuant to
+paragraph (c) of subsection 1 must be aggregated for each regional
+training program and disaggregated for each school district served
+by the regional training program.
+3. As used in this section, “paraprofessional” has the meaning
+ascribed to it in NRS 391.008.
+Sec. 44. NRS 391A.386 is hereby amended to read as follows:
+391A.386 1. A school district and the governing body of a
+charter school shall ensure that a course of professional
+development training in the science of reading that is approved by
+the Department is successfully completed by:
+(a) Teachers who [teach] provide instruction to pupils enrolled
+in a program of early childhood education, kindergarten or [grade
+1, 2 or 3;] elementary school;
+(b) Administrators of schools in which pupils are enrolled in a
+program of early childhood education, kindergarten or [grade 1, 2
+or 3 are enrolled] elementary school and other administrators who
+supervise such administrators or are responsible for shaping
+educational systems that impact pupil achievement in reading; and
+(c) Paraprofessionals or other educational personnel who
+[directly serve] provide direct services in the subject area of
+reading to pupils enrolled in a program of early childhood
+education, kindergarten or [grade 1, 2 or 3.] elementary school.
+
+-
+
+*AB84*
+
+2. Any course of professional development training required to
+be completed by an employee pursuant to subsection 1:
+(a) May be provided by [the] :
+(1) The school district or governing body [or through an
+agreement with an] ;
+(2) The Department;
+(3) An institution of higher education or a regional training
+program for the professional development of teachers and
+administrators [.] pursuant to an agreement entered into with such
+an entity; or
+(4) Any other provider selected by the school district or
+governing body and approved by the Department.
+(b) Must be provided at no cost to the employee.
+3. Each teacher who [teaches] provides instruction to pupils
+enrolled in a program of early childhood education, kindergarten
+or [grade 1, 2 or 3,] elementary school and each paraprofessional or
+other educational personnel who [directly serves] provides direct
+services in the subject area of reading to pupils enrolled in a
+program of early childhood education, kindergarten or [grade 1, 2
+or 3,] elementary school and who was employed to teach or serve
+such pupils before August 1, 2025, must successfully complete the
+course of professional development training required by this section
+not later than the end of the 2027-2028 school year. Each teacher
+who [teaches] provides instruction to pupils enrolled in a program
+of early childhood education, kindergarten or [grade 1, 2 or 3,]
+elementary school and each paraprofessional or other educational
+personnel who [directly serves] provides direct services in the
+subject area of reading to pupils enrolled in a program of early
+childhood education, kindergarten or [grade 1, 2 or 3,] elementary
+school and who is employed to teach or serve such pupils on or after
+August 1, 2025, must successfully complete the course of
+professional development training required by this section not later
+than 3 years after the employment start date . [for the teacher or
+paraprofessional.]
+4. Each administrator of a school in which pupils are enrolled
+in a program of early childhood education, kindergarten or [grade
+1, 2 or 3 are enrolled,] elementary school, and any other
+administrator who supervises such administrators or is responsible
+for shaping educational systems that impact pupil achievement in
+reading, and who is employed in such a position before August 1,
+2025, must complete the course of professional development
+training required by this section not later than the end of the 20272028 school year. Each administrator of a school in which pupils
+are enrolled in a program of early childhood education,
+kindergarten or [grade 1, 2 or 3 are enrolled,] elementary school,
+
+-
+
+*AB84*
+
+and any other administrator who supervises such administrators or is
+responsible for shaping educational systems that impact pupil
+achievement in reading, and who is employed in such a position on
+or after August 1, 2025, must complete the course of professional
+development training required by this section not later than 3 years
+after the employment start date of the administrator for that position.
+5. The Department shall develop and post on the Internet
+website maintained by the Department a list of courses of
+professional development training in the science of reading that
+have been approved by the Department.
+6. The board of trustees of each school district and the
+governing body of each charter school shall:
+(a) Maintain such records of the successful completion of
+courses of professional development training required by subsection
+as necessary to ensure compliance with the requirements of this
+section; and
+(b) Provide such records to the Department upon request.
+7. On or before July 1, 2028, and on or before November 1 of
+each subsequent year, the Department shall prepare, and post on the
+Internet website maintained by the Department, a report on the
+compliance of each board of trustees of a school district and
+governing body of a charter school with the requirements of this
+section. The report must contain:
+(a) The number of persons who are required to complete the
+course of professional development training and the percentage of
+such persons who have completed the course of professional
+development training, disaggregated by district;
+(b) A list of the approved providers of courses of professional
+development training and the standards applied by the Department
+to approve such a course; and
+(c) An analysis of trends, challenges and recommendations for
+improving compliance and training outcomes.
+8. On or before July 1, 2028, and on or before November 1 of
+each subsequent year, the Department shall submit the report
+prepared pursuant to subsection 7 to:
+(a) The Governor;
+(b) The State Board;
+(c) The Director of the Legislative Counsel Bureau for
+transmittal to:
+(1) The Joint Interim Standing Committee on Education, if
+the report is submitted in an odd-numbered year; or
+(2) The Senate and Assembly Standing Committees on
+Education, if the report is submitted in an even-numbered year; and
+(d) The board of trustees of each school district and the
+governing body of each charter school.
+
+-
+
+*AB84*
+
+9. The Department may adopt regulations to carry out the
+provisions of this section, including, without limitation, regulations
+to establish standards for the approval of courses of professional
+development in the science of reading and the approval of providers
+of such courses.
+Sec. 45. NRS 392.125 is hereby amended to read as follows:
+392.125 1. Except as otherwise provided in [subsection 4
+and] NRS 392.780, before any pupil enrolled in a public school ,
+including, without limitation, a charter school or a university
+school for profoundly gifted pupils may be retained in the same
+grade rather than promoted to the next higher grade for the
+succeeding school year, the pupil’s teacher and principal must make
+a reasonable effort to arrange a meeting and to meet with the pupil’s
+parents or guardian to discuss the reasons and circumstances.
+2. Except as otherwise provided in NRS 392.780, the teacher
+and the principal in joint agreement have the final authority to retain
+a pupil in the same grade for the succeeding school year.
+3. Except as otherwise provided in subsection 2 of NRS
+392.033 for the promotion of a pupil to high school and in NRS
+392.780, no pupil may be retained more than one time . [in the same
+grade.
+4. Except as otherwise provided in NRS 388A.487, this section
+does not apply to the academic retention of pupils who are enrolled
+in a charter school.]
+Sec. 46. NRS 392.748 is hereby amended to read as follows:
+392.748 As used in NRS 392.748 to 392.790, inclusive, unless
+the context otherwise requires, “subject area of reading” includes,
+without limitation, instruction in the science of reading, including,
+without limitation, instruction on phonological and phonemic
+awareness, decoding skills, reading fluency and vocabulary and
+reading comprehension.
+Sec. 47. NRS 392.750 is hereby amended to read as follows:
+392.750 If a pupil enrolled at a public elementary school in
+kindergarten or grade 1, 2 or 3 or who newly enrolls in a public
+elementary school exhibits a deficiency in the subject area of
+reading based upon state assessments and the observations of the
+pupil’s teacher, the principal of the school must provide written
+notice of the deficiency to the parent or legal guardian of the pupil
+within 30 days after the date on which the deficiency is discovered.
+The written notice must, without limitation:
+1. Identify the educational programs and services that the pupil
+will receive to improve the pupil’s proficiency in the subject area of
+reading, including, without limitation, the programs and services
+included in the plan to improve the literacy of pupils enrolled in
+
+-
+
+*AB84*
+
+elementary school that has been approved by the Department
+pursuant to NRS 388.157;
+2. Explain that if the pupil does not achieve adequate
+proficiency in the subject area of reading before the completion of
+grade 3, the pupil will be retained in grade 3, rather than promoted
+to grade 4, unless the pupil receives a good-cause exemption
+pursuant to NRS 392.785, and the school will provide the pupil with
+intervention services and intensive instruction each year that the
+pupil is enrolled in the elementary school, unless it is determined
+that such services and instruction are no longer necessary;
+3. Describe, explain and, if appropriate, demonstrate the
+strategies which the parent or legal guardian may use at home to
+help improve the proficiency of the pupil in the subject area of
+reading;
+4. Explain that the [uniform] examination in the subject area of
+reading administered pursuant to paragraph (a) of subsection 5 of
+NRS 392.780 is not the only factor used to determine whether the
+pupil will be retained in grade 3 and that other options are available
+for the pupil to demonstrate proficiency if the pupil is eligible for a
+good-cause exemption pursuant to NRS 392.785;
+5. Describe the policy and specific criteria adopted by the
+board of trustees of the school district or governing body of a
+charter school, as applicable, pursuant to NRS 392.765 regarding:
+(a) The provision of intervention services and intensive
+instruction to a pupil enrolled in an elementary school; and
+(b) The promotion of a pupil to grade 4 at any time during the
+school year if the pupil is retained in grade 3 pursuant to
+NRS 392.780;
+6. Include information regarding the English literacy
+development of a pupil who is an English learner;
+7. Describe, explain and, if appropriate, demonstrate the
+strategies which the parent or legal guardian may use at home to
+help improve the English literacy of a pupil who is an English
+learner;
+8. To the extent practicable, be provided in a language that the
+parent or legal guardian can understand;
+9. Explain that a plan to monitor the growth of the pupil in the
+subject area of reading will regularly assess the pupil and the
+elementary school will provide notice to the parent or legal guardian
+the status of the growth of the pupil; and
+10. Explain that services and the programs provided to the
+pupil will be adjusted to improve the deficiency in the subject area
+of reading.
+
+-
+
+*AB84*
+
+Sec. 48. NRS 392.760 is hereby amended to read as follows:
+392.760 1. Except as otherwise provided in this section, an
+elementary school must provide to a pupil enrolled in the school
+intervention services and intensive instruction if the pupil does not
+obtain a score in the subject area of reading on the [uniform]
+examination administered pursuant to paragraph (a) of subsection 5
+of NRS 392.780 that meets the passing score prescribed by the State
+Board. The school must provide such services and instruction to a
+pupil, regardless of whether the pupil is retained in grade 3 pursuant
+to NRS 392.780 or is not retained in grade 3 because a good-cause
+exemption was approved pursuant to NRS 392.785.
+2. The principal of a school, in consultation with the literacy
+specialist designated pursuant to NRS 388.159 and any teacher or
+other person with knowledge and expertise related to providing
+intervention services and intensive instruction to the pupil shall
+ensure that the pupil continues to be provided intervention services
+and intensive instruction in the subject area of reading for as long as
+it is determined to be necessary while the pupil is enrolled at the
+elementary school. Such instruction must include, without
+limitation, strategies based upon evidence-based research that will
+improve proficiency in the subject area of reading.
+3. Each literacy specialist designated pursuant to NRS 388.159
+and any teacher or other person with knowledge and expertise
+relating to providing intervention services and intensive instruction
+to a pupil in the subject area of reading shall, in addition to any
+other duties or responsibilities assigned to him or her, provide
+intervention services and intensive instruction directly to pupils who
+do not obtain a score in the subject area of reading on the [uniform]
+examination administered pursuant to paragraph (a) of subsection 5
+of NRS 392.780 that meets the passing score prescribed by the State
+Board.
+4. Each public school shall offer a pupil who is enrolled in
+grade 2 or grade 3 in the school and does not obtain a score in the
+subject area of reading on the [uniform] examination administered
+pursuant to paragraph (a) of subsection 5 of NRS 392.780 that meets
+the passing score prescribed by the State Board the opportunity to
+enroll in summer school at the public school.
+Sec. 49. NRS 392.780 is hereby amended to read as follows:
+392.780 1. Except as otherwise provided in this section, a
+pupil enrolled in grade 3 must be retained in grade 3, rather than
+promoted to grade 4, if the pupil does not obtain a score in the
+subject area of reading on the [uniform] examination administered
+pursuant to paragraph (a) of subsection 5 that meets the passing
+score prescribed by the State Board.
+
+-
+
+*AB84*
+
+2. If a pupil will be retained in grade 3 pursuant to this section,
+the principal of the school must provide written notice to the parent
+or legal guardian of the pupil that the pupil will be retained in
+grade 3.
+3. The board of trustees of each school district and the
+governing body of a charter school, as applicable, shall develop a
+policy by which the principal of a school may promote a pupil who
+is retained in grade 3 pursuant to this section to grade 4 at any time
+during the school year if the pupil demonstrates adequate
+proficiency in the subject area of reading. The policy must include
+the specific criteria a pupil must satisfy to be eligible for promotion,
+including, without limitation, a reasonable expectation that the
+pupil’s progress will allow him or her to sufficiently master the
+requirements for a fourth-grade reading level. If a pupil is promoted
+after November 1 of a school year, he or she must demonstrate
+proficiency in reading at a level prescribed by the State Board.
+4. If a principal of a school determines that a pupil is not
+academically ready for promotion to grade 4 after being retained in
+grade 3 and the pupil received intensive instructional services
+pursuant to NRS 392.760, the school district in which the pupil is
+enrolled [must] may allow the parent or legal guardian of the pupil
+to decide, in consultation with the principal of the school, whether to
+place the pupil in a transitional setting which is designed to produce
+learning gains sufficient for the pupil to meet the performance
+standards required for grade 4, while continuing to receive
+remediation in the subject area of reading. Such remediation in the
+subject area of reading must continue until the pupil obtains a
+score in the subject area of reading on the criterion-referenced
+examination administered pursuant to NRS 390.105 that meets the
+passing score prescribed by the State Board.
+5. The State Board shall prescribe by regulation:
+(a) [A uniform] An examination for administration in
+kindergarten and grades 1, 2 and 3 to measure the proficiency of
+pupils in the subject area of reading;
+(b) The score which a pupil enrolled in grade 3 must obtain in
+the subject area of reading on the [uniform] examination
+administered pursuant to paragraph (a) to be promoted to grade 4
+without a good-cause exemption; and
+(c) An alternative examination for administration to pupils
+enrolled in grade 3 who do not obtain the passing score in the
+subject area of reading on the [uniform] examination administered
+pursuant to paragraph (a) and the passing score such a pupil must
+obtain on the alternative examination to be promoted to grade 4
+without the approval for a good-cause exemption pursuant to
+NRS 392.785.
+
+-
+
+*AB84*
+
+6. The State Board may, when selecting an examination
+pursuant to subsection 5, consider any assessment prescribed by
+the Department pursuant to paragraph (c) of subsection 3 of
+NRS 388.157.
+Sec. 50. NRS 392.785 is hereby amended to read as follows:
+392.785 1. The superintendent of schools of a school district
+or the governing body of a charter school, as applicable, may
+authorize the promotion of a pupil to grade 4 who would otherwise
+be retained in grade 3 only if the superintendent or governing body,
+as applicable, approves a good-cause exemption for the pupil upon a
+determination by the principal of the school pursuant to subsection 3
+that the pupil is eligible for such an exemption.
+2. A good-cause exemption must be approved for a pupil who
+previously was retained in [grade] kindergarten or grades 1, 2 or 3.
+Any other pupil is eligible for a good-cause exemption if the pupil:
+(a) Demonstrates an acceptable level of proficiency in reading
+on an alternative standardized reading assessment approved by the
+State Board;
+(b) Demonstrates, through a portfolio of the pupil’s work,
+proficiency in reading at grade level, as evidenced by demonstration
+of mastery of the academic standards in reading for grade 3;
+(c) Is an English learner and has received [not] less than [2] 3
+school years of instruction in a program of instruction that teaches
+English [as a second] language [;] acquisition and development;
+(d) Received intensive remediation in the subject area of reading
+for 2 or more years but still demonstrates a deficiency in reading
+and was previously retained in kindergarten or grade 1 or 2 ; [for a
+total of 2 years;]
+(e) Is a pupil with a disability and his or her individualized
+education program indicates that the pupil’s participation in the
+[uniform] examination administered pursuant to paragraph (a) of
+subsection 5 of NRS 392.780 is not appropriate; or
+(f) Is a pupil with a disability and:
+(1) He or she participates in the [uniform] examination
+administered pursuant to paragraph (a) of subsection 5 of NRS
+392.780; or
+(2) His or her individualized education program or plan
+developed in accordance with section 504 of the Rehabilitation Act
+of 1973, 29 U.S.C. § 794, documents that the pupil has received
+intensive remediation in reading for more than 2 years, but he or she
+still demonstrates a deficiency in reading; [and
+(3) He or she was previously retained in kindergarten or
+grade 1, 2 or 3.]
+3. The principal of a school in which a pupil who may be
+retained in grade 3 pursuant to subsection 1 is enrolled shall
+
+-
+
+*AB84*
+
+consider the factors set forth in subsection 2 and determine whether
+the pupil is eligible for a good-cause exemption. In making the
+determination, the principal must consider documentation provided
+by the pupil’s teacher indicating whether the promotion of the pupil
+is appropriate based upon the record of the pupil. Such
+documentation must only consist of the existing plan for monitoring
+the progress of the pupil, the pupil’s individualized education
+program, if applicable, and the pupil’s plan developed in accordance
+with section 504 of the Rehabilitation Act of 1973, 29 U.S.C. § 794,
+if applicable. If the principal determines that promotion of the pupil
+to grade 4 is appropriate, the principal must submit a written
+recommendation to the superintendent of schools of the school
+district or to the governing body of the charter school, as applicable.
+The superintendent of schools or the governing body of the charter
+school, as applicable, shall approve or deny the recommendation of
+the principal and provide written notice to the principal of the
+approval or denial.
+4. A principal who determines that a pupil is eligible for a
+good-cause exemption pursuant to subsection 3 shall notify the
+parent or legal guardian of the pupil if the superintendent of schools
+of the school district or the governing body of the charter school, as
+applicable, has approved the good-cause exemption.
+5. The principal of a school in which a pupil for whom a goodcause exemption is approved pursuant to subsection 3 and who is
+promoted to grade 4 must ensure that the pupil continues to be
+provided intervention services and intensive instruction in the
+subject area of reading pursuant to NRS 392.760.
+6. As used in this section [,“individualized] :
+(a) “Individualized education program” has the meaning
+ascribed to it in 20 U.S.C. § 1414(d)(1)(A).
+(b) “Program of instruction that teaches English language
+acquisition and development” means a program of instruction for
+an English learner which:
+(1) Provides instruction in the English language and other
+courses of study using instruction designed for acquiring
+academic English; and
+(2) Incorporates the cultural aspects of the pupil’s
+experiences in his or her instruction.
+Sec. 51. NRS 393.170 is hereby amended to read as follows:
+393.170 1. The board of trustees of a school district shall
+purchase all new library books and supplies, all new [textbooks] and
+supplementary [schoolbooks] instructional materials which are
+necessary and have been approved by the State Board and school
+supplies necessary to carry out the mandates of the school
+curriculum to be used by the pupils of the school district. The cost
+
+-
+
+*AB84*
+
+of the library books , instructional materials and supplies is a legal
+charge against the school district fund.
+2. All library books and instructional materials purchased by
+the board of trustees must be held as property of the school district,
+and must be loaned to the pupils of the school in the school district
+while pursuing a course of study therein.
+3. The parents and guardians of pupils are responsible for all
+library books , instructional materials and any and all other
+material or equipment loaned to the children in their charge, and
+shall pay to the clerk of the board of trustees, or to any other person
+authorized by the board to receive the same, the full purchase price
+of all such library books, instructional materials and any and all
+other material or equipment destroyed, lost or so damaged as to
+make them unfit for use by other pupils succeeding to their classes.
+The board of trustees shall establish reasonable rules and regulations
+governing the care and custody of such school property, and for the
+payment of fines for damage thereto.
+4. Equipment and materials for use in manual training,
+industrial training and teaching domestic science may be supplied to
+the pupils in the same manner, out of the same fund, and on the
+same terms and conditions as library books [.] or instructional
+materials. No private ownership may be acquired in such equipment
+or material, unless sold in the manner prescribed by law when such
+equipment or material are no longer used or required for the schools
+of the school district.
+5. Authorized supplementary [books] instructional materials
+and [desk books] any and all other material for the use of teachers
+must be purchased under NRS 393.160 to 393.210, inclusive, and
+remain the property of the school district for which they were
+purchased, unless sold in accordance with the provisions of this
+chapter.
+6. The clerk of the board of trustees shall turn over to the
+county treasurer, within 30 days after receiving it, all money,
+collected under the provisions of this section, and the money must
+be credited to the school district fund.
+7. Any person violating any of the provisions of this section is
+guilty of a misdemeanor.
+Sec. 52. NRS 396.5195 is hereby amended to read as follows:
+396.5195 The Board of Regents shall, in cooperation with the
+State Board, ensure that students enrolled in a program developed
+by the System for the education of teachers are provided instruction
+regarding the standards of academic content and performance
+established by the Department of Education pursuant to section 17
+of this act and required of pupils enrolled in high schools in this
+State.
+
+-
+
+*AB84*
+
+Sec. 53. NRS 396.5196 is hereby amended to read as follows:
+396.5196 The Board of Regents may require each institution
+within the System that offers a program of study to satisfy the
+educational requirements for a license to teach elementary [school]
+education to collaborate with the Department and the Commission
+on Professional Standards in Education to develop within the
+program of study a course of instruction in [foundational literacy
+skills] the science of reading that satisfies the requirements adopted
+pursuant to paragraph (d) of subsection 1 of NRS 391.019 to qualify
+to teach kindergarten and grades 1, 2 and 3.
+Sec. 54. NRS 389.038, 389.840 and 389.860 are hereby
+repealed.
+Sec. 55. 1. This section becomes effective upon passage and
+approval.
+2. Sections 1 to 29, inclusive, 31 to 44, inclusive, 46 and 51 to
+54, inclusive, of this act become effective on July 1, 2027.
+3. Sections 30, 45 and 47 to 50, inclusive, of this act become
+effective:
+(a) Upon passage and approval for the purpose of adopting any
+regulations and performing any other preparatory administrative
+tasks that are necessary to carry out the provisions of this act; and
+(b) On July 1, 2028, for all other purposes.
+
+TEXT OF REPEALED SECTIONS
+
+389.038 Review of course and instruction in computer
+education; recommendations to State Board regarding
+approval. The Department shall:
+1. Review each course in computer science submitted to the
+State Board for approval pursuant to NRS 389.037 and all
+instruction in computer education and technology submitted to the
+State Board for approval pursuant to NRS 389.072; and
+2. Make recommendations to the State Board concerning
+whether the course or instruction should be approved.
+389.840 Definitions. As used in NRS 389.840 to 389.880,
+inclusive, unless the context requires otherwise:
+1. “Basic textbook” or “textbook” means any medium or
+manual of instruction, including, without limitation, software for
+computers, containing a presentation of the principles of a subject
+and used as a basis of instruction.
+
+-
+
+*AB84*
+
+2. “Supplemental textbook” means any medium or material,
+including, without limitation, software for computers, used to
+reinforce or extend a basic program of instruction.
+3. A basic or supplemental textbook becomes “unserviceable”
+when 4 years have elapsed since its removal from the adopted list.
+389.860 Contracts by State Board for purchase; provisions
+of contracts.
+1. The State Board may make such contracts for the purchase
+and use of textbooks in the name of the State as it deems necessary
+for the interests of the public schools.
+2. Contracts must:
+(a) Set forth the introductory, exchange and retail price of each
+textbook, which must not exceed the lowest price the publisher has
+charged for the same textbook anywhere in the continental United
+States for similar quantities exclusive of shipping costs.
+(b) Guarantee that there is no subversive or sectarian doctrine, as
+determined by the laws of Nevada and the United States, in any of
+the textbooks covered by the contract.
+H
+
+-
+
+*AB84*

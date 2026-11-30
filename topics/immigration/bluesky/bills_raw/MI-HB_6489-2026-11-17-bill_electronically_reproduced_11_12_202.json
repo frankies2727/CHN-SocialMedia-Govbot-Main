@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 6489",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "Property: conveyances"
+    ],
+    "title": "Property: conveyances; conveyance of Asylum Lake Preserve to Kalamazoo County; provide for. Creates new act."
+  },
+  "id": "HB 6489",
+  "log": {
+    "action": {
+      "description": "bill electronically reproduced 11/12/2026",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-17",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6489"
+        }
+      ]
+    },
+    "bill_id": "HB 6489"
+  },
+  "sources": {
+    "bill": "mi-legislation/country:us/state:mi/sessions/2025-2026/bills/HB6489/metadata.json",
+    "log": "mi-legislation/country:us/state:mi/sessions/2025-2026/bills/HB6489/action_logs.jsonl#20261117T000000Z_bill_electronically_reproduced_11122026"
+  },
+  "timestamp": "20261117T000000Z"
+}

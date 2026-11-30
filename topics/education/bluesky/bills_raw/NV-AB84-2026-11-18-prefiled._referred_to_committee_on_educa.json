@@ -1,0 +1,40 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "AB84",
+    "legislative_session": "84",
+    "title": "Revises provisions relating to education. (BDR 34-228)"
+  },
+  "id": "AB84",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "referral-committee"
+      ],
+      "description": "Prefiled. Referred to Committee on Education. To printer.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-18T08:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Education",
+          "organization_id": "~{\"name\": \"Education\"}"
+        }
+      ],
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13260/Overview"
+        }
+      ]
+    },
+    "bill_id": "AB84"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/AB84/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/AB84/action_logs.jsonl#20261118T080000Z.classification.introduction.lower"
+  },
+  "timestamp": "20261118T080000Z"
+}
