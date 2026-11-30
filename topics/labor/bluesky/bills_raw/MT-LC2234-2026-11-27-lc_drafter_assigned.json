@@ -1,0 +1,33 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC2234",
+    "legislative_session": "2027",
+    "subject": [
+      "Contracts",
+      "Public Contracts"
+    ],
+    "title": "Revise project labor agreement laws"
+  },
+  "id": "LC2234",
+  "log": {
+    "action": {
+      "description": "(LC) Drafter Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-27T15:54:23+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC2234"
+        }
+      ]
+    },
+    "bill_id": "LC2234"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC2234/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC2234/action_logs.jsonl#20261127T155423Z_lc_drafter_assigned"
+  },
+  "timestamp": "20261127T155423Z"
+}

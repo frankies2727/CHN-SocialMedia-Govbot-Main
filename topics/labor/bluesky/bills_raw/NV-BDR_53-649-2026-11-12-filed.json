@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "BDR 53-649",
+    "legislative_session": "84",
+    "title": "Revises provisions governing workers' compensation."
+  },
+  "id": "BDR 53-649",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-12",
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List"
+        }
+      ]
+    },
+    "bill_id": "BDR 53-649"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/BDR53-649/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/BDR53-649/action_logs.jsonl#20261112T000000Z_filed"
+  },
+  "timestamp": "20261112T000000Z"
+}
