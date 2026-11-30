@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 0007",
+    "legislative_session": "115",
+    "subject": [
+      "Boating",
+      "Boats"
+    ],
+    "title": "Boats, Boating - As introduced, enacts the \"Tennessee Certificate of Title for Vessels Act;\" beginning July 1, 2028, requires each owner of a vessel to apply for a certificate of title for the vessel to the wildlife resources agency; establishes a Local Abandoned Vessel Prevention Fund to award grants to local governments for the costs of removal or recovery of abandoned vessels from the waters of Tennessee; makes other related revisions. - Amends TCA Title 10, Chapter 7, Part 5; Section 47-9-311; Title 55 and Title 69."
+  },
+  "id": "SB 0007",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-11-16",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0007&ga=115"
+        }
+      ]
+    },
+    "bill_id": "SB 0007"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/SB0007/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/SB0007/action_logs.jsonl#20261116T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261116T000000Z"
+}

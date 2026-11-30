@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "CER26-0235",
+    "legislative_session": "26",
+    "title": "Transgender Day of Remembrance Recognition Resolution of 2026"
+  },
+  "id": "CER26-0235",
+  "log": {
+    "action": {
+      "classifications": [
+        "became-law"
+      ],
+      "description": "Approved with Resolution Number ACR26-0230",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-10T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/CER26-0235"
+        }
+      ]
+    },
+    "bill_id": "CER26-0235"
+  },
+  "sources": {
+    "bill": "dc-legislation/country:us/state:dc/sessions/26/bills/CER26-0235/metadata.json",
+    "log": "dc-legislation/country:us/state:dc/sessions/26/bills/CER26-0235/action_logs.jsonl#20261110T050000Z.classification.became-law.legislature"
+  },
+  "timestamp": "20261110T050000Z"
+}
