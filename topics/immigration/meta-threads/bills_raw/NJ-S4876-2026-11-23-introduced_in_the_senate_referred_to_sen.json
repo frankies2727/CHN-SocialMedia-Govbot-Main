@@ -1,0 +1,42 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S4876",
+    "legislative_session": "222",
+    "subject": [
+      "IMMIGRATION"
+    ],
+    "title": "Lifts ban on State and local law enforcement cooperation with federal civil immigration authorities and creates fund to support cooperation; makes an appropriation; repeals section 3 of P.L.2026, c.5."
+  },
+  "id": "S4876",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "referral-committee"
+      ],
+      "description": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-11-23T05:00:00+00:00",
+      "session_id": "222",
+      "sources": [
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S4876"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/leg-databases/"
+        }
+      ]
+    },
+    "bill_id": "S4876"
+  },
+  "sources": {
+    "bill": "nj-legislation/country:us/state:nj/sessions/222/bills/S4876/metadata.json",
+    "log": "nj-legislation/country:us/state:nj/sessions/222/bills/S4876/action_logs.jsonl#20261123T050000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261123T050000Z",
+  "posted_text": "🛂 Immigration\nNJ S4876 — NJ Law Now Lets Local Police Work With ICE\n\nNew Jersey is changing its rules about how local police work with federal immigration authorities. This bill removes a ban on state and local law enforcement cooperating with ICE, allowing them to enter into agreements under Section 287(g) of the Immigration and Nationality Act. It also creates a grant program – the ‘New Jersey Law Enforcement ICE Cooperation Grant’ – to support these partnerships. ...\n...",
+  "posted_link": "https://www.njleg.state.nj.us/bill-search/2026/S4876",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DgWKpsBo77d"
+}
