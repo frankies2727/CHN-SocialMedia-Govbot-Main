@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC2046",
+    "legislative_session": "2027",
+    "subject": [
+      "Health Care Services"
+    ],
+    "title": "Generally revise laws related to IVF"
+  },
+  "id": "LC2046",
+  "log": {
+    "action": {
+      "description": "(LC) Drafter Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-23T13:31:34+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC2046"
+        }
+      ]
+    },
+    "bill_id": "LC2046"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC2046/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC2046/action_logs.jsonl#20261123T133134Z_lc_drafter_assigned"
+  },
+  "timestamp": "20261123T133134Z"
+}

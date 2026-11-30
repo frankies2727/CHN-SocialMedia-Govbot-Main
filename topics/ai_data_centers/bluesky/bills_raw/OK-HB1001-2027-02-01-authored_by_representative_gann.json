@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB1001",
+    "legislative_session": "2027",
+    "title": "Surveillance and biometric technology; Oklahoma Freedom of Movement and Government Surveillance Prohibition Act; governmental entities; automated license plate reader system; effective date."
+  },
+  "id": "HB1001",
+  "log": {
+    "action": {
+      "description": "Authored by Representative Gann",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2027-02-01",
+      "related_entities": [
+        {
+          "entity_type": "person",
+          "name": "Gann",
+          "person_id": "~{\"name\": \"Gann\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=HB1001&session=2700"
+        }
+      ]
+    },
+    "bill_id": "HB1001"
+  },
+  "sources": {
+    "bill": "ok-2027/country:us/state:ok/sessions/2027/bills/HB1001/metadata.json",
+    "log": "ok-2027/country:us/state:ok/sessions/2027/bills/HB1001/action_logs.jsonl#20270201T000000Z_authored_by_representative_gann"
+  },
+  "timestamp": "20270201T000000Z"
+}

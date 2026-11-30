@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "BDR 18-637",
+    "legislative_session": "84",
+    "title": "Establishes certain provisions relating to the responsible development of data centers."
+  },
+  "id": "BDR 18-637",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-09",
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List"
+        }
+      ]
+    },
+    "bill_id": "BDR 18-637"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/BDR18-637/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/BDR18-637/action_logs.jsonl#20261109T000000Z_filed"
+  },
+  "timestamp": "20261109T000000Z"
+}
