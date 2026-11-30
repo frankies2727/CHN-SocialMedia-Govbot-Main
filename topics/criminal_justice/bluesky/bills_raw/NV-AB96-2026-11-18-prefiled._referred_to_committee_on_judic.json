@@ -1,0 +1,40 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "AB96",
+    "legislative_session": "84",
+    "title": "Revises provisions relating to domestic violence. (BDR 3-604)"
+  },
+  "id": "AB96",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "referral-committee"
+      ],
+      "description": "Prefiled. Referred to Committee on Judiciary. To printer.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-18T08:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Judiciary",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13286/Overview"
+        }
+      ]
+    },
+    "bill_id": "AB96"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/AB96/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/AB96/action_logs.jsonl#20261118T080000Z.classification.introduction.lower"
+  },
+  "timestamp": "20261118T080000Z"
+}

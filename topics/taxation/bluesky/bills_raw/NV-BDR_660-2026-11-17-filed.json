@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "BDR 660",
+    "legislative_session": "84",
+    "title": "Revises provisions relating to property taxes."
+  },
+  "id": "BDR 660",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-17",
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List"
+        }
+      ]
+    },
+    "bill_id": "BDR 660"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/BDR660/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/BDR660/action_logs.jsonl#20261117T000000Z_filed"
+  },
+  "timestamp": "20261117T000000Z"
+}

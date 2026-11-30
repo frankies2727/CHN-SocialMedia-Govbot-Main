@@ -1,0 +1,54 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To amend section 5301.072 and to enact section 5307.073 of the Revised Code to prohibit homeowners associations from restricting the gathering of signatures or the display of yard signs.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 492",
+    "legislative_session": "136",
+    "subject": [
+      "Condominiums and Homeowner Associations",
+      "Elections",
+      "Housing and Real Property",
+      "State and Local Government"
+    ],
+    "title": "Prohibit HOA from restricting signatures, display of yard signs"
+  },
+  "id": "SB 492",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-11-18T05:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Senate General Government Committee",
+          "organization_id": "~{\"name\": \"Senate General Government Committee\"}"
+        }
+      ],
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/sb492"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb492/"
+        }
+      ]
+    },
+    "bill_id": "SB 492"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/SB492/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/SB492/action_logs.jsonl#20261118T050000Z_referred_to_committee"
+  },
+  "timestamp": "20261118T050000Z"
+}

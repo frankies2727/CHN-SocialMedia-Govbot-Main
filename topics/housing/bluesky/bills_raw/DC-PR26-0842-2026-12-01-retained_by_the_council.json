@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "PR26-0842",
+    "legislative_session": "26",
+    "title": "Local rent Supplement Program Contract No. 2026-LRSP-04A Approval Resolution of 2026"
+  },
+  "id": "PR26-0842",
+  "log": {
+    "action": {
+      "description": "Retained by the Council",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-01T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/PR26-0842"
+        }
+      ]
+    },
+    "bill_id": "PR26-0842"
+  },
+  "sources": {
+    "bill": "dc-legislation/country:us/state:dc/sessions/26/bills/PR26-0842/metadata.json",
+    "log": "dc-legislation/country:us/state:dc/sessions/26/bills/PR26-0842/action_logs.jsonl#20261201T050000Z_retained_by_the_council"
+  },
+  "timestamp": "20261201T050000Z"
+}

@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HR 11018",
+    "legislative_session": "119",
+    "title": "Helping Encourage Animal Rescue through Tax Credits Act of 2026"
+  },
+  "id": "HR 11018",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to the House Committee on Ways and Means.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-12T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11018.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/house-bill/11018"
+        }
+      ]
+    },
+    "bill_id": "HR 11018"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/HR11018/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/HR11018/action_logs.jsonl#20261112T050000Z_referred_to_the_house_committee_on_ways_and_means"
+  },
+  "timestamp": "20261112T050000Z"
+}
