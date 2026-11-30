@@ -1,0 +1,40 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC0532",
+    "legislative_session": "2027",
+    "subject": [
+      "Communications",
+      "Documents",
+      "Highways and Roads",
+      "State Government",
+      "Traffic Regulations",
+      "Transportation"
+    ],
+    "title": "Revise official state map designations"
+  },
+  "id": "LC0532",
+  "log": {
+    "action": {
+      "description": "(LC) Draft Delivered to Requester",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-27T22:50:43+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC0532"
+        }
+      ]
+    },
+    "bill_id": "LC0532"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC0532/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC0532/action_logs.jsonl#20261127T225043Z_lc_draft_delivered_to_requester"
+  },
+  "timestamp": "20261127T225043Z",
+  "posted_text": "🛣️ MT LC0532 — Official State Highway Map\n\nThis bill creates and updates designations on Montana’s official state maps, specifically highlighting memorial highways and commemorative sites.\n\nIt mandates the Department of Transportation to include information on a digital map and reference these memorials on printed maps, as well as on state highway signs.\n\nThe bill also establishes several new memorial highways and designates existing locations as memorials.\n\nNov. 27, 2026: (LC) Draft Delivered to Requester.\n\n🔗 Read the full bill: https://leg.mt.gov/\n\n#Transportation #Montana #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://leg.mt.gov/",
+  "posted_url": "https://www.instagram.com/p/DgYDP9piQVI/"
+}

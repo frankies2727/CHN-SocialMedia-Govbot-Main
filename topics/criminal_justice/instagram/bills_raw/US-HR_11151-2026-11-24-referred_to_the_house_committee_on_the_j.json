@@ -1,0 +1,38 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HR 11151",
+    "legislative_session": "119",
+    "title": "Smarter Pretrial Detention for Drug Charges Act of 2026"
+  },
+  "id": "HR 11151",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to the House Committee on the Judiciary.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-24T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11151.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/house-bill/11151"
+        }
+      ]
+    },
+    "bill_id": "HR 11151"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/HR11151/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/HR11151/action_logs.jsonl#20261124T050000Z_referred_to_the_house_committee_on_the_judiciary"
+  },
+  "timestamp": "20261124T050000Z",
+  "posted_text": "⚖️ US HR 11151 — Federal Courts Get More Say in Drug Arrest Detention\n\nThis bill shifts the balance in pretrial detention for federal drug cases.\n\nCurrently, U.S.\n\ncourts have limited discretion when deciding whether to hold someone accused of a nonviolent drug crime while awaiting trial.\n\nThis bill changes that by directing courts to consider a specific section of federal law (34 U.S.C.\n\n40702) instead of a previous one (42 U.S.C.\n\n14135a) when making detention decisions.\n\nThe bill also removes a specific paragraph that previously dictated how courts could consider release conditions for these cases.\n\nNov. 24, 2026: Referred to the House Committee on the Judiciary.\n\n🔗 Read the full bill: https://www.congress.gov/bill/119th-congress/house-bill/11151\n\n#CriminalJusticePolicing #USCongress #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://www.congress.gov/bill/119th-congress/house-bill/11151",
+  "posted_url": "https://www.instagram.com/p/DgYD1N3CTKR/"
+}
