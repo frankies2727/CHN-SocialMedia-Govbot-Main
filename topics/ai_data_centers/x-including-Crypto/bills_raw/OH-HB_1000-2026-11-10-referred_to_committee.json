@@ -1,0 +1,55 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To amend sections 3517.15, 3517.16, 3517.23, and 3517.99 and to enact section 3517.24 of the Revised Code to regulate the dissemination of deceptive synthetic media with the intent to affect the results of an election for office.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1000",
+    "legislative_session": "136",
+    "subject": [
+      "Campaign Finance",
+      "Elections"
+    ],
+    "title": "Regulate deceptive synthetic media with intent to affect election"
+  },
+  "id": "HB 1000",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-10T05:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "House General Government Committee",
+          "organization_id": "~{\"name\": \"House General Government Committee\"}"
+        }
+      ],
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb1000"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1000/"
+        }
+      ]
+    },
+    "bill_id": "HB 1000"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/HB1000/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/HB1000/action_logs.jsonl#20261110T050000Z_referred_to_committee"
+  },
+  "timestamp": "20261110T050000Z",
+  "posted_text": "🎭 OH HB 1000 — Ohio Wants to Label Fake AI Videos Before Elections\n\nOhio is considering a law to stop deceptive synthetic media from influencing elections. Starting 90 days before an election, anyone creating or spreading AI-generated images, audio, or video with the intent to sway voters *must* clearly label them as manipulated by artificial intelligence. The law requires specific wording and font sizes for disclosures on images and videos, and longer audio recordings need a spoken disclaimer. ...\n...",
+  "posted_link": "https://www.legislature.ohio.gov/legislation/136/hb1000",
+  "posted_url": "https://x.com/i/web/status/2127767275034075442"
+}

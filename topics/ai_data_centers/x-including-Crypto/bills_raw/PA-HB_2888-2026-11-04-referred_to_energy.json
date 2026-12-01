@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 2888",
+    "legislative_session": "2025-2026",
+    "title": "An Act establishing reporting and information submission requirements for hyperscale computer data centers operating in this Commonwealth; providing for alternative compliance payments, for energy plans, for water plans, for regional benefits plans, for ratepayer protections, for community benefit plans and agreements, for municipal comments, for confidentiality, for records, for lists of tenants, for enforcement, for regulations and guidelines and for municipal zoning; imposing duties on the Department of Environmental Protection, the Department of Community and Economic Development and the Pennsylvania Public Utility Commission; and imposing penalties."
+  },
+  "id": "HB 2888",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to Energy",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-04T05:00:00+00:00",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://www.palegis.us/legislation/bills/2025/hb2888"
+        }
+      ]
+    },
+    "bill_id": "HB 2888"
+  },
+  "sources": {
+    "bill": "pa-legislation/country:us/state:pa/sessions/2025-2026/bills/HB2888/metadata.json",
+    "log": "pa-legislation/country:us/state:pa/sessions/2025-2026/bills/HB2888/action_logs.jsonl#20261104T050000Z_referred_to_energy"
+  },
+  "timestamp": "20261104T050000Z",
+  "posted_text": "🏢 PA HB 2888 — PA Wants to Know: How Do Data Centers Impact Your Community\n\nPennsylvania is creating new rules for hyperscale computer data centers. Starting soon, these massive facilities – the kind that house huge server farms – will need to share detailed information with the state. This includes their energy and water plans, how they’ll pay for impacts on local resources, and a commitment to follow strict environmental guidelines. ...\n...",
+  "posted_link": "https://www.palegis.us/legislation/bills/2025/hb2888",
+  "posted_url": "https://x.com/i/web/status/2127768899634823278"
+}

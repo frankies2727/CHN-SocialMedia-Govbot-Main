@@ -1,0 +1,38 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HR 11122",
+    "legislative_session": "119",
+    "title": "To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes."
+  },
+  "id": "HR 11122",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to the House Committee on Energy and Commerce.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-19T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11122.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/house-bill/11122"
+        }
+      ]
+    },
+    "bill_id": "HR 11122"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/HR11122/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/HR11122/action_logs.jsonl#20261119T050000Z_referred_to_the_house_committee_on_energy_and_commerce"
+  },
+  "timestamp": "20261119T050000Z",
+  "posted_text": "🏢 US HR 11122 — Energy Dept. to Map U.S. Data Centers, Track LEED Ratings\n\nThe Energy Department will create a website showing all U.S. data centers and their LEED certifications. The department will first seek an agreement with the U.S. Green Building Council to get ongoing data on certified data centers. Then, within 18 months, the website will display an interactive map of all U.S. data centers, along with their LEED ratings – if available – based on information from the Green Building Council. ...\n...",
+  "posted_link": "https://www.congress.gov/bill/119th-congress/house-bill/11122",
+  "posted_url": "https://x.com/i/web/status/2127765766103838941"
+}
