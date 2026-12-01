@@ -1,0 +1,29 @@
+name: Sync Govbot header and footer
+
+# Copies Govbot's shared header, mobile drawer and footer into docs/index.html once a
+# day (scripts/sync_shell.py), so a change to Govbot's logo or menu shows up here too.
+# It runs shortly before pages-dashboard.yml's daily deploy, which publishes it.
+on:
+  schedule:
+    - cron: "43 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync
+        run: python3 scripts/sync_shell.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/index.html
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "Sync Govbot header and footer"
+          git pull -q --rebase origin main && git push -q
