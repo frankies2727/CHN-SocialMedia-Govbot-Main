@@ -55,7 +55,7 @@ import digest_multitopic as dm
 import post_to_bluesky as pb
 import post_to_instagram as pi
 from post_to_bluesky import (
-    local_today,
+    digest_today,
     best_display_text,
     display_identifier,
     ensure_english_fields,
@@ -718,7 +718,7 @@ def main() -> int:
 
     # Chicago calendar day, not UTC: an evening US run is already tomorrow by
     # UTC, which both mislabels the window and shifts the 7-day lookback.
-    today = local_today()
+    today = digest_today()
 
     picks, have_corpus = _select(today)
     if not picks:

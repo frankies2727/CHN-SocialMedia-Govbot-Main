@@ -46,8 +46,8 @@ jobs:
   # ---------------------------------------------------------------------------
   prepare:
     runs-on: ubuntu-latest
-    # The digests always clone fresh (shared-cache is off, see below), so this
-    # job pays the full national clone every week. 120 min gives it ample room.
+    # The first digest of the week pays the full national clone (the others
+    # reuse it from the cache). 120 min gives that ample room.
     timeout-minutes: 120
     outputs:
       # Shard -> topic-label map, used to name the parallel jobs below.
@@ -89,14 +89,16 @@ jobs:
 
       - name: Install govbot, fetch all supported states, dump JSONL
         # Resilient install (retries the daily-republished upstream nightly).
-        # shared-cache is OFF: all four weekly digests run Friday with the same
-        # inputs, so with it on only the first would clone and the rest would
-        # reuse that dump and SKIP the clone — leaving no on-disk metadata or
-        # files/ dir for the staging step below to harvest. Cloning fresh keeps
-        # govbot's committed full text on disk so digest summaries stay grounded.
+        # One download per week, shared by all four digests: the first digest
+        # of the week (X, Friday morning) downloads every state and the other
+        # three reuse it from the cache, full bill text included. Every digest
+        # then covers the same seven days, ending on the day of that download
+        # (see DIGEST_WEEK_END below), so the platforms tell the same week.
         uses: ./.github/actions/govbot-bills
         with:
-          shared-cache: "false"
+          shared-cache: "true"
+          shared-cache-period: "week"
+          full-clone: "true"
           # Full-action feed — same as the daily posters. Dump EVERY action, not
           # just govbot's noteworthy ones, so a bill active only procedurally in
           # the lookback window still reaches the digest. since-days (45) sits
@@ -108,28 +110,6 @@ jobs:
           log-limit: "none"
           since-days: "45"
 
-      - name: Stage the full-text bundle
-        # govbot-bills only stages this itself when shared-cache is on, and the
-        # digests keep it off — so do it explicitly here. Copies each in-window
-        # bill's metadata.json + govbot's pre-extracted text out of the clone
-        # into one small tarball, which is what lets the shards render grounded
-        # summaries without re-cloning. stage_bill_text.py stages across every
-        # topic and 45 days back, covering the digests' 30-day lookback; it needs
-        # a BOT_TOPIC only to import the shared modules, so any topic will do.
-        # Non-fatal: an empty bundle just means summaries fall back to abstracts.
-        run: |
-          FIRST_TOPIC=""
-          for d in topics/*/; do
-            [ -f "$d/config.yml" ] && FIRST_TOPIC=$(basename "$d") && break
-          done
-          if BOT_TOPIC="$FIRST_TOPIC" python scripts/stage_bill_text.py shared_bill_text; then
-            echo "staged full text for $(find shared_bill_text -name metadata.json | wc -l) bill(s)."
-          else
-            echo "::warning::full-text staging failed; shipping an empty bundle (abstracts only)."
-            mkdir -p shared_bill_text
-          fi
-          tar -czf shared_bill_text.tar.gz shared_bill_text
-
       - name: Upload the shared bill corpus
         uses: actions/upload-artifact@v6
         with:
@@ -139,6 +119,7 @@ jobs:
           # can render full-text summaries without re-cloning.
           path: |
             bills.jsonl
+            bills_snapshot_date.txt
             shared_bill_text.tar.gz
           if-no-files-found: error
           retention-days: 1
@@ -253,6 +234,12 @@ jobs:
             echo "staged bill text: $n bill(s) with metadata unpacked."
           else
             echo "no staged bill text tarball; digests will use abstracts only."
+          fi
+          # The week ends on the day the shared download was made, so a Saturday
+          # digest reusing Friday's download covers the same week as Friday's.
+          if [ -f bills_snapshot_date.txt ]; then
+            echo "DIGEST_WEEK_END=$(cat bills_snapshot_date.txt)" >> "$GITHUB_ENV"
+            echo "digest week ends $(cat bills_snapshot_date.txt) (the shared download's date)."
           fi
 
       - name: Cache Ollama model

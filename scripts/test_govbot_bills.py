@@ -57,4 +57,24 @@ check("Monday flags a 'quiet' state with recent activity", len(wrong), 1)
 check("...and names it", wrong[0].startswith("Govbot's index calls MA quiet"), True)
 check("a truly quiet state isn't flagged", f._check_index_quiet(newest, "usa", cutoff), [])
 check("no quiet list, no warnings", f._check_index_quiet(newest, "", cutoff), [])
+
+# The weekly digests end their week on the shared download's date.
+import os  # noqa: E402
+from unittest import mock  # noqa: E402
+
+os.environ.setdefault("BOT_TOPIC", "labor")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import post_to_bluesky as pb  # noqa: E402
+
+fri, sat = datetime(2026, 12, 4), datetime(2026, 12, 5)
+with mock.patch.object(pb, "local_today", return_value=sat):
+    for value, want, name in [
+        ("2026-12-04", fri, "Saturday's digest ends its week on Friday's download"),
+        ("", sat, "no shared date: the week ends today"),
+        ("2026-11-20", sat, "a stale date is ignored"),
+        ("2026-12-09", sat, "a future date is ignored"),
+        ("not-a-date", sat, "a bad date is ignored"),
+    ]:
+        with mock.patch.dict(os.environ, {"DIGEST_WEEK_END": value}):
+            check(name, pb.digest_today(), want)
 print("all passed")

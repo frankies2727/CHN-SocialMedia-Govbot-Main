@@ -55,6 +55,22 @@ inputs:
     required: false
     default: "true"
 
+  full-clone:
+    description: >
+      'true' always downloads every state, never skipping quiet ones (see
+      active_states.py). The weekly digests use it: a state missed there is
+      missed for the whole week.
+    required: false
+    default: "false"
+  shared-cache-period:
+    description: >
+      'day' (the default) shares one bills.jsonl per UTC day; 'week' shares one
+      per digest week (keyed by the most recent Friday, UTC), so the four weekly
+      digests on Friday and Saturday read one download. Either way the date the
+      dump was made is kept in bills_snapshot_date.txt.
+    required: false
+    default: "day"
+
 runs:
   using: "composite"
   steps:
@@ -63,6 +79,7 @@ runs:
       shell: bash
       env:
         SINCE_DAYS: ${{ inputs.since-days }}
+        FULL_CLONE: ${{ inputs.full-clone }}
       run: |
         # Only a dated window ('all' + since-days, the posters and digests) can
         # skip quiet states: every other caller gets exactly what it asked for.
@@ -100,7 +117,14 @@ runs:
         # -v3 bump: key now carries fslug (filter + since-days). Invalidates v2
         # caches that keyed only on clone-target + limit, so a v2 filter=default
         # dump can't be handed to a new filter=none consumer.
-        echo "key=bills-jsonl-v3-$(date -u +%F)-${slug}-${{ inputs.log-limit }}-${fslug}" >> "$GITHUB_OUTPUT"
+        period=$(date -u +%F)
+        if [ "${{ inputs.shared-cache-period }}" = "week" ]; then
+          # Days since the last Friday (Fri 0, Sat 1 ... Thu 6), so a Friday and
+          # the Saturday after it share a key, and a midweek rerun doesn't.
+          back=$(( ($(date -u +%u) + 2) % 7 ))
+          period="week-$(date -u -d "-${back} days" +%F)"
+        fi
+        echo "key=bills-jsonl-v3-${period}-${slug}-${{ inputs.log-limit }}-${fslug}" >> "$GITHUB_OUTPUT"
 
     - name: Restore shared bills.jsonl + full-text bundle
       id: bills-cache
@@ -111,6 +135,7 @@ runs:
         # the clone-skipping cache hit no longer strips full bill text.
         path: |
           bills.jsonl
+          bills_snapshot_date.txt
           shared_bill_text.tar.gz
         key: ${{ steps.cachekey.outputs.key }}
 
@@ -211,6 +236,9 @@ runs:
           govbot logs --limit ${{ inputs.log-limit }} $FILTER_ARG > bills.jsonl
         fi
         echo "bills.jsonl is $(wc -l < bills.jsonl) lines"
+        # The day this dump was made (in the bots' time zone), so a run that
+        # reuses it later (the Saturday digests) can say which week it covers.
+        TZ="${GOVBOT_TZ:-America/Chicago}" date +%F > bills_snapshot_date.txt
 
     - name: Stage full-text bundle from the fresh clone
       # Only when the snapshot is shared (shared-cache) AND this is a cache MISS

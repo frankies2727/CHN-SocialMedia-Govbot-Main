@@ -23,7 +23,7 @@ import re
 import sys
 import time
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from urllib.parse import urlparse, urljoin
@@ -126,6 +126,28 @@ def local_today() -> datetime:
         print(f"  ! timezone {GOVBOT_TZ!r} unavailable ({e}); using UTC dates",
               file=sys.stderr)
     return now.replace(hour=0, minute=0, second=0, microsecond=0, tzinfo=None)
+
+
+def digest_today() -> datetime:
+    """The last day of the week a weekly digest covers: DIGEST_WEEK_END
+    (YYYY-MM-DD, the day the shared weekly download was made) when it is set
+    and within the last 6 days, else today. The four digests share one
+    download, so the Saturday ones end their week on Friday like the Friday
+    ones; a bad or stale value falls back to today rather than an old week."""
+    today = local_today()
+    raw = os.environ.get("DIGEST_WEEK_END", "").strip()
+    if raw:
+        try:
+            end = datetime.strptime(raw, "%Y-%m-%d")
+        except ValueError:
+            print(f"  ! DIGEST_WEEK_END={raw!r} isn't a date; ending the week today",
+                  file=sys.stderr)
+            return today
+        if timedelta(0) <= today - end <= timedelta(days=6):
+            return end
+        print(f"  ! DIGEST_WEEK_END={raw} is not within the last 6 days; ending the week today",
+              file=sys.stderr)
+    return today
 
 
 LLM_API_URL = os.environ.get("LLM_API_URL", "http://localhost:11434/api/chat")
