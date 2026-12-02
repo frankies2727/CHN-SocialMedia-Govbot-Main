@@ -1,0 +1,63 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To amend section 5119.393 and to enact sections 5119.398, 5119.399, 5119.3910, 5119.3911, 5119.3912, 5119.3913, 5119.3914, and 5119.3915 of the Revised Code to create a certificate of need program for recovery housing residences.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 58",
+    "legislative_session": "136",
+    "subject": [
+      "Health and Human Services",
+      "Substance Abuse and Addiction"
+    ],
+    "title": "Create recovery housing residences certificate of need program"
+  },
+  "id": "HB 58",
+  "log": {
+    "action": {
+      "classifications": [
+        "passage"
+      ],
+      "description": "Sent To The Governor",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-01T05:00:00+00:00",
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb58"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb58/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb58/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb58/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb58/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb58/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb58/"
+        }
+      ]
+    },
+    "bill_id": "HB 58"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/HB58/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/HB58/action_logs.jsonl#20261201T050000Z.classification.passage.legislature"
+  },
+  "timestamp": "20261201T050000Z",
+  "posted_text": "🏥 OH HB 58 — Ohio Could Create New Homes for Addiction Recovery Residents\n\nOhio is considering a new program that would allow the state to certify recovery housing residences.\n\nThese residences, designed for people recovering from alcohol or drug addiction, would need to meet specific requirements set by the Department of Behavioral Health.\n\nThe program would focus on monitoring these residences and ensuring they offer services like peer support and assistance with accessing addiction treatment.\n\nThe bill defines key terms like ‘recovery housing residence,’ ‘community addiction services provider,’ and ‘recovery supports,’ clarifying the scope of services involved.\n\nDisputes over residency would be handled by the Department of Behavioral Health, particularly when Medicaid coverage is involved.\n\nDec. 1, 2026: Sent To The Governor.\n\n🔗 Read the full bill: https://www.legislature.ohio.gov/legislation/136/hb58\n\n#Healthcare #Ohio #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://www.legislature.ohio.gov/legislation/136/hb58",
+  "posted_url": "https://www.instagram.com/p/DgdNqLnFERw/"
+}

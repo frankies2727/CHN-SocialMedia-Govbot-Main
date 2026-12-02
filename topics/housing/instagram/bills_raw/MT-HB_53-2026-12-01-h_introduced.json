@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 53",
+    "legislative_session": "2027",
+    "subject": [
+      "Appropriations",
+      "Financial Institutions"
+    ],
+    "title": "Create mortgage consumer education fund using Mortgage Act penalties"
+  },
+  "id": "HB 53",
+  "log": {
+    "action": {
+      "description": "(H) Introduced",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-01T17:55:31+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/laws/bill/3/LC0601?open_tab=sum"
+        }
+      ]
+    },
+    "bill_id": "HB 53"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/HB53/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/HB53/action_logs.jsonl#20261201T175531Z_h_introduced"
+  },
+  "timestamp": "20261201T175531Z",
+  "posted_text": "🏦 MT HB 53 — Montana Consumers of Financial Services Education Fund\n\nIf the department finds, after providing a 14-day written notice that includes a statement of alleged violations and a hearing or an opportunity for hearing, as provided in the Montana Administrative Procedure Act, that any person…\n\nDec. 1, 2026: (H) Introduced.\n\n🔗 Read the full bill: https://leg.mt.gov/\n\n#Housing #Montana #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://leg.mt.gov/",
+  "posted_url": "https://www.instagram.com/p/DgdPnrFFPi5/"
+}

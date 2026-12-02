@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 17",
+    "legislative_session": "2027",
+    "subject": [
+      "Elections"
+    ],
+    "title": "Revise the process for death notifications for updating the statewide voter registration list"
+  },
+  "id": "SB 17",
+  "log": {
+    "action": {
+      "description": "(S) Introduced",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-11-16T22:13:22+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/laws/bill/3/LC0394?open_tab=sum"
+        }
+      ]
+    },
+    "bill_id": "SB 17"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/SB17/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/SB17/action_logs.jsonl#20261116T221322Z_s_introduced"
+  },
+  "timestamp": "20261116T221322Z",
+  "posted_text": "📝 MT SB 17 — Montana Updates Voter Rolls With Death Notifications\n\nThis bill changes how Montana updates its voter rolls.\n\nWhen someone dies and their death is reported to the Department of Public Health and Human Services, the department will automatically send a notification to county election administrators.\n\nThese administrators can then update the statewide voter registration system to remove the deceased voter’s information.\n\nThe bill also requires the Secretary of State to update the system with these death notifications.\n\nElection administrators will review the received death notifications and update voter registration records as appropriate.\n\nThe changes will take effect on July 1, 2027.\n\nNov. 16, 2026: (S) Introduced.\n\n🔗 Read the full bill: https://leg.mt.gov/\n\n#ElectionsVotingRights #Montana #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://leg.mt.gov/",
+  "posted_url": "https://www.instagram.com/p/DgdLqsklH0C/"
+}

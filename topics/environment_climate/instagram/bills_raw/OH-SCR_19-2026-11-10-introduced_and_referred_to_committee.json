@@ -1,0 +1,62 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To urge the Congress of the United States to enact the Ohio River Restoration Program Act to bring clean water, enhanced fish and aquatic wildlife, economic benefits, expanded recreation opportunities, and public health protections to Ohio.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SCR 19",
+    "legislative_session": "136",
+    "subject": [
+      "Air and Water Pollution Control",
+      "Environment and Natural Resources"
+    ],
+    "title": "Urge Congress to enact the Ohio River Restoration Program Act"
+  },
+  "id": "SCR 19",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "referral-committee"
+      ],
+      "description": "Introduced and Referred to Committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-10T05:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "House Natural Resources Committee",
+          "organization_id": "~{\"name\": \"House Natural Resources Committee\"}"
+        }
+      ],
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/scr19"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/scr19/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/scr19/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/scr19/"
+        }
+      ]
+    },
+    "bill_id": "SCR 19"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/SCR19/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/SCR19/action_logs.jsonl#20261110T050000Z.classification.introduction.lower"
+  },
+  "timestamp": "20261110T050000Z",
+  "posted_text": "💧 OH SCR 19 — Ohio Wants Cleaner Water in the Ohio River\n\nOhio is urging the U.S.\n\nCongress to pass the Ohio River Restoration Program Act.\n\nThis bill would bring clean water, healthier fish and wildlife, and boosted economic opportunities to Ohio, particularly along the Ohio River.\n\nThe resolution highlights concerns about water quality, harmful algal blooms, and public health risks in the river, pointing to the Ohio River’s designation as America’s second most endangered river.\n\nSupporters say investments in restoration efforts would improve drinking water, strengthen communities against flooding, and create more recreational opportunities, while also acknowledging the river’s significant economic impact – generating billions in annual business revenue.\n\nNov. 10, 2026: Introduced and Referred to Committee.\n\n🔗 Read the full bill: https://www.legislature.ohio.gov/legislation/136/scr19\n\n#EnvironmentClimate #Ohio #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://www.legislature.ohio.gov/legislation/136/scr19",
+  "posted_url": "https://www.instagram.com/p/DgdMjrqlLsp/"
+}
