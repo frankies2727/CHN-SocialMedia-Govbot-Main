@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "B26-0847",
+    "legislative_session": "26",
+    "title": "Net Zero Continuity Congressional Review Emergency Amendment Act of 2026"
+  },
+  "id": "B26-0847",
+  "log": {
+    "action": {
+      "description": "Act A26-0457 Published in DC Register Vol 73 and Page 014048, Expires on Jan 27, 2027",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-06T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0847"
+        }
+      ]
+    },
+    "bill_id": "B26-0847"
+  },
+  "sources": {
+    "bill": "dc-legislation/country:us/state:dc/sessions/26/bills/B26-0847/metadata.json",
+    "log": "dc-legislation/country:us/state:dc/sessions/26/bills/B26-0847/action_logs.jsonl#20261106T050000Z_act_a260457_published_in_dc_register_vol_73_and_page_014048_expires_on_jan_27_2027"
+  },
+  "timestamp": "20261106T050000Z"
+}

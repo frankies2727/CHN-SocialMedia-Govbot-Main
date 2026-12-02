@@ -1,0 +1,248 @@
+AN ACT
+
+D.C. ACT 26-457
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA.
+
+OCTOBER 29, 2026
+To amend, on an emergency basis, due to congressional review, the Green Building Act of
+to exempt certain District-owned and -funded residential and nonresidential
+
+projects from complying with net-zero-energy standards and to modify net-zero-energy
+
+standard compliance requirements for nonresidential and residential projects; to amend
+
+section 2 of the Clean Energy DC Building Code Amendment Act of 2022 to modify
+the definition of the net-zero-energy standard and the typesofprojects to which the
+
+net-zero-energy standard applies; and for other purposes.
+
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That
+this act may be cited as the “Net Zero Continuity Congressional Review Emergency
+Amendment Act of 2026”,
+Sec. 2. The Green Building Act of 2006, effective March 8, 2007 (D.C. Law 16-234;
+D.C, Official Code § 6-1451.01 ef seq.), is amended as follows:
+(@) Section 2 (D.C. Official Code § 6-1451.01) is amended as follows:
+(1) Paragraph (1) is amended to read as follows:
+“(1) “Addition” shall have the meaning ascribed to it in the Building Codes.”.
+(2) The existing paragraph (2A) is redesignated as paragraph (2B).
+(3) A new paragraph (2A) is added to read as follows:
+(A) “Aquatic center” means a structure intended for swimming or recreational
+bathing that contains water over 24 inches deep and includes the pool, decks, and surrounding
+stracture, locker rooms, electrical and mechanical rooms, and IT controls that support the pool.”
+(4) A new paragraph (3A) is added to read as follows:
+“@A) “Building Codes” means the portionsofthe Construction Codes designated
+as the Building Code, the Energy Conservation Code, and the Existing Building Code.”.
+(5) Paragraphs (6) and (7) are amended to read as follows:
+“(6) “Construction Codes” shall have the same meaning as in section 2(2) of the
+Construction Codes Approval and Amendments Act of 1986, effective March 21, 1987 (D.C.
+Law 6-216; D.C. Oficial Code § 6-1401(2)).
+
+“(7) “Construction documents” shall have the meaning ascribed to it in the
+Building Codes.”.
+(6) Paragraph (8) is repealed.
+(7) Paragraph (14) is amended to read as follows:
+“(14) “Existing building” shall have the meaning ascribed to it in the Building
+Codes.”
+(8) Paragraph (22) is amended to read as follows:
+(22) “Gross floor area” shall have the meaning ascribed to it in the Building
+Codes.”.
+(9) A new paragraph (318) is added to read as follows:
+“@1B) “Level 3 alteration” shall have the meaning ascribed to it in the Building
+Codes.”,
+(10) A new paragraph (32C) is added to read as follows:
+
+“(32C) “Natatorium” means a building or complex housing one or more indoor
+
+pools featuring HVAC and humidity controls to manage the environment”,
+(11) Paragraph (40A) is amended to read as follows:
+“(40A) “Temporary building” means a:
+
+(A) Trailer; or
+
+“(B) Structure that is used or intended for supporting or sheltering any use
+
+or occupancy on a non-permanent timeframe for an interim use during construction ofa
+permanent structure.”.
+
+(b) Section 3(a) (D.C. Official Code § 6-1451.02(a)) is amended as follows:
+
+(1) The lead-in language of paragraph (1) is amended by striking the phrase
+
+“substantial improvement” and inserting the phrase “Level 3 alterations” in its place.
+
+(2) Paragraph (2) is amended as follows:
+
+(A) Subparagraph (C) is amended by striking the phrase “; and” and
+
+inserting a semicolon in its place.
+(B) Subparagraph (D) is amended to read as follows:
+“(D) Be built to comply with the net-zero-energy standard, as defined in
+section 2(a)(3)ofthe Clean Energy DC Building Code Amendment Act of2022, effective
+September 21, 2022 (D.C. Law 24-177; D.C. Official Code § 6-1453.01(a)(3)) (“Clean Energy
+
+DC Building Act”), unless the project is for the construction of:
+“() A temporary building;
+
+“(ii) An addition less than 10,000 square feet;
+“Giii) A police, fire, emergency response, or Office of Unified
+
+Communications facility; except, that the facility need not comply with energy conservation and
+
+obtainment standards otherwise required by section 2(a)(3)(A) and (B)ofthe Clean Energy DC
+Building Act (D.C. Official Code § 6-1453.01(a)(3)(A) and (B)), until the effective date of the
+final regulations issued by the Mayor pursuant to section 2(b)(1) of the Clean Energy DC
+Building Act (D.C. Official Code § 6-1453.01(b)(1));
+
+“(iv) A natatorium; except, that the aquatic center in which the
+natatorium is located need not comply with energy conservation and obtainment standards
+otherwise required by section 2(a)(3)(A) and (B)ofthe Clean Energy DC Building Code Act
+(D.C. Official Code § 6-1453.01(a)()(A) and (B)), until the effective date of the final
+regulations issued by the Mayor pursuant to section 2(b)(1)ofthe Clean Energy DC Building
+Code Act (D.C. Official Code § 6-1453.01(b)(1)); or
+“(v) A project for which all permits necessary to begin
+construction were submitted before October 1, 2024, and that were not submitted to GBAC
+before February 1, 2026; and”,
+(C) A new subparagraph (B) is added to read as follows:
+“(E) Be built to comply with section 2(a)(3)(D)ofthe Clean Energy DC
+Building Code Act (D.C. Official Code § 6-1453.01(a)(3)(D)).”.
+(3) Paragraph (3) is amended as follows:
+(A) The lead-in language is amended by striking the phrase “If'a
+residential project includes” and inserting the phrase “If a residential project is for new
+construction and includes” in its place.
+(B) Subparagraph (A) is amended to read as follows:
+“(A) Be built to comply with the net-zero-energy standard; except, that a
+project need not comply with the renewable energy requirements otherwise required by section
+2(a)(3)(A), (B), and (C) of the Clean Energy DC Building Act (D.C. Official Code § 61453.01(a)(3)(A), (B), and (C)), until the effective date of the final regulations issued by the
+‘Mayor pursuant to section 2(b)(1)of the Clean Energy DC Building Act (D.C. Official Code § 61453.01(b)(1)); and”.
+(C) Subparagraph (B) is amended by striking the acronym “DCRA” and
+inserting the acronym “DOB” in its place.
+(D) Subparagraph (C) is repealed.
+(4) Paragraph (6) is amended by striking the phrase “maintain net-zero-energy
+compliance” and inserting the phrase “shall be built to comply with the net-zero-energy
+standard” in its place.
+Sec. 3. Section 2 of the Clean Energy DC Building Code Amendment Act of 2022,
+effective September 21, 2022 (D.C. Law 24-177; D.C. Official Code § 6-1453.01), is amended
+as follows:
+(a) Subsection (a) is amended as follows:
+(1) A new paragraph (2A) is added to read as follows:
+“(2A) “Level 3 alteration” shall have the same meaning ascribed to it in
+the Building Codes.”.
+(2) Paragraph (3) is amended as follows:
+(A) Subparagraph (A) is amended by striking the phrase “; and” and
+inserting a semicolon in its place.
+
+(B) Subparagraph (B) is amended to read as follows:
+“(B)A building obtains energy from renewable energy sources in the
+amount that would be required by the most recent version ofAppendix Z;”.
+(©) New subparagraphs (C) and (D) are added to read as follows:
+“(© Renewable energy sball be generated at the building site wherever
+feasible; and”.
+“(D) On-site fuel combustion shall not be permitted for the provision of
+thermal energy to the building except for backup power generation.”.
+(b) Subsection (b) is amended as follows:
+(1)Paragraph (1) is amended to read as follows:
+*(b)(1) By December 31, 2027, the Mayor, pursuant to pursuant to Title Iofthe District
+of Columbia Administrative Procedure Act, approved October 21, 1968 (82 Stat. 1204; D.C.
+Official Code § 2-501 ef seq.), shall issue final regulations requiring all new construction or
+Level 3 alterations to covered buildings to be constructed to a net-zero-energy standard.”.
+(2) Paragraph (2) is amended to read as follows:
+“(2) By December 31, 2026, the Mayor, pursuant to Title Iof the District of
+Columbia Administrative Procedure Act, approved October 21, 1968 (82 Stat. 1204; D.C.
+Official Code § 2-501 et seq.), shall issue final regulations prohibiting the use of on-site fuel
+combustion for the provision of thermal energy for all new construction of covered buildings and
+additions greater than 10,000 square feet to covered buildings.”.
+(3) New paragraphs (3) and (4) are added to read as follows:
+“(3) No permit application for new construction of covered buildings or an
+addition greater than 10,000 square feet to covered buildings submitted after December 31, 2026,
+shall be approvedifthe building or addition design provides for the useofon-site fuel
+combustion for the provisionofthermal energy for space heating and water heating,
+“(4) Notwithstanding any other provision of law, no building permit application
+for new construction of covered buildings, an addition greater than 10,000 square feet to covered
+buildings, or Level 3 alteration to covered buildings submitted after December 31, 2026, shall be
+approved unless the building design is such that the building conserves an amountofenergy
+attributable to building operation that is equal to or greater than the amount that would be
+conserved if such building complied with the 2024 International Energy Conservation Code.”.
+(©) Subsection (c)(1) is amended by striking the phrase “newly constructed or
+substantially improved covered buildings” and inserting the phrase “covered buildings that were
+newly constructed or underwent Level 3 alterations” in its place.
+Sec. 4. Repealers.
+(@) The Green Housing Coordination Temporary Amendment Act of 2025, effective
+February 12, 2026 (D.C. Law 26-90; 73 DCR 3), is repealed.
+(b) The Net Zero Modification and Preservation Temporary Amendment Act of 2026,
+effective May 21, 2026 (D.C. Law 26-123; 73 DCR 5075), is repealed.
+
+Sec. 5. Fiscal impact statement.
+The Council adopts the fiscal impact statement of the Budget Director as the fiscal
+impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038: D.C. Official Code§ 1-301.47a).
+Sec. 6. Effective date.
+This act shall take effect following approval by the Mayor (or in the event of veto by
+the Mayor, action by the Council to override the veto), and shall remain in effect for no longer
+than 90 days, as provided for emergency actsofthe Council of the District of Columbia in
+section 412(a) of the District of Columbia Home Rule Act, approved December 24, 1973 (87
+Stat. 788; D.C. Official Code § 1-204.12(a)).
+
+airman
+Councilof the District of Columbia
+
+October 29,2026
+
+COUNCIL OF THE DISTRICT OF COLUMBIA
+WASHINGTON, DC, 20004
+Docket No. 826-0847
+[X]ITEM ON CONSENT CALENDAR
+TX]ACTION
+D1VOTEDATE
+[Xx] VOICE VOTE
+RECORDED VOTE ON REQUEST
+ABSENT
+[ JROLL CALL VOTE - Result
+
+Final Reading, CC
+October
+8, 2028
+Approved
+
+GauhaiMerber || Aye |Nay
+
+‘Council Mamba|
+
+[Couneil Member
+
+hala Mendelson| X
+Alon
+x
+Bonds
+x
+Felder
+x
+Frumin
+x
+
+Henderson
+Lewis George
+Nadeau
+Parker
+Pinta
+
+R.White
+Silverman
+T. White
+
+[nceate
+vole
+
+AB Aiwa
+
+(CERTIFICATION RECORD
+
+son Nal
+
+[Aye [Nay |NV [AB|
+
+_
+
+het
+Resse
+Jo-C:%
+Date

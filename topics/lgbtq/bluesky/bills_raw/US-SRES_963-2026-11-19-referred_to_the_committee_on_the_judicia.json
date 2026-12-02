@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SRES 963",
+    "legislative_session": "119",
+    "title": "A resolution supporting the goals and principles of Transgender Day of Remembrance by recognizing the epidemic of violence toward transgender people and memorializing the lives lost this year."
+  },
+  "id": "SRES 963",
+  "log": {
+    "action": {
+      "description": "Referred to the Committee on the Judiciary.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-11-19T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119sres963.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/senate-resolution/963"
+        }
+      ]
+    },
+    "bill_id": "SRES 963"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/SRES963/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/SRES963/action_logs.jsonl#20261119T050000Z_referred_to_the_committee_on_the_judiciary"
+  },
+  "timestamp": "20261119T050000Z"
+}

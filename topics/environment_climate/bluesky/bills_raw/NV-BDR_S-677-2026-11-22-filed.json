@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "BDR S-677",
+    "legislative_session": "84",
+    "title": "Makes an appropriation to the Southern Nevada Water Authority for a water pipeline project in Boulder City."
+  },
+  "id": "BDR S-677",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-22",
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List"
+        }
+      ]
+    },
+    "bill_id": "BDR S-677"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/BDRS-677/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/BDRS-677/action_logs.jsonl#20261122T000000Z_filed"
+  },
+  "timestamp": "20261122T000000Z"
+}
