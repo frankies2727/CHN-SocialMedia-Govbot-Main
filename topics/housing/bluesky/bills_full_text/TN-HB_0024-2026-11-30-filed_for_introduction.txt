@@ -1,0 +1,51 @@
+AN ACT to amend Tennessee Code Annotated, Title 4;
+Title 5; Title 6; Title 7; Title 13 and Title 68, relative
+to data centers.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. This act is known and may be cited as the "Protect Agriculture Over A.I.
+Act."
+SECTION 2. Tennessee Code Annotated, Title 13, Chapter 7, is amended by adding
+the following as a new part:
+13-7-701. Part definitions.
+As used in this part:
+(1) "Data center" means a facility consisting of one (1) or more buildings
+and related equipment, structures, and infrastructure, including backup electricity
+generation, power distribution, cooling, environmental control, and security
+systems, that:
+(A) Is located on a single site or on contiguous or adjacent sites;
+(B) Is owned or operated by the same person or persons that
+control, are controlled by, or are under common control with each other;
+(C) Is used primarily to process, store, manage, or transmit digital
+data through computer systems, servers, networking equipment, or
+related components; and
+(D) Has an aggregate maximum rated power capacity or
+projected peak electric demand of fifty megawatts (50 MW) or more,
+regardless of whether one (1) or more occupants use the facility;
+
+HB0024
+000427
+
+(2) "Federally designated farmland" means land classified by the natural
+resources conservation service of the United States department of agriculture as
+prime farmland, unique farmland, additional farmland of statewide importance, or
+additional farmland of local importance, as those terms are described in 7 CFR
+657.5;
+(3) "Governmental entity" means:
+(A) A department, agency, board, commission, office, institution,
+or other entity of this state; or
+(B) A county, municipality, metropolitan government, or other
+political subdivision of this state; and
+(4) "Permit or approval" means a permit, certificate, license, zoning
+decision, site plan approval, building authorization, utility interconnection
+approval, or other governmental action required for the siting, construction,
+expansion, or commencement of operation of a data center.
+13-7-702. Preservation of federally designated farmland.
+On and after July 1, 2027, a governmental entity shall not issue a permit or
+approval authorizing the construction, development, expansion, or operation of a data
+center on federally designated farmland.
+SECTION 3. The headings in this act are for reference purposes only and do not
+constitute a part of the law enacted by this act. However, the Tennessee Code Commission is
+requested to include the headings in any compilation or publication containing this act.
+SECTION 4. This act takes effect upon becoming a law, the public welfare requiring it.
+
+000427

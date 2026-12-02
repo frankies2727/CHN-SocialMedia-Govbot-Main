@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "B26-0786",
+    "legislative_session": "26",
+    "title": "Peer-to-Peer Car Sharing Rental Vehicle Sales Tax Clarification Temporary Amendment Act of 2026"
+  },
+  "id": "B26-0786",
+  "log": {
+    "action": {
+      "description": "Act A26-0463 Published in DC Register Vol 73 and Page 014631",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-20T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0786"
+        }
+      ]
+    },
+    "bill_id": "B26-0786"
+  },
+  "sources": {
+    "bill": "dc-legislation/country:us/state:dc/sessions/26/bills/B26-0786/metadata.json",
+    "log": "dc-legislation/country:us/state:dc/sessions/26/bills/B26-0786/action_logs.jsonl#20261120T050000Z_act_a260463_published_in_dc_register_vol_73_and_page_014631"
+  },
+  "timestamp": "20261120T050000Z"
+}

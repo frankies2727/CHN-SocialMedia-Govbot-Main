@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB6",
+    "legislative_session": "2027",
+    "title": "Schools; directing the State Department of Education to develop curriculum to address awareness and prevention of domestic violence and human trafficking; effective date; emergency."
+  },
+  "id": "SB6",
+  "log": {
+    "action": {
+      "description": "Authored by Senator Mann",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-02-01",
+      "related_entities": [
+        {
+          "entity_type": "person",
+          "name": "Mann",
+          "person_id": "~{\"name\": \"Mann\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB6&session=2700"
+        }
+      ]
+    },
+    "bill_id": "SB6"
+  },
+  "sources": {
+    "bill": "ok-2027/country:us/state:ok/sessions/2027/bills/SB6/metadata.json",
+    "log": "ok-2027/country:us/state:ok/sessions/2027/bills/SB6/action_logs.jsonl#20270201T000000Z_authored_by_senator_mann"
+  },
+  "timestamp": "20270201T000000Z"
+}

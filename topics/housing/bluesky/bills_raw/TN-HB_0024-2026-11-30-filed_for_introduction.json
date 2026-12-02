@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 0024",
+    "legislative_session": "115",
+    "subject": [
+      "Zoning"
+    ],
+    "title": "Zoning - As introduced, enacts the \"Protect Agriculture Over A.I. Act\"; prohibits governmental entities from exercising their zoning or permitting authority to authorize the construction, operation, or expansion of a data center onto federally designated farmland. - Amends TCA Title 4; Title 5; Title 6; Title 7; Title 13 and Title 68."
+  },
+  "id": "HB 0024",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-30",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0024&ga=115"
+        }
+      ]
+    },
+    "bill_id": "HB 0024"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/HB0024/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/HB0024/action_logs.jsonl#20261130T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261130T000000Z"
+}
