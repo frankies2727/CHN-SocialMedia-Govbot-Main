@@ -58,6 +58,24 @@ inputs:
 runs:
   using: "composite"
   steps:
+    - name: Pick the states to download
+      id: pick
+      shell: bash
+      env:
+        SINCE_DAYS: ${{ inputs.since-days }}
+      run: |
+        # Only a dated window ('all' + since-days, the posters and digests) can
+        # skip quiet states: every other caller gets exactly what it asked for.
+        # active_states.py reads Govbot's bill index, skips states with nothing
+        # new in since-days + 30 days, downloads everything every Monday, and
+        # falls back to everything on any doubt. It never fails the step.
+        if [ "${{ inputs.clone-target }}" = "all" ] && [ -n "$SINCE_DAYS" ]; then
+          python3 -I "$GITHUB_ACTION_PATH/active_states.py" >> "$GITHUB_OUTPUT"
+        else
+          echo "target=${{ inputs.clone-target }}" >> "$GITHUB_OUTPUT"
+          echo "quiet=" >> "$GITHUB_OUTPUT"
+        fi
+
     - name: Resolve shared bills cache key
       id: cachekey
       if: ${{ inputs.shared-cache == 'true' }}
@@ -73,6 +91,12 @@ runs:
         # serve the other's dump. tr keeps the key filesystem-safe ('none'->none,
         # ''->empty, '45'->45).
         fslug=$(printf '%s' "${{ inputs.log-filter }}-${{ inputs.since-days }}" | tr -c 'A-Za-z0-9' '-')
+        # A day's dump of only the active states must never be served to a run
+        # that downloaded everything, or the reverse (Monday's full download
+        # carries the coverage cross-check), so the key names which it is.
+        if [ "${{ inputs.clone-target }}" = "all" ] && [ "${{ steps.pick.outputs.target }}" != "all" ]; then
+          slug="${slug}-active"
+        fi
         # -v3 bump: key now carries fslug (filter + since-days). Invalidates v2
         # caches that keyed only on clone-target + limit, so a v2 filter=default
         # dump can't be handed to a new filter=none consumer.
@@ -114,7 +138,7 @@ runs:
         export PATH="$HOME/.govbot/bin:$PATH"
         govbot --version || true
 
-        CLONE_TARGET="${{ inputs.clone-target }}"
+        CLONE_TARGET="${{ steps.pick.outputs.target }}"
         if [ "$CLONE_TARGET" = "all" ]; then
           # `clone all` pulls the full supported set (no hardcoded state list to
           # maintain) and `--parallel` runs the git clones concurrently. govbot
@@ -126,7 +150,14 @@ runs:
           # aborts the whole clone on "tx" ("Invalid working locale"), losing
           # the supported states too. Clone each state on its own and tolerate
           # failures so one unsupported code just gets skipped (matching how
-          # `clone all` silently drops unsupported repos).
+          # `clone all` silently drops unsupported repos). Try them all at once
+          # in parallel first (the quiet-state list is usually 15-25 states);
+          # only if govbot rejects the list fall back to one at a time, which
+          # just updates the repos the first attempt already downloaded.
+          if govbot clone $CLONE_TARGET --parallel 8; then
+            CLONE_TARGET=""
+            echo "Cloned states: ${{ steps.pick.outputs.target }}"
+          fi
           cloned=""
           for st in $CLONE_TARGET; do
             echo "--- Cloning $st ---"
@@ -136,7 +167,7 @@ runs:
               echo "::warning::govbot could not clone '$st' (unsupported locale or clone error); skipping."
             fi
           done
-          echo "Cloned states:${cloned:- (none)}"
+          if [ -n "$CLONE_TARGET" ]; then echo "Cloned states:${cloned:- (none)}"; fi
         fi
 
         # POST_LIMIT is tiny and the scripts apply their own freshness + topic
@@ -167,12 +198,13 @@ runs:
           govbot logs --limit ${{ inputs.log-limit }} $FILTER_ARG \
             | CUTOFF_EPOCH="$CUTOFF_EPOCH" TODAY_EPOCH="$TODAY_EPOCH" \
               COVERAGE_FLAGS_FILE="$COVERAGE_FLAGS_FILE" \
+              INDEX_QUIET="${{ steps.pick.outputs.quiet }}" \
               python3 "$GITHUB_ACTION_PATH/filter_by_date.py" > bills.jsonl
           # Surface stale/missing-state coverage as run annotations (the per-state
           # table is in the step log above). Silent when coverage looks healthy.
           if [ -s "$COVERAGE_FLAGS_FILE" ]; then
             while IFS= read -r line; do
-              [ -n "$line" ] && echo "::warning title=States with no recent activity::${line}"
+              [ -n "$line" ] && echo "::warning title=Clone coverage::${line}"
             done < "$COVERAGE_FLAGS_FILE"
           fi
         else

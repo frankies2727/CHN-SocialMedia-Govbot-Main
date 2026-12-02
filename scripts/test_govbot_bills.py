@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""Offline checks for the shared download step (.github/actions/govbot-bills):
+which states a day skips because Govbot's index calls them quiet, that any
+doubt means downloading everything, and that Monday's full download flags a
+"quiet" state that really had recent activity. Nothing is fetched.
+Run: python3 scripts/test_govbot_bills.py"""
+from __future__ import annotations
+
+import sys
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / ".github" / "actions" / "govbot-bills"))
+
+import active_states as a  # noqa: E402
+import filter_by_date as f  # noqa: E402
+
+TODAY = date(2026, 12, 2)
+
+
+def index(**recent):
+    return {
+        "generated_at": "2026-12-02T05:58:42Z",
+        "repos": {code: {} for code in ["gu", "ma", "mi", "pr", "usa", "xx"]},
+        "recent": {code: [{"latest_action": d} for d in dates] for code, dates in recent.items()},
+    }
+
+
+def check(name, got, want):
+    if got != want:
+        print(f"FAIL {name}: got {got!r}, want {want!r}")
+        sys.exit(1)
+    print(f"ok   {name}")
+
+
+idx = index(
+    ma=["2026-08-31", "2026-08-01"],   # quiet: older than 45 + 30 days
+    mi=["2026-12-01"],                 # active
+    pr=["2026-10-09"],                 # inside the margin, so kept
+    usa=["2027-01-01", "2026-06-01"],  # a future date proves nothing: quiet
+    gu=[],                             # no dated bills: kept
+)                                      # xx: missing from recent: kept
+active, quiet = a.plan(idx, TODAY, 45)
+check("quiet states are skipped", quiet, ["ma", "usa"])
+check("everything else is downloaded", active, ["gu", "mi", "pr", "xx"])
+
+old = dict(idx, generated_at="2026-11-20T00:00:00Z")
+check("an old index means everything", a.plan(old, TODAY, 45), (None, []))
+check("a malformed index means everything", a.plan({"repos": {}}, TODAY, 45), (None, []))
+check("an empty index means everything", a.plan({}, TODAY, 45), (None, []))
+
+day = 86400
+cutoff = int(datetime(2026, 10, 18, tzinfo=timezone.utc).timestamp())
+newest = {"MA": cutoff + 3 * day, "US": cutoff - 90 * day}
+wrong = f._check_index_quiet(newest, "ma usa", cutoff)
+check("Monday flags a 'quiet' state with recent activity", len(wrong), 1)
+check("...and names it", wrong[0].startswith("Govbot's index calls MA quiet"), True)
+check("a truly quiet state isn't flagged", f._check_index_quiet(newest, "usa", cutoff), [])
+check("no quiet list, no warnings", f._check_index_quiet(newest, "", cutoff), [])
+print("all passed")

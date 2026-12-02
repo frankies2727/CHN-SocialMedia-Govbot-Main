@@ -148,6 +148,21 @@ def _report_coverage(counts: dict, newest: dict, today: int | None, stale_lag_da
         sys.stderr.write("coverage: no state lags the corpus frontier — coverage looks healthy.\n")
 
 
+def _check_index_quiet(newest: dict, quiet: str, cutoff: int) -> list[str]:
+    """On a full download, confirm the states Govbot's index called quiet (and
+    the other days skip, see active_states.py) really have nothing in the
+    posting window. Returns one warning line per state the index got wrong."""
+    wrong = []
+    for code in quiet.split():
+        st = "US" if code.upper() == "USA" else code.upper()
+        n = newest.get(st)
+        if n is not None and n >= cutoff:
+            wrong.append(f"Govbot's index calls {st} quiet, but its data has an action on "
+                         f"{_fmt(n)}, inside the posting window; the daily runs skip {st}. "
+                         f"Raise MARGIN_DAYS in .github/actions/govbot-bills/active_states.py.")
+    return wrong
+
+
 def main() -> int:
     cutoff = int(os.environ["CUTOFF_EPOCH"])
     today = int(os.environ["TODAY_EPOCH"]) if os.environ.get("TODAY_EPOCH") else None
@@ -193,6 +208,16 @@ def main() -> int:
         f"({undated} undated kept), dropped {dropped} older records.\n"
     )
     _report_coverage(counts, newest, today, stale_lag_days)
+    wrong = _check_index_quiet(newest, os.environ.get("INDEX_QUIET", ""), cutoff)
+    for w in wrong:
+        sys.stderr.write(f"coverage: {w}\n")
+    flags_file = os.environ.get("COVERAGE_FLAGS_FILE")
+    if wrong and flags_file:
+        try:
+            with open(flags_file, "a", encoding="utf-8") as fh:
+                fh.writelines(w + "\n" for w in wrong)
+        except OSError as e:
+            sys.stderr.write(f"coverage: could not write flags file: {e}\n")
     return 0
 
 
