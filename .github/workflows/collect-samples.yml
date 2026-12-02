@@ -132,10 +132,10 @@ jobs:
           swap-storage: false  # keep swap: the LLM + full bill corpus need the RAM headroom
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"
@@ -428,14 +428,14 @@ jobs:
 
       - name: Cache Ollama model
         if: ${{ inputs.publish || inputs.dry_run }}
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.ollama/models
           key: ollama-models-${{ env.LLM_MODEL }}-v1
 
       - name: Cache Ollama binary
         if: ${{ inputs.publish || inputs.dry_run }}
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.ollama-bin
           key: ollama-bin-v1-linux-amd64

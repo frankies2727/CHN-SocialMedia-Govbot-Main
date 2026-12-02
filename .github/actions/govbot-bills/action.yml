@@ -81,7 +81,7 @@ runs:
     - name: Restore shared bills.jsonl + full-text bundle
       id: bills-cache
       if: ${{ inputs.shared-cache == 'true' }}
-      uses: actions/cache@v4
+      uses: actions/cache@v5
       with:
         # The full-text bundle rides in the same per-day cache as bills.jsonl so
         # the clone-skipping cache hit no longer strips full bill text.
@@ -172,7 +172,7 @@ runs:
           # table is in the step log above). Silent when coverage looks healthy.
           if [ -s "$COVERAGE_FLAGS_FILE" ]; then
             while IFS= read -r line; do
-              [ -n "$line" ] && echo "::warning title=Stale clone coverage::${line}"
+              [ -n "$line" ] && echo "::warning title=States with no recent activity::${line}"
             done < "$COVERAGE_FLAGS_FILE"
           fi
         else

@@ -26,8 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
@@ -37,7 +37,7 @@ jobs:
         run: python3 scripts/render_card_v2_samples.py card-v2-samples
       - name: Render weekly-digest cover samples (full, short, quiet week)
         run: python3 scripts/render_weekly_cover.py card-v2-samples
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: instagram-card-v2-samples
           path: card-v2-samples/

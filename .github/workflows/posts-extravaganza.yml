@@ -120,7 +120,7 @@ jobs:
           swap-storage: false  # keep swap: the LLM + bill corpus need the RAM headroom
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Configure git
         # The Instagram path commits + pushes the rendered carousel cards itself,
@@ -191,7 +191,7 @@ jobs:
           fi
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"
@@ -244,14 +244,14 @@ jobs:
           since-days: ${{ steps.cfg.outputs.since_days }}
 
       - name: Cache Ollama model
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.ollama/models
           key: ollama-models-${{ env.LLM_MODEL }}-v1
 
       - name: Cache Ollama binary
         # Bump the -v1 suffix to force a fresh install (e.g. a new Ollama release).
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.ollama-bin
           key: ollama-bin-v1-linux-amd64
@@ -260,7 +260,7 @@ jobs:
         # bill_text.py content-addresses PDF-extracted text in .bill_text_cache/,
         # so entries never go stale. Persisting it skips re-downloading and
         # re-running pdftotext for bills already processed on an earlier run.
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: .bill_text_cache
           key: bill-text-cache-${{ github.run_id }}-${{ github.run_attempt }}

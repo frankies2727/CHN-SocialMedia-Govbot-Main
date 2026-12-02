@@ -124,18 +124,24 @@ def _report_coverage(counts: dict, newest: dict, today: int | None, stale_lag_da
     if flagged:
         sys.stderr.write(
             f"\ncoverage WARNING: {len(flagged)} state(s) lag the corpus by "
-            f">{stale_lag_days}d — the clone may be serving stale data for them "
-            f"(bills there will be invisible to the posters):\n"
+            f">{stale_lag_days}d (out of session, a paused Govbot scraper, or a "
+            f"failed clone; nothing new from them can be posted):\n"
         )
         for st, n, nd, lag in flagged:
             sys.stderr.write(f"  {st}: newest action {nd} ({lag}d behind, {n} records)\n")
         flags_file = os.environ.get("COVERAGE_FLAGS_FILE")
         if flags_file:
+            # One annotation, not one per state: GitHub shows only the first 10
+            # per step, and out of session (or while Govbot's scrapers are paused)
+            # most states lag at once, which is Govbot's data, not a bad clone.
             try:
                 with open(flags_file, "w", encoding="utf-8") as fh:
-                    for st, n, nd, lag in flagged:
-                        fh.write(f"{st} is {lag}d behind the corpus (newest action {nd}); "
-                                 f"clone likely stale — its bills are invisible to the posters.\n")
+                    states = ", ".join(st for st, *_ in flagged)
+                    fh.write(f"{len(flagged)} of {len(counts)} states trail the freshest state "
+                             f"in Govbot's data by more than {stale_lag_days} days ({states}); "
+                             f"nothing new from them can be posted. Usually that's a legislature out of "
+                             f"session or a paused Govbot scraper; the table in this step's "
+                             f"log shows each state's newest action.\n")
             except OSError as e:
                 sys.stderr.write(f"coverage: could not write flags file: {e}\n")
     else:

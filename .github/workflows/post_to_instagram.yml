@@ -60,10 +60,10 @@ jobs:
           swap-storage: false
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"
@@ -148,7 +148,7 @@ jobs:
           [ -f shared_bill_text.tar.gz ] || { mkdir -p shared_bill_text; tar -czf shared_bill_text.tar.gz shared_bill_text; }
 
       - name: Upload the shared bill corpus
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: bills-corpus
           # bills_normalized.json may be absent if the build above failed; the
@@ -202,7 +202,7 @@ jobs:
           swap-storage: false  # keep swap: the LLM + full bill corpus need the RAM headroom
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Configure git
         # The poster commits + pushes the rendered card PNGs itself, mid-run,
@@ -213,7 +213,7 @@ jobs:
           git config user.email "govbot-instagram[bot]@users.noreply.github.com"
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"
@@ -258,7 +258,7 @@ jobs:
         # Lands bills.jsonl (+ bills_normalized.json when present, plus
         # shared_bill_text.tar.gz) in the repo root, exactly where the scripts
         # expect them — no govbot clone needed.
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v7
         with:
           name: bills-corpus
           path: .
@@ -283,7 +283,7 @@ jobs:
           fi
 
       - name: Cache Ollama model
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.ollama/models
           key: ollama-models-${{ env.LLM_MODEL }}-v1
@@ -291,7 +291,7 @@ jobs:
       - name: Cache Ollama binary
         # Bump the -v1 suffix to force a fresh install (e.g. to pick up a
         # new Ollama release).
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.ollama-bin
           key: ollama-bin-v1-linux-amd64
@@ -305,7 +305,7 @@ jobs:
         # fresh, grown cache; restore-keys pulls the most recent prior one, and
         # the shared prefix lets every poster reuse text any other already
         # fetched.
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: .bill_text_cache
           key: bill-text-cache-${{ github.run_id }}-${{ github.run_attempt }}
