@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S 5171",
+    "legislative_session": "119",
+    "title": "Children's Artificial Intelligence Toy Safety Act of 2026"
+  },
+  "id": "S 5171",
+  "log": {
+    "action": {
+      "description": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-170.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-11-30T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5171.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/senate-bill/5171"
+        }
+      ]
+    },
+    "bill_id": "S 5171"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/S5171/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/S5171/action_logs.jsonl#20261130T050000Z_committee_on_commerce_science_and_transportation_reported_by_senator_cruz_with_an_amendment_in_the_n"
+  },
+  "timestamp": "20261130T050000Z"
+}

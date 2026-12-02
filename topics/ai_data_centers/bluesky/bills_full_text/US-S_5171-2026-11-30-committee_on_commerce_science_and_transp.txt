@@ -1,0 +1,283 @@
+To require a study of AI-enabled toys and development of a joint action
+plan regarding the marketing and sale of AI-enabled toys.
+
+IN THE SENATE OF THE UNITED STATES
+JULY 29, 2026
+Ms. DUCKWORTH (for herself and Ms. MURKOWSKI) introduced the following
+bill; which was read twice and referred to the Committee on Commerce,
+Science, and Transportation
+
+A BILL
+To require a study of AI-enabled toys and development of
+a joint action plan regarding the marketing and sale
+of AI-enabled toys.
+
+Be it enacted by the Senate and House of Representa-
+
+tives of the United States of America in Congress assembled,
+
+SECTION 1. SHORT TITLE.
+
+This Act may be cited as the ‘‘Children’s Artificial
+
+ssavage on LAPJG3WLY3PROD with BILLS
+
+Intelligence Toy Safety Act of 2026’’.
+
+VerDate Sep 11 2014
+
+SEC. 2. DEFINITIONS.
+
+In this Act:
+
+(1) AI-ENABLED TOY.—The term ‘‘AI-enabled
+
+toy’’ means any toy equipped with artificial intel-
+
+22:55 Jul 30, 2026
+
+Jkt 069200
+
+Frm 00001
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\S5171.IS
+
+ligence designed to engage in two-way interaction
+
+with a user.
+
+(2) ARTIFICIAL INTELLIGENCE.—The term ‘‘ar-
+
+tificial intelligence’’ has the meaning given such
+
+term in section 5002 of the National Artificial Intel-
+
+ligence Initiative Act of 2020 (15 U.S.C. 9401).
+
+(3) ARTIFICIAL INTELLIGENCE CHATBOT.—The
+
+term ‘‘artificial intelligence chatbot’’ means artificial
+
+intelligence that, in an open-ended natural-language
+
+or multimodal manner—
+
+(A) accepts user input;
+
+(B) engages in interactive conversations
+
+with a user; and
+
+(C) provides outputs that are not—
+
+(i) pre-determined or scripted; or
+
+(ii) limited to contextualized replies or
+
+to a narrow, specified purpose, such as—
+
+(I) customer service;
+
+(II) any operational purpose of a
+
+business;
+
+(III) productivity and analysis re-
+
+ssavage on LAPJG3WLY3PROD with BILLS
+
+lated to source information;
+
+(IV) internal research; or
+
+(V) technical assistance.
+
+•S 5171 IS
+VerDate Sep 11 2014
+
+22:55 Jul 30, 2026
+
+Jkt 069200
+
+Frm 00002
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\S5171.IS
+
+(4) CHILD.—The term ‘‘child’’ means an individual under 14 years of age.
+
+(5) DEVELOPER.—The term ‘‘developer’’ means
+
+any person who designs, creates, programs, main-
+
+tains, or assumes responsibility for artificial intel-
+
+ligence intended for use by consumers.
+
+(6) MANUFACTURER.—The term ‘‘manufac-
+
+turer’’ has the meaning given such term in section
+
+of the Consumer Product Safety Act (15 U.S.C.
+
+2052).
+
+(7) TOY.—The term ‘‘toy’’ has the meaning
+
+given the term ‘‘children’s toy’’ in section 108(g)(1)
+
+of the Consumer Product Safety Improvement Act of
+
+(15 U.S.C. 2057c(g)(1)).
+
+SEC. 3. STUDY.
+
+The National Academies of Sciences, Engineering,
+
+and Medicine shall conduct a study regarding AI-enabled
+toys that assesses—
+
+(1) the risk of injury (including physical, men-
+
+tal, emotional, and social injury) to children in dif-
+
+ferent stages of development from AI-enabled toys
+
+and artificial intelligence chatbots;
+
+ssavage on LAPJG3WLY3PROD with BILLS
+
+(2) educational outcomes resulting from using
+AI-enabled toys outside of an educational setting;
+
+•S 5171 IS
+VerDate Sep 11 2014
+
+22:55 Jul 30, 2026
+
+Jkt 069200
+
+Frm 00003
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\S5171.IS
+
+(3) the adoption and utilization of parental controls on AI-enabled toys by consumers;
+
+(4) the legal and ethical boundaries of mar-
+
+keting artificial intelligence chatbots and AI-enabled
+
+toys to children;
+
+(5) whether any evidence relating to the poten-
+
+tial risks to children posed by AI-enabled toys war-
+
+rants temporarily suspending the marketing and sale
+
+of such toys to children;
+
+(6) actions that Congress, Federal agencies, de-
+
+velopers, and manufacturers can take to protect chil-
+
+dren from any risks and harms associated with AI-
+
+enabled toys; and
+
+(7) any other issue regarding AI-enabled toys
+
+the National Academies of Sciences, Engineering,
+
+and Medicine determines to be appropriate.
+
+SEC. 4. JOINT ACTION PLAN.
+
+Not later than 2 years after the date of enactment
+
+of this Act, the Federal Trade Commission and the Con20 sumer Product Safety Commission shall submit to the
+Committee on Commerce, Science, and Transportation of
+the Senate, the Committee on Health, Education, Labor,
+
+ssavage on LAPJG3WLY3PROD with BILLS
+
+and Pensions of the Senate, the Committee on Energy and
+Commerce of the House of Representatives, and the Com25 mittee on Education and Workforce of the House of Rep•S 5171 IS
+VerDate Sep 11 2014
+
+22:55 Jul 30, 2026
+
+Jkt 069200
+
+Frm 00004
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\S5171.IS
+
+resentatives a joint action plan to improve the safety of
+AI-enabled toys, which shall contain—
+
+(1) recommendations regarding—
+
+(A) legislation or administrative action;
+
+(B) any requirements for disclosing to con-
+
+sumers when artificial intelligence has been in-
+
+tegrated into a toy; and
+
+(C) regulations regarding voluntary or en-
+
+forceable marketing standards, voluntary or en-
+
+forceable safety guidelines, periodic independent
+
+review of AI-enabled toys, or permanent or tem-
+
+porary prohibitions on the sale of AI-enabled
+
+toys for the purpose of protecting public health
+
+or safety; and
+
+(2) a description of any consumer and public
+
+education initiatives regarding AI-enabled toys that
+
+the Federal Trade Commission and Consumer Prod-
+
+uct Safety Commission plan to undertake.
+
+ssavage on LAPJG3WLY3PROD with BILLS
+
+Æ
+
+•S 5171 IS
+VerDate Sep 11 2014
+
+22:55 Jul 30, 2026
+
+Jkt 069200
+
+Frm 00005
+
+Fmt 6652
+
+Sfmt 6301
+
+E:\BILLS\S5171.IS

@@ -1,0 +1,58 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To amend section 9.66 and to enact sections 3744.01, 3744.02, 3744.03, 3744.04, 3744.041, 3744.042, 3744.05, 3744.06, 3744.061, 3744.062, 3744.07, 3744.08, 3744.09, 3744.10, 3744.11, and 3744.12 of the Revised Code to impose various requirements concerning data centers, to name this act the Data Center Accountability and Citizen Protection Act, and to declare an emergency.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 983",
+    "legislative_session": "136",
+    "subject": [
+      "Air and Water Pollution Control",
+      "Economic Development",
+      "Environment and Natural Resources",
+      "Ethics",
+      "Local Government",
+      "State and Local Government",
+      "Taxation",
+      "Utilities"
+    ],
+    "title": "Enact the Data Center Accountability and Citizen Protection Act"
+  },
+  "id": "HB 983",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-10T05:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "House Energy Committee",
+          "organization_id": "~{\"name\": \"House Energy Committee\"}"
+        }
+      ],
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb983"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb983/"
+        }
+      ]
+    },
+    "bill_id": "HB 983"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/HB983/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/HB983/action_logs.jsonl#20261110T050000Z_referred_to_committee"
+  },
+  "timestamp": "20261110T050000Z"
+}

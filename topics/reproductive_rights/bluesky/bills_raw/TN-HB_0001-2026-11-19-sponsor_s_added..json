@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 0001",
+    "legislative_session": "115",
+    "subject": [
+      "Damages"
+    ],
+    "title": "Damages - As introduced, creates a statutory damage award of $1 million to a patient or other wrongful death beneficiary if the patient or other wrongful death beneficiary proves by a preponderance of the evidence that a defendant sent an abortion-inducing drug into this state to the patient via courier, delivery, or mail service and the drug caused the death of an unborn child.  - Amends TCA Section 29-39-102."
+  },
+  "id": "HB 0001",
+  "log": {
+    "action": {
+      "classifications": [
+        "sponsorship"
+      ],
+      "description": "Sponsor(s) Added.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-19",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0001&ga=115"
+        }
+      ]
+    },
+    "bill_id": "HB 0001"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/HB0001/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/HB0001/action_logs.jsonl#20261119T000000Z_sponsors_added"
+  },
+  "timestamp": "20261119T000000Z"
+}

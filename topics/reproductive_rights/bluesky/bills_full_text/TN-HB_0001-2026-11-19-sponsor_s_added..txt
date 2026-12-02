@@ -1,0 +1,49 @@
+AN ACT to amend Tennessee Code Annotated, Section
+29-39-102, relative to civil damage awards.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Section 29-39-102, is amended by adding
+the following as a new subsection:
+(p)
+(1) Notwithstanding another law to the contrary, if the defendant violated
+§ 63-6-1103(b) by sending an abortion-inducing drug, as defined in § 63-6-1102,
+into this state to a patient via courier, delivery, or mail service, and the patient, or
+other wrongful death beneficiary under § 20-5-106(a), proves by a
+preponderance of the evidence that the abortion-inducing drug caused the death
+of a person, as defined in § 20-5-106(d), then the court shall award to the patient,
+or other wrongful death beneficiary, one million dollars ($1,000,000) in statutory
+damages against the defendant.
+(2) The statutory damages awarded pursuant to subdivision (p)(1) are in
+lieu of, and not in addition to, compensatory damages under subsection (a).
+Such statutory damages are awarded in lieu of actual compensatory damages
+because actual damages are difficult to measure under the circumstances
+described in subdivision (p)(1). A court shall not award both statutory damages
+as provided in this subsection (p) and compensatory damages.
+(3) This subsection (p) does not apply to an action brought against:
+(A) A pharmacist, as defined in § 63-10-204;
+(B) A physician, as defined in § 63-6-1102;
+
+HB0001
+000087
+
+(C) A motor carrier or freight forwarder, as defined in 49 U.S.C. §
+13102; or
+(D) An air carrier, as defined in 49 U.S.C. § 40102.
+(4) This subsection (p) does not:
+(A) Create a new health care liability action;
+(B) Modify or expand the standard of care applicable to a
+healthcare provider;
+(C) Establish negligence per se for a health care liability action,
+under title 29, chapter 26, part 1;
+(D) Alter an evidentiary burden;
+(E) Affect the limitations on the amount of noneconomic
+damages, as described in subdivision (a)(2) and subsections (b)-(e); or
+(F) Otherwise expand liability under title 29, chapter 26, part 1.
+SECTION 2. Tennessee Code Annotated, Section 29-39-102(m), is amended by
+deleting the subsection and substituting:
+(m) Except as provided in subsection (p), this chapter does not create or
+enhance any claim, right of action, civil liability, economic damage, or noneconomic
+damage under the law in existence prior to July 1, 2027.
+SECTION 3. This act takes effect July 1, 2027, the public welfare requiring it, and
+applies to causes of action accruing on or after that date.
+
+000087
