@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC2252",
+    "legislative_session": "2027",
+    "subject": [
+      "Elections"
+    ],
+    "title": "Generally revise campaign finance laws"
+  },
+  "id": "LC2252",
+  "log": {
+    "action": {
+      "description": "(LC) Drafter Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-27T16:43:08+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC2252"
+        }
+      ]
+    },
+    "bill_id": "LC2252"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC2252/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC2252/action_logs.jsonl#20261127T164308Z_lc_drafter_assigned"
+  },
+  "timestamp": "20261127T164308Z"
+}
