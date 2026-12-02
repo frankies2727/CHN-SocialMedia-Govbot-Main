@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB5",
+    "legislative_session": "2027",
+    "title": "Teachers; directing the Office of Educational Quality and Accountability to establish a grant program to provide grants to certain individuals seeking alternative certification; effective date; emergency."
+  },
+  "id": "SB5",
+  "log": {
+    "action": {
+      "description": "Authored by Senator Mann",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-02-01",
+      "related_entities": [
+        {
+          "entity_type": "person",
+          "name": "Mann",
+          "person_id": "~{\"name\": \"Mann\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB5&session=2700"
+        }
+      ]
+    },
+    "bill_id": "SB5"
+  },
+  "sources": {
+    "bill": "ok-2027/country:us/state:ok/sessions/2027/bills/SB5/metadata.json",
+    "log": "ok-2027/country:us/state:ok/sessions/2027/bills/SB5/action_logs.jsonl#20270201T000000Z_authored_by_senator_mann"
+  },
+  "timestamp": "20270201T000000Z"
+}

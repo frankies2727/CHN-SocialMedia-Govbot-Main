@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "B26-0428",
+    "legislative_session": "26",
+    "title": "Youth Work Permit and Employment Protection Act of 2025"
+  },
+  "id": "B26-0428",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1"
+      ],
+      "description": "First Reading, CC",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-10T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0428"
+        }
+      ]
+    },
+    "bill_id": "B26-0428"
+  },
+  "sources": {
+    "bill": "dc-legislation/country:us/state:dc/sessions/26/bills/B26-0428/metadata.json",
+    "log": "dc-legislation/country:us/state:dc/sessions/26/bills/B26-0428/action_logs.jsonl#20261110T050000Z_first_reading_cc"
+  },
+  "timestamp": "20261110T050000Z"
+}

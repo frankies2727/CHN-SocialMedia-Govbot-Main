@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "BDR 28-679",
+    "legislative_session": "84",
+    "title": "Requires contractors and subcontractors on a public work to use the federal E-Verify system to verify eligibility for employment of workers."
+  },
+  "id": "BDR 28-679",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-23",
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List"
+        }
+      ]
+    },
+    "bill_id": "BDR 28-679"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/BDR28-679/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/BDR28-679/action_logs.jsonl#20261123T000000Z_filed"
+  },
+  "timestamp": "20261123T000000Z"
+}

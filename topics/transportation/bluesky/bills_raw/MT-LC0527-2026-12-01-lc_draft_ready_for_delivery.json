@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC0527",
+    "legislative_session": "2027",
+    "subject": [
+      "Law Enforcement",
+      "Motor Vehicles",
+      "Traffic Regulations",
+      "Transportation"
+    ],
+    "title": "Authorize motor carrier services officers to enforce moving violations on CMVs"
+  },
+  "id": "LC0527",
+  "log": {
+    "action": {
+      "description": "(LC) Draft Ready for Delivery",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-01T21:57:58+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC0527"
+        }
+      ]
+    },
+    "bill_id": "LC0527"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC0527/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC0527/action_logs.jsonl#20261201T215758Z_lc_draft_ready_for_delivery"
+  },
+  "timestamp": "20261201T215758Z"
+}

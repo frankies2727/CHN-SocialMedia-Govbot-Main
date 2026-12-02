@@ -1,0 +1,44 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Honoring the Kent State University-Tuscarawas women’s volleyball team as the 2026 USCAA Division II National Champion.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SR 480",
+    "legislative_session": "136",
+    "title": "Honoring the Kent State University-Tuscarawas women’s volleyball team as the 2026 USCAA Division II National Champion."
+  },
+  "id": "SR 480",
+  "log": {
+    "action": {
+      "classifications": [
+        "passage"
+      ],
+      "description": "Adopted",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-01T05:00:00+00:00",
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/sr480"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr480/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr480/"
+        }
+      ]
+    },
+    "bill_id": "SR 480"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/SR480/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/SR480/action_logs.jsonl#20261201T050000Z.classification.passage.upper"
+  },
+  "timestamp": "20261201T050000Z"
+}
