@@ -1,0 +1,54 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To enact section 3111.98 of the Revised Code to establish requirements for surrogacy agreements.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 993",
+    "legislative_session": "136",
+    "subject": [
+      "Juvenile and Family Law"
+    ],
+    "title": "Establish requirements for surrogacy agreements"
+  },
+  "id": "HB 993",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-10T05:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "House Judiciary Committee",
+          "organization_id": "~{\"name\": \"House Judiciary Committee\"}"
+        }
+      ],
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb993"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb993/"
+        }
+      ]
+    },
+    "bill_id": "HB 993"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/HB993/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/HB993/action_logs.jsonl#20261110T050000Z_referred_to_committee"
+  },
+  "timestamp": "20261110T050000Z",
+  "posted_text": "❤️‍🩹 Reproductive Rights\nOH HB 993 — Ohio Could Limit Surrogacy Agreements\n\nOhio is creating a legal framework for gestational and traditional surrogacy. The bill defines key terms like ‘assisted reproduction’ and ‘foreign country of concern,’ focusing on gestational surrogates who carry a child through assisted reproduction using donor gametes. It requires intended parents and the surrogate to sign a legally binding agreement, setting a minimum age of 18 for both parties. ...\n...",
+  "posted_link": "https://www.legislature.ohio.gov/legislation/136/hb993",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DgbUU92DsCG"
+}

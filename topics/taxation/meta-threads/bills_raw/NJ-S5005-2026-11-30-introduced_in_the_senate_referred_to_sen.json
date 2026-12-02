@@ -1,0 +1,42 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S5005",
+    "legislative_session": "222",
+    "subject": [
+      "HOUSING"
+    ],
+    "title": "Establishes \"Direct Development Authority\" in DCA to develop mixed-income housing through tax credit allocation."
+  },
+  "id": "S5005",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "referral-committee"
+      ],
+      "description": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-11-30T05:00:00+00:00",
+      "session_id": "222",
+      "sources": [
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S5005"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/leg-databases/"
+        }
+      ]
+    },
+    "bill_id": "S5005"
+  },
+  "sources": {
+    "bill": "nj-legislation/country:us/state:nj/sessions/222/bills/S5005/metadata.json",
+    "log": "nj-legislation/country:us/state:nj/sessions/222/bills/S5005/action_logs.jsonl#20261130T050000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261130T050000Z",
+  "posted_text": "💰 Taxation\nNJ S5005 — NJ Creates New Agency to Build Mixed-Income Housing\n\nNew Jersey is establishing a new \"Direct Development Authority\" within the Department of Community Affairs to tackle the state’s housing shortage. This authority will focus on building mixed-income housing developments – projects where at least 40% of units are designated for low- or moderate-income residents, and the rest for middle-income families. ...\n...",
+  "posted_link": "https://www.njleg.state.nj.us/bill-search/2026/S5005",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DgbUwrpjkwg"
+}
