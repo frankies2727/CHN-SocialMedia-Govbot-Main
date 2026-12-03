@@ -1,0 +1,138 @@
+AN ACT to amend Tennessee Code Annotated, Title 67,
+relative to data centers.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. This act is known and may be cited as the "No Blank Checks for Data
+Centers Act."
+SECTION 2. Tennessee Code Annotated, Title 67, Chapter 6, Part 2, is amended by
+adding the following as a new section:
+67-6-236. Data center pause period.
+(a) As used in this section:
+(1) "Covered facility" means a data center facility located on the real
+property, identified by street address and county parcel identification number,
+described in the application upon which an existing certificate was issued;
+(2) "Cutoff date" means the effective date of this section pursuant to
+Section 9(a);
+(3) "Existing certificate" means a certificate issued by the commissioner
+under § 67-6-206 authorizing a person to make purchases on behalf of a
+qualified data center that is active on the cutoff date;
+(4) "Pause period" means the period beginning July 1, 2027, and ending
+June 30, 2030; and
+(5) "Qualified data center" has the same meaning as defined in § 67-6102.
+(b) During the pause period, the commissioner shall not issue a new certificate
+authorizing a person to make purchases on behalf of a qualified data center under § 67-
+
+HB0027
+
+6-206 on any application that has not been approved by the department before the cutoff
+date.
+(c) Nothing in this section revokes, suspends, or impairs an existing certificate.
+During the pause period, the commissioner may renew or continue an existing certificate
+if the holder remains in compliance with §§ 67-6-102 and 67-6-206 and the rules of the
+department.
+(d) An existing certificate, including any renewal or continuation of that
+certificate, applies only to purchases for use at the covered facility. A certificate holder
+shall not apply an existing certificate to purchases for use at any other building, facility,
+or parcel, including a building on a parcel adjacent to the covered facility.
+(e) During the pause period, a person operating a facility that would meet the
+definition of a qualified data center but for the absence of a certificate shall not claim, for
+property or electricity used primarily in the operation of that facility, any exemption or
+reduced rate under § 67-6-206(a) or (b), or any other exemption or reduced rate under
+this chapter that is not available to taxpayers generally.
+(f) No later than January 15, 2029, the commissioner shall submit to the finance,
+ways and means committees of the senate and the house of representatives and of the
+fiscal review committee a report summarizing the findings of the reports required under §
+67-6-237, together with the commissioner's recommendation on whether the general
+assembly should end the pause period, extend the period, or amend the investment and
+job requirements for a qualified data center.
+(g) This section is repealed on July 1, 2030.
+SECTION 3. Tennessee Code Annotated, Title 67, Chapter 6, Part 2, is amended by
+adding the following as a new section:
+67-6-237. Data center transparency and reporting.
+
+(a) Each holder of a certificate authorizing purchases on behalf of a qualified
+data center shall report to the department, in the form and at the intervals prescribed by
+the commissioner but not less than quarterly, the total kilowatt-hours of electricity
+purchased for use at the qualified data center, the sales price, and the tax paid at the
+rate imposed by § 67-6-206(c)(1). The holder must report these purchases as a distinct
+line item, separate from any purchase made under the industrial machinery exemption or
+any other exemption or reduced rate.
+(b) Each seller of electricity to a qualified data center, including a municipal
+electric system, an electric cooperative, and any other distributor of electricity, shall
+report to the department, in the form and at the intervals prescribed by the
+commissioner, the kilowatt-hours sold to each certificate holder at the rate imposed by §
+67-6-206(c)(1), the sales price, the tax collected, and the certificate holder's annual peak
+demand.
+(c) No later than October 1, 2028, and no later than each October 1 thereafter,
+the commissioner shall certify and submit to the finance, ways and means committees of
+the senate and the house of representatives, the fiscal review committee, and the
+comptroller of the treasury, and shall publish on the department's website, a report for
+the preceding fiscal year that includes:
+(1) The number of active certificates, and the number of certificates
+issued, renewed, and revoked;
+(2) The aggregate capital investment claimed by certificate holders;
+(3) The aggregate amount of state sales and use tax, and separately the
+aggregate amount of local option sales and use tax, not collected on purchases
+made under a certificate;
+
+(4) The aggregate amount of tax not collected on electricity as a result of
+the rate imposed by § 67-6-206(c)(1), calculated as the difference between the
+tax that would have been due at the rates otherwise applicable and the tax paid
+at the reduced rate;
+(5) The aggregate number of jobs and the average wage reported by
+certificate holders; and
+(6) A list of each certificate holder by name, with the county of the
+covered facility, the date the certificate was issued, and its current status.
+SECTION 4. Tennessee Code Annotated, Title 67, Chapter 6, Part 2, is amended by
+adding the following as a new section:
+67-6-238. Data center compliance and claw back.
+(a) At least annually, the department shall review each certificate holder for
+compliance with the investment and job requirements for a qualified data center under §
+67-6-102 and the rules of the department.
+(b) The report required by § 67-6-237(c) must include the number of certificate
+holders reviewed, the number found out of compliance, the number of certificates
+revoked, and the amounts assessed and recovered under subsection (c).
+(c) If the commissioner revokes a certificate because the holder failed to meet
+the requirements for a qualified data center, the holder shall pay to the department,
+within ninety (90) days of the notice of revocation, the full amount of state and local sales
+and use tax that would have been due but for the certificate on purchases made during
+the period of noncompliance, together with interest and penalties as provided in title 67,
+chapter 1, part 8. Any amount not paid when due is a tax deficiency subject to collection
+under title 67, chapter 1. Local option tax recovered must be distributed as provided by
+§ 67-6-712.
+
+(d) This section applies to a revocation occurring on or after July 1, 2027,
+including the revocation of an existing certificate as defined in § 67-6-236.
+SECTION 5. Tennessee Code Annotated, Title 67, Chapter 6, Part 2, is amended by
+adding the following as a new section:
+67-6-239. Independent evaluation of data centers.
+The comptroller of the treasury, through the office of research and education
+accountability, shall evaluate the qualified data center exemptions and reduced rate
+under § 67-6-206. The evaluation must address the total cost to the state and local
+governments; whether the exemptions were a determining factor in decisions to locate
+data centers in this state, including a comparison to other states; and the effects of
+qualified data centers on employment, local revenue, electric utility infrastructure and
+rates, and water resources. The departments of revenue and economic and community
+development shall provide the comptroller with any information necessary for the
+evaluation, notwithstanding any confidentiality provision of law. The comptroller shall
+report findings to the finance, ways and means committees of the senate and the house
+of representatives no later than January 15, 2030.
+SECTION 6. Tennessee Code Annotated, Section 67-1-1702, is amended by adding
+the following as a new subsection:
+(d) Notwithstanding this part or other law to the contrary, the commissioner shall
+make available to the public the name of each person holding a certificate authorizing
+purchases as a qualified data center under § 67-6-206, the county of the facility for
+which the certificate was issued, the date of issuance, the status of the certificate, and
+the information contained in the reports required under § 67-6-237 and § 67-6-238.
+SECTION 7. If any provision of this act or its application to any person or circumstance
+is held invalid, the invalidity does not affect other provisions or applications of the act that can
+
+be given effect without the invalid provision or application, and to that end the provisions of this
+act are severable.
+SECTION 8. The headings in this act are for reference purposes only and do not
+constitute a part of the law enacted by this act. However, the Tennessee Code Commission is
+requested to include the headings in a compilation or publication containing this act.
+SECTION 9.
+(a) Section 2 of this act takes effect upon becoming a law, the public welfare
+requiring it.
+(b) All remaining sections of this act take effect July 1, 2027, the public welfare
+requiring it.
