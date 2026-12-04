@@ -29,7 +29,7 @@ import sys
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
-INDEX_URL = "https://chihacknight.github.io/govbot/dashboard/bills/index.json"
+INDEX_URL = "https://getgovbot.org/dashboard/bills/index.json"
 MARGIN_DAYS = 30
 MAX_INDEX_AGE_DAYS = 3
 FULL_WEEKDAY = 1  # Monday (UTC)

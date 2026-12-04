@@ -237,7 +237,7 @@ Click **Use this template** on GitHub (or fork), then clone locally.
 
 ### 2. Generate a `govbot.yml`
 
-Run `govbot` locally once with no config — it launches a wizard that writes `govbot.yml` (pick states and tags). Commit the result. To skip the wizard, see the [govbot docs](https://chihacknight.github.io/govbot/).
+Run `govbot` locally once with no config — it launches a wizard that writes `govbot.yml` (pick states and tags). Commit the result. To skip the wizard, see the [govbot docs](https://getgovbot.org/).
 
 ### 3. Create your social accounts and add secrets
 
