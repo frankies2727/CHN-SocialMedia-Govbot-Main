@@ -1,0 +1,37 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC0412",
+    "legislative_session": "2027",
+    "subject": [
+      "Law Enforcement",
+      "Military Affairs",
+      "Rule Making"
+    ],
+    "title": "Provide limited law enforcement authority for certain military personnel regarding drones"
+  },
+  "id": "LC0412",
+  "log": {
+    "action": {
+      "description": "(LC) Draft in Legal Review",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-02T17:09:09+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC0412"
+        }
+      ]
+    },
+    "bill_id": "LC0412"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC0412/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC0412/action_logs.jsonl#20261202T170909Z_lc_draft_in_legal_review"
+  },
+  "timestamp": "20261202T170909Z",
+  "posted_text": "👮 Criminal Justice & Policing\nMT LC0412 — Provide limited law enforcement authority for certain military personnel regarding drones ...\n...",
+  "posted_link": "https://leg.mt.gov/",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/Dggcgy-jWUd"
+}

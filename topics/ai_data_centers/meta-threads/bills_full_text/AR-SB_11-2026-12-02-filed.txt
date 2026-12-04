@@ -1,0 +1,233 @@
+An Act To Be Entitled
+
+AN ACT TO CREATE THE DATA CENTERS PAY THEIR WAY ACT;
+
+TO REQUIRE COMPUTATIONAL LOAD OWNERS AND OPERATORS TO
+
+PAY THE FULL INCREMENTAL COST OF PROVIDING ELECTRIC
+
+SERVICE TO A DATA CENTER FACILITY; TO PROHIBIT AN
+
+ELECTRIC UTILITY FROM PASSING THE COSTS OF PROVIDING
+
+ELECTRICITY TO A DATA CENTER TO CERTAIN CUSTOMERS;
+
+AND FOR OTHER PURPOSES.
+
+Subtitle
+
+TO CREATE THE DATA CENTERS PAY THEIR WAY
+
+ACT; TO REQUIRE COMPUTATIONAL LOAD
+
+OWNERS AND OPERATORS TO PAY THE COST OF
+
+PROVIDING SERVICE TO A DATA CENTER
+
+FACILITY; AND TO PROHIBIT A UTILITY FROM
+
+PASSING ON THE COSTS OF A DATA CENTER.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+
+SECTION 1.
+
+This act shall be known and may be cited as the "Data Centers Pay Their
+
+DO NOT CODIFY.
+
+Title.
+
+Way Act".
+
+SECTION 2.
+
+Arkansas Code Title 23, Chapter 1, Subchapter 1, is amended
+
+to add an additional section to read as follows:
+23-1-116.
+
+Retail ratepayer protections — Computational load —
+
+Definitions.
+
+*ANS136*
+
+12/02/2026 3:01:25 PM ANS136
+
+SB11
+
+(a)
+
+As used in this section:
+
+(1)
+
+a computational load site;
+
+(2)
+
+"Computational load operator" means an entity that operates
+"Computational load owner" means an entity that owns a
+
+computational load site;
+
+(3)(A)
+
+"Computational load site" means one (1) or more
+
+buildings, structures, or installations at a single location that primarily
+
+contain information technology infrastructure used for:
+
+(i)
+
+applications and services;
+
+Creating, executing, and delivering software
+
+(ii)
+
+Artificial intelligence training, deployment,
+
+(iii)
+
+Cryptocurrency mining; or
+
+(iv)
+
+Other computational activities at a data
+
+and delivery;
+
+center.
+
+(B)
+
+"Computational load site" does not include computing
+
+or data storage equipment that is ancillary to a facility the primary purpose
+
+of which is a commercial or industrial activity other than an activity
+
+described in subdivision (b)(3)(A) of this section.
+
+(C)
+
+(4)
+
+"Computational load site" includes a data center;
+
+"Retail embedded cost" means the average cost of retail
+
+service reflected in the rates otherwise in effect for the customer class
+
+that apply to the applicable computational load owner or the computational
+
+load operator; and
+
+(5)
+
+"Retail incremental cost" means a reasonable assessment of
+
+costs that are avoided if a specific computational load owner or a
+
+computational load operator had not been served by an electric utility,
+
+including without limitation all costs to:
+
+(A)
+
+storage resources; and
+
+(B)
+
+Construct, own, and operate power generation or
+Provide electric transmission and distribution
+
+services associated with serving a computational load site.
+(b)(1)
+
+Any portion of the retail incremental cost shall not be
+
+allocated to, or recovered in the rates of, a retail customer other than a
+
+computational load owner or a computational load operator.
+
+(2)
+
+Subdivision (b)(1) of this section does not limit the
+
+12/02/2026 3:01:25 PM ANS136
+
+SB11
+
+authority of the Arkansas Public Service Commission to regulate rates of
+
+electric utilities to:
+
+(A)
+
+Recover from a computational load owner or a
+
+computational load operator amounts in excess of the retail incremental cost;
+
+or
+
+(B)
+
+Credit amounts to other retail customers as a rebate
+
+or a reduction to the electric utility costs that are used as a basis for the
+
+calculation of customer rates.
+
+(3)(A)
+
+A rate, charge, or agreement for service to a
+
+computational load site shall be designed to recover from the computational
+
+load owner or the computational load operator the full retail incremental
+
+cost of the electric utility.
+
+(B)
+
+Recovery under subdivision (b)(3)(A) of this section
+
+shall continue notwithstanding the termination by the computational load
+
+owner or the computational load operator of a contract or other agreement
+
+pertaining to the sale of electric energy or the cessation by the
+
+computational load owner or the computational load operator of the purchase
+
+of electric energy before the retail incremental cost has been fully
+
+recovered.
+
+(4)
+
+Before constructing, or making an upgrade to, a generation,
+
+transmission, or distribution facility necessary to serve a computational
+
+load site, an electric utility shall require the computational load owner or
+
+the computational load operator to provide reasonable financial assurances or
+
+contributions sufficient to cover the expected cost of, or upgrade to, the
+
+computational load site, subject to the condition that a financial assurance
+
+or a financial contribution provided by the applicable computational load
+
+owner or the computational load operator to an electric utility or
+
+transmission organization for the same computational load site or upgrade
+
+shall be credited according to this section.
+
+12/02/2026 3:01:25 PM ANS136
