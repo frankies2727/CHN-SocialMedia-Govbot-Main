@@ -1,0 +1,110 @@
+Sec. 1314. (1) By not later than August 1, 2027, the board of
+
+a school district or intermediate school district or board of
+
+directors of a public school academy shall develop, and provide to
+
+schools, policies regarding the use of artificial intelligence by
+
+school personnel and pupils. The policies developed under this
+
+section must contain at least all of the following:
+
+CRM
+
+S06880'26_SB1239_INTR_1
+
+zvpx6s
+
+(a) Guidelines and limitations on how pupils may use
+
+generative artificial intelligence in class and on school
+
+assignments. As used in this subdivision, "generative artificial
+
+intelligence" includes, but is not limited to, large language
+
+models and image generators.
+
+(b) Guidelines and limitations on how teachers and
+
+administrators may use artificial intelligence when creating class
+
+materials and evaluating pupils' work, including the use of
+
+artificial intelligence for grading. If the guidelines under this
+
+subdivision allow for the use of artificial intelligence in
+
+evaluating pupils' work, that use must be disclosed to pupils and
+
+must conform to all applicable state and federal privacy laws.
+
+(c) Disciplinary measures to be taken if a pupil is suspected
+
+of using artificial intelligence in a manner contrary to the
+
+policies developed under this section. The disciplinary measures
+
+described in this section must retain all of a pupil's existing
+
+rights under this act, and must provide for a system through which
+
+a pupil can appeal a decision regarding the pupil's improper use of
+
+artificial intelligence to an impartial decisionmaker.
+
+(d) Guidance regarding the use of artificial intelligence
+
+detection software by teachers and administrators in determining
+
+whether a pupil used artificial intelligence in a manner contrary
+
+to the policies developed under this section. The guidance under
+
+this subdivision must provide that a determination by artificial
+
+intelligence detection software alone does not constitute
+
+sufficient evidence for determining that a pupil used artificial
+
+intelligence in a manner contrary to the policies developed under
+
+this section.
+
+(e) A plan for how school personnel will receive training on
+
+CRM
+
+S06880'26_SB1239_INTR_1
+
+zvpx6s
+
+the proper use of artificial intelligence and the policies
+
+developed under this section.
+
+(2) As used in this section, "artificial intelligence" means
+
+an engineered or machine-based system that varies in its level of
+
+autonomy and that can, for explicit or implicit objectives, infer
+
+from the input it receives how to generate outputs that can
+
+influence physical or virtual environments. Artificial intelligence
+
+includes, but is not limited to, generative artificial intelligence
+
+systems that can generate derived synthetic content, including
+
+text, images, video, and audio, that emulates the structure and
+
+characteristics of the artificial intelligence's training data.
+
+CRM
+
+Final Page
+S06880'26_SB1239_INTR_1
+
+zvpx6s

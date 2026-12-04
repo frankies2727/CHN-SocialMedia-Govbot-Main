@@ -1,0 +1,51 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To amend sections 1315.05 and 1315.18 and to enact sections 1349.57, 1349.571, 1349.572, 1349.573, 1349.574, 1349.575, 1349.576, 1349.577, 1349.578, 1349.579, 1349.5710, 1349.5711, and 1349.5712 of the Revised Code to establish regulations for digital asset kiosks and require they be registered as money transmitters.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 648",
+    "legislative_session": "136",
+    "subject": [
+      "Commerce",
+      "Technology"
+    ],
+    "title": "Regulate digital asset kiosks; register as money transmitters"
+  },
+  "id": "HB 648",
+  "log": {
+    "action": {
+      "classifications": [
+        "passage"
+      ],
+      "description": "Passed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-02T05:00:00+00:00",
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb648"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb648/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb648/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb648/"
+        }
+      ]
+    },
+    "bill_id": "HB 648"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/HB648/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/HB648/action_logs.jsonl#20261202T050000Z.classification.passage.lower"
+  },
+  "timestamp": "20261202T050000Z"
+}

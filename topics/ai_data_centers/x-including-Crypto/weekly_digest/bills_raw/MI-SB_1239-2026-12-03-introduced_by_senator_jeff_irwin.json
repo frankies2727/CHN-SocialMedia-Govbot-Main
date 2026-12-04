@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 1239",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "Communications: artificial intelligence",
+      "Education: other"
+    ],
+    "title": "Education: other; policies regarding artificial intelligence; require schools to create. Amends 1976 PA 451 (MCL 380.1 - 380.1852) by adding sec. 1314."
+  },
+  "id": "SB 1239",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "INTRODUCED BY SENATOR JEFF IRWIN",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-03",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1239"
+        }
+      ]
+    },
+    "bill_id": "SB 1239"
+  },
+  "sources": {
+    "bill": "mi-legislation/country:us/state:mi/sessions/2025-2026/bills/SB1239/metadata.json",
+    "log": "mi-legislation/country:us/state:mi/sessions/2025-2026/bills/SB1239/action_logs.jsonl#20261203T000000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261203T000000Z"
+}

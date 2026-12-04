@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 11",
+    "legislative_session": "2027",
+    "title": "TO CREATE THE DATA CENTERS PAY THEIR WAY ACT; TO REQUIRE COMPUTATIONAL LOAD OWNERS AND OPERATORS TO PAY THE COST OF PROVIDING SERVICE TO A DATA CENTER FACILITY; AND TO PROHIBIT A UTILITY FROM PASSING ON THE COSTS OF A DATA CENTER."
+  },
+  "id": "SB 11",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-02T21:56:41+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=SB11&ddBienniumSession=2027%2F2027R"
+        }
+      ]
+    },
+    "bill_id": "SB 11"
+  },
+  "sources": {
+    "bill": "ar-2027/country:us/state:ar/sessions/2027/bills/SB11/metadata.json",
+    "log": "ar-2027/country:us/state:ar/sessions/2027/bills/SB11/action_logs.jsonl#20261202T215641Z.classification.introduction.upper"
+  },
+  "timestamp": "20261202T215641Z"
+}
