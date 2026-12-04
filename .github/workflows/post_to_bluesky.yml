@@ -392,6 +392,9 @@ jobs:
               i=$(( i + 1 )); continue
             fi
             i=$(( i + 1 ))
+            if grep -qE '^bluesky_paused: *true' "$topic_dir/config.yml"; then
+              echo "=== Skipping $topic: paused on Bluesky (bluesky_paused in its config.yml) ==="; continue
+            fi
             echo "=== Posting for topic: $topic (shard $SHARD/$NUM_SHARDS) ==="
             BOT_TOPIC="$topic" python scripts/post_to_bluesky.py \
               || echo "  $topic post failed, continuing with next topic"

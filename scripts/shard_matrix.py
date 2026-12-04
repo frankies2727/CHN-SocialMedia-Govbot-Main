@@ -17,17 +17,22 @@ Usage: python scripts/shard_matrix.py [num_shards]   # prints compact JSON
 """
 
 import json
+import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from topic import Topic, list_topics  # noqa: E402
+from topic import TOPICS_DIR, Topic, list_topics  # noqa: E402
 
 
 def build(num_shards: int) -> dict:
     buckets: list[list[str]] = [[] for _ in range(num_shards)]
     for i, name in enumerate(list_topics()):
+        # A topic paused on Bluesky keeps its place (so the others' shards don't move)
+        # but drops out of the label, matching the posting loop's skip.
+        if re.search(r"^bluesky_paused:\s*true", (TOPICS_DIR / name / "config.yml").read_text(), re.M):
+            continue
         try:
             label = Topic.load(name).short_name
         except Exception:

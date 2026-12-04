@@ -6,6 +6,10 @@ display_name: "Healthcare"
 # Compact label for the parallel-shard job names in the Bluesky workflows,
 # where one job runs 2-3 topics and "post (0)" alone says nothing about which.
 short_name: "Health"
+# Paused on Bluesky (Dec 2026): Bluesky labelled the account as a scam by mistake and its
+# sign-in is refused while that's under review. The Bluesky post and digest loops skip a
+# topic with this set; X, Threads and Instagram keep posting it. Delete the line to resume.
+bluesky_paused: true
 prompt_topic: "healthcare policy, including health insurance, Medicaid, hospitals, prescription drugs, mental health, and public health"
 default_emoji: "🏥"
 
