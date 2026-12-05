@@ -1,0 +1,33 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 0939",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "Housing: manufactured, modular, or mobile homes",
+      "Mobile homes: other"
+    ],
+    "title": "Housing: manufactured, modular, or mobile homes; authority to administer the resident ownership revolving fund created in the mobile home commission act; provide. Amends sec. 22 of 1966 PA 346 (MCL 125.1422).   TIE BAR WITH: SB 0934'26"
+  },
+  "id": "SB 0939",
+  "log": {
+    "action": {
+      "description": "placed on third reading",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-03",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0939"
+        }
+      ]
+    },
+    "bill_id": "SB 0939"
+  },
+  "sources": {
+    "bill": "mi-legislation/country:us/state:mi/sessions/2025-2026/bills/SB0939/metadata.json",
+    "log": "mi-legislation/country:us/state:mi/sessions/2025-2026/bills/SB0939/action_logs.jsonl#20261203T000000Z_placed_on_third_reading"
+  },
+  "timestamp": "20261203T000000Z"
+}

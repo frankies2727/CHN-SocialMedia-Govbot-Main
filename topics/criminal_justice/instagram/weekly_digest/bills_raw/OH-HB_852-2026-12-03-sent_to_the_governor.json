@@ -1,0 +1,65 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To amend sections 109.77 and 737.15 and to enact sections 505.496 and 737.053 of the Revised Code to require an individual appointed as a chief of police to complete a peace officer basic training program.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 852",
+    "legislative_session": "136",
+    "subject": [
+      "Crimes, Corrections, and Law Enforcement",
+      "Employment",
+      "Law Enforcement",
+      "Local Government",
+      "Occupational Licensing and Regulation",
+      "Public Officials and Employees",
+      "State and Local Government"
+    ],
+    "title": "Require appointed police chief to complete officer basic training"
+  },
+  "id": "HB 852",
+  "log": {
+    "action": {
+      "classifications": [
+        "passage"
+      ],
+      "description": "Sent To The Governor",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-03T05:00:00+00:00",
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb852"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb852/"
+        }
+      ]
+    },
+    "bill_id": "HB 852"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/HB852/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/HB852/action_logs.jsonl#20261203T050000Z.classification.passage.legislature"
+  },
+  "timestamp": "20261203T050000Z"
+}

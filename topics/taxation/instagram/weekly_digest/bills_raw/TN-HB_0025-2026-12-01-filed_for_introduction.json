@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 0025",
+    "legislative_session": "115",
+    "subject": [
+      "Exemption and Credits",
+      "Taxes"
+    ],
+    "title": "Taxes, Exemption and Credits - As introduced, exempts from the sales and use tax the retail sale of infant formula and diapers and wipes designed to be used by infants and children.   - Amends TCA Title 67, Chapter 6, Part 3."
+  },
+  "id": "HB 0025",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-01",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0025&ga=115"
+        }
+      ]
+    },
+    "bill_id": "HB 0025"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/HB0025/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/HB0025/action_logs.jsonl#20261201T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261201T000000Z"
+}

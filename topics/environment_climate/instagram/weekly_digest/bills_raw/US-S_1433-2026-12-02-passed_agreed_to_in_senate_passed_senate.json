@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S 1433",
+    "legislative_session": "119",
+    "title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026"
+  },
+  "id": "S 1433",
+  "log": {
+    "action": {
+      "classifications": [
+        "passage"
+      ],
+      "description": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-02T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1433.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/senate-bill/1433"
+        }
+      ]
+    },
+    "bill_id": "S 1433"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/S1433/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/S1433/action_logs.jsonl#20261202T050000Z.classification.passage.upper"
+  },
+  "timestamp": "20261202T050000Z"
+}

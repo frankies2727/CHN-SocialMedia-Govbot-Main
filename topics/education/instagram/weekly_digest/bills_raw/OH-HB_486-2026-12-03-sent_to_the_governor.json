@@ -1,0 +1,61 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To amend sections 3314.03, 3326.11, and 3328.24 and to enact sections 3320.09, 3320.10, and 3320.11 of the Revised Code to enact the Charlie Kirk American Heritage Act to permit teachers in public schools and state institutions of higher education to provide instruction on the influence of Christianity on history and culture.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 486",
+    "legislative_session": "136",
+    "subject": [
+      "Education",
+      "Higher Education",
+      "Primary and Secondary Education"
+    ],
+    "title": "Enact the Charlie Kirk American Heritage Act"
+  },
+  "id": "HB 486",
+  "log": {
+    "action": {
+      "classifications": [
+        "passage"
+      ],
+      "description": "Sent To The Governor",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-03T05:00:00+00:00",
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb486"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb486/"
+        }
+      ]
+    },
+    "bill_id": "HB 486"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/HB486/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/HB486/action_logs.jsonl#20261203T050000Z.classification.passage.legislature"
+  },
+  "timestamp": "20261203T050000Z"
+}
