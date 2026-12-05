@@ -326,5 +326,13 @@ jobs:
             echo "No X digest artifacts to commit."
           else
             git commit -m "chore: update X weekly-digest artifacts [skip ci]"
-            git push
+            # Another workflow may push while this one runs: rebase and retry.
+            pushed=0
+            for attempt in 1 2 3 4 5; do
+              if git push; then echo "Pushed on attempt $attempt."; pushed=1; break; fi
+              echo "Push rejected (attempt $attempt); rebasing and retrying."
+              git pull --rebase --autostash origin "${{ github.ref_name }}" || true
+              sleep $(( attempt * 2 ))
+            done
+            [ "$pushed" = 1 ] || { echo "::error::Could not push after 5 tries."; exit 1; }
           fi
