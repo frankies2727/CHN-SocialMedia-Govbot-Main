@@ -164,6 +164,18 @@ def resolve_metadata_path(sources_bill: str, root: Path = ROOT) -> Path | None:
     return None
 
 
+# Open States lists some states' adopted floor amendments among a bill's versions
+# (North Carolina: "Adopted Amendment A1: AMT-69-V-3"), and govbot saves their text
+# beside the bill's own (bill_content_Adopted_Amendment_A1_AMT_69_V_3_extracted.txt).
+# An amendment sheet is a few lines of edits, not the bill: NC SB 177, a budget
+# bill, was summarized from its $15M elections-software amendment (Dec 2026).
+# Matches a version note or a file name; "Amended Assembly" (California's own
+# version names) doesn't match.
+_AMENDMENT_NAME_RE = re.compile(r"amendment|(?<![a-z])amt(?![a-z])", re.IGNORECASE)
+# One extracted file per version, numbered: "S177v0_Filed", "S177v5_SL_2026_65" (NC).
+_VERSION_FILE_RE = re.compile(r"^[A-Za-z]*\d+v(\d+)_")
+
+
 def find_extracted_text_file(metadata_path: Path) -> Path | None:
     """Locate govbot's pre-extracted full text sitting next to ``metadata.json``.
 
@@ -196,7 +208,13 @@ def find_extracted_text_file(metadata_path: Path) -> Path | None:
     for c in candidates:
         if c.name.endswith("_text_extracted.txt"):
             return c
-    return candidates[0]
+    # Otherwise the bill's own text, never an amendment sheet's while there is one,
+    # and of numbered versions the newest: the bill as it stands.
+    bill_texts = [c for c in candidates if not _AMENDMENT_NAME_RE.search(c.name)] or candidates
+    numbered = [(int(m.group(1)), c) for c in bill_texts if (m := _VERSION_FILE_RE.match(c.name))]
+    if numbered:
+        return max(numbered)[1]
+    return bill_texts[0]
 
 
 def _read_metadata(metadata_path: Path) -> dict | None:
@@ -241,20 +259,23 @@ def find_document_link(metadata_path: Path) -> tuple[str, str] | None:
     if meta is None:
         return None
 
-    newest: tuple[str, tuple[str, str]] | None = None  # (date, link)
+    # An adopted amendment listed as a version is read only when the bill has no
+    # version of its own with a link.
+    newest: dict[bool, tuple[str, tuple[str, str]]] = {}  # is amendment -> (date, link)
     for i, v in enumerate(meta.get("versions") or []):
         if not isinstance(v, dict):
             continue
         link = _best_link(v)
         if link is None:
             continue
+        amendment = bool(_AMENDMENT_NAME_RE.search(str(v.get("note") or "")))
         # Same date (or no date at all): the later entry wins, as states list
         # versions in order.
         key = f"{(v.get('date') or '0000-00-00')[:10]}|{i:06d}"
-        if newest is None or key > newest[0]:
-            newest = (key, link)
-    if newest is not None:
-        return newest[1]
+        if amendment not in newest or key > newest[amendment][0]:
+            newest[amendment] = (key, link)
+    if newest:
+        return (newest.get(False) or newest[True])[1]
 
     for d in (meta.get("documents") or []):
         if isinstance(d, dict):
@@ -264,7 +285,8 @@ def find_document_link(metadata_path: Path) -> tuple[str, str] | None:
     return None
 
 
-_HEADER_TITLE_RE = re.compile(r"^Title:\s*(.*)$", re.MULTILINE)
+# [ \t]*, not \s*: an empty "Title:" line must not run on into "Official Title:" below it.
+_HEADER_TITLE_RE = re.compile(r"^Title:[ \t]*(.*)$", re.MULTILINE)
 _BILL_ID_PREFIX_RE = re.compile(
     r"^(?:bill\s+text\s*[-–—:]\s*)?(?:[a-z]{1,4}\s*[-–—]?\s*\d+[a-z]?\s*[-–—:.]?\s*)?", re.IGNORECASE)
 _WORD_RE = re.compile(r"[a-z0-9]+")

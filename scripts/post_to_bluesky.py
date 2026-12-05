@@ -1916,7 +1916,11 @@ def _get_full_text(b: dict) -> str:
 # length (some insert a whole block of replacement statute text and run long).
 _AMENDMENT_SHEET_HEADER_RE = re.compile(
     r"\b(?:HOUSE|SENATE)\s+AMENDMENT\s+NO\.|"
-    r"\bAMENDMENT\s+NO\.\s*\d+\s+TO\b.{0,80}\bBILL\s+NO\.",
+    r"\bAMENDMENT\s+NO\.\s*\d+\s+TO\b.{0,80}\bBILL\s+NO\.|"
+    # North Carolina's sheets: "AMENDMENT NO. ______ (to be filled in by Principal
+    # Clerk)" and "Representative X moves to amend the bill on page 3, lines 7-12".
+    r"\bAMENDMENT\s+NO\.\s*_{3,}|"
+    r"\bmoves\s+to\s+amend\s+the\s+(?:bill|resolution)\b",
     re.IGNORECASE | re.DOTALL,
 )
 

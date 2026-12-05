@@ -70,6 +70,40 @@ def main() -> None:
         bill_text._run_memo.clear()
         text, reason = bill_text.extract_bill_text_verbose("x-legislation/bills/SB259/metadata.json", root=Path(tmp))
         check("fresh file is used", reason == "ok-extracted-file" and text is not None and "vote by mail" in text)
+    # North Carolina's SB 177 (Dec 2026): a budget bill whose record lists an adopted
+    # floor amendment as its last "version", and whose saved texts are one file per
+    # version plus the amendment's. The bill's newest text wins, never the amendment.
+    with tempfile.TemporaryDirectory() as tmp:
+        bill = Path(tmp) / "bills" / "SB177"
+        (bill / "files").mkdir(parents=True)
+        meta = {"identifier": "SB 177", "title": "Various Budget Corrections and Revisions.", "versions": [
+            {"note": "Filed", "links": [{"url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S177v0.pdf", "media_type": "application/pdf"}]},
+            {"note": "SL 2026-65", "links": [{"url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S177v5.pdf", "media_type": "application/pdf"}]},
+            {"note": "Adopted Amendment A1: AMT-69-V-3", "links": [{"url": "https://webservices.ncleg.gov/ViewBillDocument/2025/7066/0/S177-AMT-69-V-3", "media_type": "application/pdf"}]},
+        ]}
+        (bill / "metadata.json").write_text(json.dumps(meta), encoding="utf-8")
+        link = bill_text.find_document_link(bill / "metadata.json")
+        check("an adopted amendment listed as a version isn't the bill's text", link[0].endswith("S177v5.pdf"))
+        only_amt = dict(meta, versions=meta["versions"][2:])
+        (bill / "metadata.json").write_text(json.dumps(only_amt), encoding="utf-8")
+        check("...unless it's the only version with a link", bill_text.find_document_link(bill / "metadata.json")[0].endswith("AMT-69-V-3"))
+        for name in ["S177v0_Filed_extracted.txt", "S177v5_SL_2026_65_extracted.txt",
+                     "bill_content_A1_AMT_69_V_3_extracted.txt", "bill_content_Adopted_Amendment_A1_AMT_69_V_3_extracted.txt"]:
+            (bill / "files" / name).write_text("Title: \nOfficial Title: \n\nx", encoding="utf-8")
+        check("the newest numbered version's saved text is picked",
+              bill_text.find_extracted_text_file(bill / "metadata.json").name == "S177v5_SL_2026_65_extracted.txt")
+        check("an empty Title: line isn't read as a different bill",
+              not bill_text.extracted_text_is_stale("Title: \nOfficial Title: \n\nx", meta["title"]))
+
+    # The posters' amendment-sheet guard knows North Carolina's form.
+    import os
+    os.environ.setdefault("BOT_TOPIC", "healthcare")
+    import post_to_bluesky as p  # noqa: E402
+    nc_sheet = ("ADOPTED\nNORTH CAROLINA GENERAL ASSEMBLY\nAMENDMENT\nSenate Bill 177\n\nA1\n\n"
+                "AMENDMENT NO. __________\n(to be filled in by\nPrincipal Clerk)\n\n"
+                "Representative Blackwell\n\nmoves to amend the bill on page 3, lines 7-12, by rewriting the lines to read:\n")
+    check("North Carolina amendment sheet is recognised", p._is_amendment_doc(nc_sheet))
+    check("a bill body isn't", not p._is_amendment_doc("GENERAL ASSEMBLY OF NORTH CAROLINA\nSESSION 2025\nSESSION LAW 2026-65\nSENATE BILL 177\n" + "AN ACT TO MAKE VARIOUS BUDGET CORRECTIONS. " * 200))
     print("all good")
 
 
