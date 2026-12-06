@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB5846",
+    "legislative_session": "104th",
+    "title": "DATA CENTER OPERATING LICENSE"
+  },
+  "id": "HB5846",
+  "log": {
+    "action": {
+      "description": "Referred to Rules Committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-03",
+      "session_id": "104th",
+      "sources": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus?DocNum=5846&GAID=18&DocTypeID=HB&LegId=169310&SessionID=114"
+        }
+      ]
+    },
+    "bill_id": "HB5846"
+  },
+  "sources": {
+    "bill": "il-104th/country:us/state:il/sessions/104th/bills/HB5846/metadata.json",
+    "log": "il-104th/country:us/state:il/sessions/104th/bills/HB5846/action_logs.jsonl#20261203T000000Z_referred_to_rules_committee"
+  },
+  "timestamp": "20261203T000000Z",
+  "posted_text": "🏢 IL HB5846 — Illinois Wants Data Centers to Benefit Local Communities\n\nIllinois is creating a new system for data centers, focusing on ‘community benefits agreements.’ Starting January 1, 2028, any company building a ‘covered data center’ – defined by its size and energy needs – will need a license from the Secretary of State. To get this license, they must first agree to a community benefits agreement with a local advisory board and the local government, outlining things like workforce development… ...\n...",
+  "posted_link": "https://ilga.gov/Legislation/BillStatus?DocNum=5846&GAID=18&DocTypeID=HB&LegId=169310&SessionID=114",
+  "posted_url": "https://x.com/i/web/status/2129576547313225942"
+}
