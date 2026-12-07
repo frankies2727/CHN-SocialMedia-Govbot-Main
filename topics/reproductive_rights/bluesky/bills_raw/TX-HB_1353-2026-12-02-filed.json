@@ -1,0 +1,40 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1353",
+    "legislative_session": "90R",
+    "subject": [
+      "Health--Other Diseases & Medical Conditions (I0383)",
+      "INFERTILITY (S0268)",
+      "PREGNANCY & CHILDBIRTH (S0294)"
+    ],
+    "title": "Relating to the right to assistive reproductive technology treatments and procedures, including in vitro fertilization."
+  },
+  "id": "HB 1353",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-02",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01300_HB01399/HB 1353.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1353"
+        }
+      ]
+    },
+    "bill_id": "HB 1353"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1353/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1353/action_logs.jsonl#20261202T000000Z_filed"
+  },
+  "timestamp": "20261202T000000Z"
+}

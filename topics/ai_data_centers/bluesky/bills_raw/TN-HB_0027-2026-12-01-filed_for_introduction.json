@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 0027",
+    "legislative_session": "115",
+    "subject": [
+      "Taxes"
+    ],
+    "title": "Taxes - As introduced, enacts the \"No Blank Checks for Data Centers Act.\" - Amends TCA Title 67."
+  },
+  "id": "HB 0027",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-01",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0027&ga=115"
+        }
+      ]
+    },
+    "bill_id": "HB 0027"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/HB0027/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/HB0027/action_logs.jsonl#20261201T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261201T000000Z"
+}
