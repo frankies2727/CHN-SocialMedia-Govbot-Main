@@ -1,0 +1,29 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HJRCA5",
+    "legislative_session": "104th",
+    "title": "CON AMEND-REDISTRICTING"
+  },
+  "id": "HJRCA5",
+  "log": {
+    "action": {
+      "description": "Added Co-Sponsor Rep. Regan Deering",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-23",
+      "session_id": "104th",
+      "sources": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus?DocNum=5&GAID=18&DocTypeID=HJRCA&LegId=157213&SessionID=114"
+        }
+      ]
+    },
+    "bill_id": "HJRCA5"
+  },
+  "sources": {
+    "bill": "il-104th/country:us/state:il/sessions/104th/bills/HJRCA5/metadata.json",
+    "log": "il-104th/country:us/state:il/sessions/104th/bills/HJRCA5/action_logs.jsonl#20261123T000000Z_added_cosponsor_rep_regan_deering"
+  },
+  "timestamp": "20261123T000000Z"
+}

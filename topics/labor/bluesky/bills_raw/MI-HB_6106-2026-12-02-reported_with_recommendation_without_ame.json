@@ -1,0 +1,37 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 6106",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "Education: school districts",
+      "Education: students",
+      "Mental health: other"
+    ],
+    "title": "Education: school districts; student mental health apprenticeship retention and training (SMART) internship grant program; modify. Amends sec. 3 of 2022 PA 180 (MCL 388.1953)."
+  },
+  "id": "HB 6106",
+  "log": {
+    "action": {
+      "classifications": [
+        "committee-passage"
+      ],
+      "description": "reported with recommendation without amendment",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-02",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6106"
+        }
+      ]
+    },
+    "bill_id": "HB 6106"
+  },
+  "sources": {
+    "bill": "mi-legislation/country:us/state:mi/sessions/2025-2026/bills/HB6106/metadata.json",
+    "log": "mi-legislation/country:us/state:mi/sessions/2025-2026/bills/HB6106/action_logs.jsonl#20261202T000000Z_reported_with_recommendation_without_amendment"
+  },
+  "timestamp": "20261202T000000Z"
+}
