@@ -4,7 +4,7 @@ The Govbot social media trackers post new legislation in plain English on Bluesk
 
 ## Our goal
 
-Every post should make sense to someone who can't see its picture. Our [dashboard page](https://frankies2727.github.io/CHN-SocialMedia-Govbot-Main/) aims to meet [WCAG 2.2](https://www.w3.org/TR/WCAG22/) Level AA. That is a target, not a claim: no formal accessibility audit has been done.
+Every post should make sense to someone who can't see its picture. Our [dashboard page](https://socialmediatracker.getgovbot.org/) aims to meet [WCAG 2.2](https://www.w3.org/TR/WCAG22/) Level AA. That is a target, not a claim: no formal accessibility audit has been done.
 
 ## What the posts do today
 
