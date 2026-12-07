@@ -1,0 +1,38 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HRES 1663",
+    "legislative_session": "119",
+    "title": "Expressing opposition to the use of State power against people in the United States seeking essential health care, including criminalization of the full range of sexual and reproductive health care such as abortion, gender-affirming care, and contraceptive care, and disapproving of State punishment of people for their pregnancy outcomes."
+  },
+  "id": "HRES 1663",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-12T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1663.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/house-resolution/1663"
+        }
+      ]
+    },
+    "bill_id": "HRES 1663"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/HRES1663/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/HRES1663/action_logs.jsonl#20261112T050000Z_referred_to_the_committee_on_energy_and_commerce_and_in_addition_to_the_committee_on_the_judiciary_f"
+  },
+  "timestamp": "20261112T050000Z",
+  "posted_text": "💊 US HRES 1663 — Congress Voices Opposition to State Attacks on Reproductive Healthcare\n\nThe House Resolution expresses concern over state actions targeting individuals seeking essential health care, specifically highlighting criminalization efforts around abortion, gender-affirming care, and contraception.\n\nIt argues that people deserve access to these services without facing punishment or legal repercussions for their healthcare choices.\n\nThe resolution cites examples of state laws attempting to restrict out-of-state travel for abortion care, penalizing individuals assisting others in accessing gender-affirming care, and limiting access to gender-affirming care for young people.\n\nIt also addresses concerns about coercive medical interventions and the impact of state legislation on the availability of reproductive and gender-affirming health services.\n\nNov. 12, 2026: Referred to the Committee on Energy and Commerce.\n\n🔗 Read the full bill: https://www.congress.gov/bill/119th-congress/house-resolution/1663\n\n#ReproductiveRights #USCongress #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://www.congress.gov/bill/119th-congress/house-resolution/1663",
+  "posted_url": "https://www.instagram.com/p/DgqFET7mOd0/"
+}

@@ -1,0 +1,39 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB13",
+    "legislative_session": "2027",
+    "title": "Oklahoma Minimum Wage Act; increasing minimum wage amount; providing for additional increase over certain time period; effective date."
+  },
+  "id": "SB13",
+  "log": {
+    "action": {
+      "description": "Authored by Senator Nice",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-02-01",
+      "related_entities": [
+        {
+          "entity_type": "person",
+          "name": "Nice",
+          "person_id": "~{\"name\": \"Nice\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB13&session=2700"
+        }
+      ]
+    },
+    "bill_id": "SB13"
+  },
+  "sources": {
+    "bill": "ok-2027/country:us/state:ok/sessions/2027/bills/SB13/metadata.json",
+    "log": "ok-2027/country:us/state:ok/sessions/2027/bills/SB13/action_logs.jsonl#20270201T000000Z_authored_by_senator_nice"
+  },
+  "timestamp": "20270201T000000Z",
+  "posted_text": "💵 OK SB13 — Oklahoma’s Minimum Wage Gets a Boost\n\nOklahoma’s minimum wage will increase to $13.00 per hour, with an additional 50 cents per year for five years, or the federal minimum wage, whichever is higher.\n\nThis change will take effect on November 1, 2027.\n\nFeb. 1, 2027: Authored by Senator Nice.\n\n🔗 Read the full bill: https://www.oklegislature.gov/BillInfo.aspx?Bill=SB13&Session=2700\n\n#LaborWorkersRights #Oklahoma #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://www.oklegislature.gov/BillInfo.aspx?Bill=SB13&Session=2700",
+  "posted_url": "https://www.instagram.com/p/DgqD33mmBnw/"
+}
