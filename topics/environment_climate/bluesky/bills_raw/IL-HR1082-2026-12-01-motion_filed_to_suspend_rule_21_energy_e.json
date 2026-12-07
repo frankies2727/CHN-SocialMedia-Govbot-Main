@@ -1,0 +1,29 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HR1082",
+    "legislative_session": "104th",
+    "title": "RECYCLING MASCOT-LOOP THE CART"
+  },
+  "id": "HR1082",
+  "log": {
+    "action": {
+      "description": "Motion Filed to Suspend Rule 21 Energy & Environment Committee;  Rep. Kam Buckner",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-01",
+      "session_id": "104th",
+      "sources": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus?DocNum=1082&GAID=18&DocTypeID=HR&LegId=169144&SessionID=114"
+        }
+      ]
+    },
+    "bill_id": "HR1082"
+  },
+  "sources": {
+    "bill": "il-104th/country:us/state:il/sessions/104th/bills/HR1082/metadata.json",
+    "log": "il-104th/country:us/state:il/sessions/104th/bills/HR1082/action_logs.jsonl#20261201T000000Z_motion_filed_to_suspend_rule_21_energy_environment_committee_rep_kam_buckner"
+  },
+  "timestamp": "20261201T000000Z"
+}

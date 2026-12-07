@@ -1,0 +1,44 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1220",
+    "legislative_session": "90R",
+    "subject": [
+      "FOSTER CARE (S0064)",
+      "GENDER IDENTITY & EXPRESSION (S0767)",
+      "Health--General (I0385)",
+      "Health--Other Diseases & Medical Conditions (I0383)",
+      "INFORMED CONSENT (S0057)",
+      "Occupational Regulation--Health Occupations (I0540)",
+      "PHYSICIANS (S1282)"
+    ],
+    "title": "Relating to prohibited nonconsensual medical procedures and treatment on foster children with intersex traits."
+  },
+  "id": "HB 1220",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-18",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01200_HB01299/HB 1220.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1220"
+        }
+      ]
+    },
+    "bill_id": "HB 1220"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1220/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1220/action_logs.jsonl#20261118T000000Z_filed"
+  },
+  "timestamp": "20261118T000000Z"
+}
