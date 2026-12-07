@@ -1,0 +1,48 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To recognize the contributions of immigrants and refugees and to urge federal action to address Ohio's workforce shortages.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SR 447",
+    "legislative_session": "136",
+    "title": "Recognize contribution of immigrants; regards workforce shortages"
+  },
+  "id": "SR 447",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-11-10T05:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Senate Government Oversight and Reform Committee",
+          "organization_id": "~{\"name\": \"Senate Government Oversight and Reform Committee\"}"
+        }
+      ],
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/sr447"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr447/"
+        }
+      ]
+    },
+    "bill_id": "SR 447"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/SR447/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/SR447/action_logs.jsonl#20261110T050000Z_referred_to_committee"
+  },
+  "timestamp": "20261110T050000Z"
+}

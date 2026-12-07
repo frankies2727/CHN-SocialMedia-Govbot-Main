@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 0009",
+    "legislative_session": "115",
+    "subject": [
+      "Motor Vehicles"
+    ],
+    "title": "Motor Vehicles - As introduced, extends the authorization to sell or purchase certain antique vehicles or unique motor vehicles through an auction being held at a venue with a permanent seating capacity of at least 20,000 located in Wilson County without obtaining a motor vehicle dealer license from June 30, 2027, to June 30, 2029. - Amends TCA Title 55, Chapter 17 and Title 62, Chapter 19."
+  },
+  "id": "SB 0009",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-02",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0009&ga=115"
+        }
+      ]
+    },
+    "bill_id": "SB 0009"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/SB0009/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/SB0009/action_logs.jsonl#20261202T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261202T000000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1013",
+    "legislative_session": "2027",
+    "title": "TO AMEND THE ARKANSAS BRIGHTER FUTURE FUND PLAN ACT; AND TO ADOPT CHANGES IN FEDERAL LAW CONCERNING CERTAIN TAX-DEFERRED TUITION SAVINGS PROGRAMS."
+  },
+  "id": "HB 1013",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-30T21:09:41+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1013&ddBienniumSession=2027%2F2027R"
+        }
+      ]
+    },
+    "bill_id": "HB 1013"
+  },
+  "sources": {
+    "bill": "ar-2027/country:us/state:ar/sessions/2027/bills/HB1013/metadata.json",
+    "log": "ar-2027/country:us/state:ar/sessions/2027/bills/HB1013/action_logs.jsonl#20261130T210941Z.classification.introduction.lower"
+  },
+  "timestamp": "20261130T210941Z"
+}

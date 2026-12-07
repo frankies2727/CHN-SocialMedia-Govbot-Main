@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB19",
+    "legislative_session": "2027",
+    "title": "Commercial driver licenses; prohibiting certain operation of a commercial motor vehicle until achieving English language proficiency; effective date."
+  },
+  "id": "SB19",
+  "log": {
+    "action": {
+      "description": "Authored by Senator Sacchieri",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-02-01",
+      "related_entities": [
+        {
+          "entity_type": "person",
+          "name": "Sacchieri",
+          "person_id": "~{\"name\": \"Sacchieri\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB19&session=2700"
+        }
+      ]
+    },
+    "bill_id": "SB19"
+  },
+  "sources": {
+    "bill": "ok-2027/country:us/state:ok/sessions/2027/bills/SB19/metadata.json",
+    "log": "ok-2027/country:us/state:ok/sessions/2027/bills/SB19/action_logs.jsonl#20270201T000000Z_authored_by_senator_sacchieri"
+  },
+  "timestamp": "20270201T000000Z"
+}
