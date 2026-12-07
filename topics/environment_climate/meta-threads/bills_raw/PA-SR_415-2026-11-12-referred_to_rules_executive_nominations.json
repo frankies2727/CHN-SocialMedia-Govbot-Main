@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SR 415",
+    "legislative_session": "2025-2026",
+    "title": "A Resolution recognizing the Chesapeake Bay Foundation as it celebrates 40 years of service in Pennsylvania and commending the Foundation for four decades of outstanding leadership, advocacy, education and conservation efforts dedicated to the restoration and protection of the Susquehanna River watershed, the Chesapeake Bay and the communities that depend upon these vital natural resources."
+  },
+  "id": "SR 415",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to Rules & Executive Nominations",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-11-12T05:00:00+00:00",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://www.palegis.us/legislation/bills/2025/sr415"
+        }
+      ]
+    },
+    "bill_id": "SR 415"
+  },
+  "sources": {
+    "bill": "pa-legislation/country:us/state:pa/sessions/2025-2026/bills/SR415/metadata.json",
+    "log": "pa-legislation/country:us/state:pa/sessions/2025-2026/bills/SR415/action_logs.jsonl#20261112T050000Z_referred_to_rules_executive_nominations"
+  },
+  "timestamp": "20261112T050000Z",
+  "posted_text": "💧 Environment & Climate\nPA SR 415 — PA Honors Bay Foundation for 40 Years of Watershed Work\n\nPennsylvania is recognizing the Chesapeake Bay Foundation for its 40 years of work protecting the Susquehanna River watershed and the Chesapeake Bay. The resolution highlights the Foundation’s key achievements, including securing over $40 million in conservation funding, planting more than 1,200 conservation projects, and leading the Keystone 10 Million Trees Partnership. ...\n...",
+  "posted_link": "https://www.palegis.us/legislation/bills/2025/sr415",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DgoMZ-5EaEa"
+}

@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1015",
+    "legislative_session": "2027",
+    "title": "TO AMEND THE LAW CONCERNING VOTER REGISTRATION LISTS; AND TO PROVIDE COPIES OF DEATH CERTIFICATES TO THE SECRETARY OF STATE AND THE COUNTY CLERK."
+  },
+  "id": "HB 1015",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-04T14:47:40+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1015&ddBienniumSession=2027%2F2027R"
+        }
+      ]
+    },
+    "bill_id": "HB 1015"
+  },
+  "sources": {
+    "bill": "ar-2027/country:us/state:ar/sessions/2027/bills/HB1015/metadata.json",
+    "log": "ar-2027/country:us/state:ar/sessions/2027/bills/HB1015/action_logs.jsonl#20261204T144740Z.classification.introduction.lower"
+  },
+  "timestamp": "20261204T144740Z",
+  "posted_text": "📝 Elections & Voting Rights\nAR HB 1015 — Arkansas Wants to Share Death Certificates with Counties\n\nThe state is changing how death certificates are handled. The bill requires the State Registrar of Vital Records to send copies of death certificates to both the Secretary of State and each county clerk. ...\n...",
+  "posted_link": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1015&ddBienniumSession=2027%2F2027R",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DgoLs5lEdkI"
+}
