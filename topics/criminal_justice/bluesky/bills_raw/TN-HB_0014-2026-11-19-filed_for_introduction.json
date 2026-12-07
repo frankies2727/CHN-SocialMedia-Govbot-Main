@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 0014",
+    "legislative_session": "115",
+    "subject": [
+      "Firearms and Ammunition"
+    ],
+    "title": "Firearms and Ammunition - As introduced, removes the requirement for a law enforcement officer who is not engaged in the actual discharge of official duties and carries a firearm onto school grounds or inside a school building during regular school hours to immediately inform the school principal of the officer's presence on school grounds or inside the school building while in possession of a firearm. - Amends TCA Title 39, Chapter 17, Part 13 and Title 49."
+  },
+  "id": "HB 0014",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-19",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0014&ga=115"
+        }
+      ]
+    },
+    "bill_id": "HB 0014"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/HB0014/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/HB0014/action_logs.jsonl#20261119T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261119T000000Z"
+}

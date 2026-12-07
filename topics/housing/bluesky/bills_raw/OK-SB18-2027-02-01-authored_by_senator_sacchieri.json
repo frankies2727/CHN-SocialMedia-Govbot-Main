@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB18",
+    "legislative_session": "2027",
+    "title": "Used motor vehicles; authorizing Oklahoma Used Motor Vehicle, Dismantler, and Manufactured Housing Commission to regulate used powersports vehicle dealers; effective date."
+  },
+  "id": "SB18",
+  "log": {
+    "action": {
+      "description": "Authored by Senator Sacchieri",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-02-01",
+      "related_entities": [
+        {
+          "entity_type": "person",
+          "name": "Sacchieri",
+          "person_id": "~{\"name\": \"Sacchieri\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB18&session=2700"
+        }
+      ]
+    },
+    "bill_id": "SB18"
+  },
+  "sources": {
+    "bill": "ok-2027/country:us/state:ok/sessions/2027/bills/SB18/metadata.json",
+    "log": "ok-2027/country:us/state:ok/sessions/2027/bills/SB18/action_logs.jsonl#20270201T000000Z_authored_by_senator_sacchieri"
+  },
+  "timestamp": "20270201T000000Z"
+}

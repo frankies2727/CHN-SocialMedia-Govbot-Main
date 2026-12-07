@@ -1,0 +1,54 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S219",
+    "legislative_session": "222",
+    "subject": [
+      "AFFORD HOUS",
+      "BANKING"
+    ],
+    "title": "Establishes guidelines for creditworthiness determinations concerning affordable housing programs."
+  },
+  "id": "S219",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Reported and Referred to Assembly Appropriations Committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-03T05:00:00+00:00",
+      "session_id": "222",
+      "sources": [
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S219"
+        },
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S219"
+        },
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S219"
+        },
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S219"
+        },
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S219"
+        },
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S219"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/leg-databases/"
+        }
+      ]
+    },
+    "bill_id": "S219"
+  },
+  "sources": {
+    "bill": "nj-legislation/country:us/state:nj/sessions/222/bills/S219/metadata.json",
+    "log": "nj-legislation/country:us/state:nj/sessions/222/bills/S219/action_logs.jsonl#20261203T050000Z_reported_and_referred_to_assembly_appropriations_committee"
+  },
+  "timestamp": "20261203T050000Z"
+}

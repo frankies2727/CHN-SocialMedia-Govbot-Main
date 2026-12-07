@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 24-39",
+    "legislative_session": "24",
+    "title": "To establish Treatment Program Enforcement Officers within the Judiciary to carry out enforcement, supervision, and monitoring functions essential to the success of court-supervised treatment programs, and to ensure that these officers are fully recognized as law enforcement personnel under Commonwealth law."
+  },
+  "id": "HB 24-39",
+  "log": {
+    "action": {
+      "classifications": [
+        "executive-receipt"
+      ],
+      "description": "Sent to Governor",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"executive\"}",
+      "occurred_at": "2026-11-06",
+      "session_id": "24",
+      "sources": [
+        {
+          "url": "https://cnmileg.net/leg_sts.asp?legID=19930&secID=1"
+        }
+      ]
+    },
+    "bill_id": "HB 24-39"
+  },
+  "sources": {
+    "bill": "mp-legislation/country:us/state:mp/sessions/24/bills/HB24-39/metadata.json",
+    "log": "mp-legislation/country:us/state:mp/sessions/24/bills/HB24-39/action_logs.jsonl#20261106T000000Z.classification.executive-receipt.executive"
+  },
+  "timestamp": "20261106T000000Z"
+}
