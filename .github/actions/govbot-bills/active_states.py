@@ -13,11 +13,12 @@ activity logs: in Dec 2026 Puerto Rico's logs ran 26 days past its index entry).
 Anything the index can't vouch for is downloaded: a state missing from it, a
 state with no dated bills, an index that is unreachable, malformed or more
 than MAX_INDEX_AGE_DAYS old, and a quiet state whose data repo was pushed after
-the index was built (GitHub's pushed_at; in Dec 2026 Delaware and Iowa got
+the index was built (GitHub's repo list for each data account, newest push
+first: about one call per account; in Dec 2026 Delaware and Iowa got
 weeks of new actions hours after an index that still called them quiet, and
 Govbot's scheduled rebuilds run hours late). Finished-session archives
-(govbot-archive/) are not checked; a repo whose push time can't be read counts
-as changed. Once a week (FULL_WEEKDAY, ISO 1 = Monday, UTC)
+(govbot-archive/) are not checked; if GitHub can't be read, every quiet state
+counts as changed. Once a week (FULL_WEEKDAY, ISO 1 = Monday, UTC)
 everything is downloaded anyway, and the quiet list is handed to the coverage
 check, which warns if a "quiet" state actually has recent activity.
 
@@ -64,38 +65,53 @@ def plan(index: dict, today: date, since_days: int) -> tuple[list[str] | None, l
     return active, quiet
 
 
-API = "https://api.github.com/repos/"
+API = "https://api.github.com/orgs/"
 
 
-def changed_since_index(quiet: list[str], repos: dict, built: datetime, pushed_at) -> list[str]:
+def changed_since_index(quiet: list[str], repos: dict, built: datetime, list_pushed) -> list[str]:
     """Quiet codes with a current data repo pushed after the index was built.
-    pushed_at(name) returns a datetime, or None when it can't be read (counts as changed)."""
-    changed = []
+    list_pushed(org, since) returns the names of org's repos pushed after `since`,
+    or None when GitHub can't be read; then every quiet state counts as changed."""
+    wanted = {}
     for code in quiet:
         entry = repos.get(code) or {}
-        names = [entry.get("repo"), *(entry.get("sessions") or {}).values()]
-        for name in names:
-            if not isinstance(name, str) or not name or name.startswith("govbot-archive/"):
-                continue
-            when = pushed_at(name)
-            if when is None or when > built:
-                changed.append(code)
-                break
-    return changed
+        for name in [entry.get("repo"), *(entry.get("sessions") or {}).values()]:
+            if isinstance(name, str) and "/" in name and not name.startswith("govbot-archive/"):
+                wanted.setdefault(name.split("/")[0], set()).add(name)
+    pushed = set()
+    for org in sorted(wanted):  # one listing per account (govbot-data, govbot-history), not per repo
+        names = list_pushed(org, built)
+        if names is None:
+            return list(quiet)
+        pushed |= set(names)
+    return [code for code in quiet
+            if any(name in pushed for name in [(repos.get(code) or {}).get("repo"),
+                                               *((repos.get(code) or {}).get("sessions") or {}).values()])]
 
 
-def github_pushed_at(name: str) -> datetime | None:
-    """A public repo's last push time from GitHub's REST API (the runner's token
-    raises the rate limit; it only reads public metadata)."""
-    req = urllib.request.Request(API + name, headers={"Accept": "application/vnd.github+json"})
-    token = os.environ.get("GH_TOKEN")
-    if token:
-        req.add_header("Authorization", f"Bearer {token}")
-    try:
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            return parse_time(json.load(resp)["pushed_at"])
-    except Exception:
-        return None
+def github_pushed_since(org: str, since: datetime) -> list[str] | None:
+    """The org's public repos pushed after `since`, from GitHub's REST API: its repo
+    list sorted newest push first, 100 a page, stopping at the first older one (one
+    call on a normal day). The runner's token only lifts the rate limit."""
+    names = []
+    for page in range(1, 11):
+        req = urllib.request.Request(f"{API}{org}/repos?sort=pushed&direction=desc&per_page=100&page={page}",
+                                     headers={"Accept": "application/vnd.github+json"})
+        token = os.environ.get("GH_TOKEN")
+        if token:
+            req.add_header("Authorization", f"Bearer {token}")
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                rows = json.load(resp)
+        except Exception:
+            return None
+        for row in rows:
+            if not row.get("pushed_at") or parse_time(row["pushed_at"]) <= since:
+                return names
+            names.append(row["full_name"])
+        if len(rows) < 100:
+            return names
+    return names
 
 
 def parse_time(value: str) -> datetime:
@@ -121,10 +137,10 @@ def main() -> int:
         print("quiet=")
         return 0
 
-    changed = changed_since_index(quiet, index["repos"], parse_time(index["generated_at"]), github_pushed_at)
+    changed = changed_since_index(quiet, index["repos"], parse_time(index["generated_at"]), github_pushed_since)
     if changed:
         sys.stderr.write(f"{len(changed)} state(s) the index calls quiet have data pushed since it was built "
-                         f"({index['generated_at']}), or a push time GitHub didn't return; "
+                         f"({index['generated_at']}), or GitHub couldn't be read; "
                          f"downloading them: {' '.join(changed)}.\n")
         active = sorted(active + changed)
         quiet = [c for c in quiet if c not in changed]

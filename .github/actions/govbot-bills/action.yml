@@ -80,8 +80,8 @@ runs:
       env:
         SINCE_DAYS: ${{ inputs.since-days }}
         FULL_CLONE: ${{ inputs.full-clone }}
-        # Read-only: active_states.py asks GitHub when each quiet state's data
-        # repo was last pushed (public metadata; the token only lifts the rate limit).
+        # Read-only: active_states.py lists each data account's repos, newest push
+        # first (about one call per account; the token only lifts the rate limit).
         GH_TOKEN: ${{ github.token }}
       run: |
         # Only a dated window ('all' + since-days, the posters and digests) can
