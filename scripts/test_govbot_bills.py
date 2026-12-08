@@ -49,6 +49,30 @@ check("an old index means everything", a.plan(old, TODAY, 45), (None, []))
 check("a malformed index means everything", a.plan({"repos": {}}, TODAY, 45), (None, []))
 check("an empty index means everything", a.plan({}, TODAY, 45), (None, []))
 
+built = a.parse_time("2026-12-07T05:45:30Z")
+repos = {
+    "de": {"repo": "govbot-history/de-legislation-data", "sessions": {"153": "govbot-data/de-153"}},
+    "ia": {"repo": "govbot-history/ia-legislation-data", "sessions": {"2025": "govbot-data/ia-2025-2026"}},
+    "ok": {"repo": "govbot-history/ok-legislation-data", "sessions": {"2025": "govbot-archive/ok-2025"}},
+    "vi": {"repo": "govbot-history/vi-legislation-data"},
+}
+pushes = {
+    "govbot-history/de-legislation-data": "2026-11-01T00:00:00Z",
+    "govbot-data/de-153": "2026-12-07T16:10:00Z",            # pushed after the index: changed
+    "govbot-history/ia-legislation-data": "2026-12-01T00:00:00Z",
+    "govbot-data/ia-2025-2026": "2026-12-07T05:00:00Z",       # before the index: still quiet
+    "govbot-history/ok-legislation-data": "2026-11-01T00:00:00Z",
+    "govbot-archive/ok-2025": "2026-12-07T20:00:00Z",         # an archive: never checked
+}
+seen = []
+def lookup(name):
+    seen.append(name)
+    return a.parse_time(pushes[name]) if name in pushes else None  # vi: unreadable
+check("a quiet state pushed after the index is downloaded; unreadable counts as changed",
+      a.changed_since_index(["de", "ia", "ok", "vi"], repos, built, lookup), ["de", "vi"])
+check("finished-session archives aren't looked up", "govbot-archive/ok-2025" in seen, False)
+check("no quiet states, no lookups", a.changed_since_index([], repos, built, lookup), [])
+
 day = 86400
 cutoff = int(datetime(2026, 10, 18, tzinfo=timezone.utc).timestamp())
 newest = {"MA": cutoff + 3 * day, "US": cutoff - 90 * day}
