@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC2988",
+    "legislative_session": "2027",
+    "subject": [
+      "Energy",
+      "Environmental Protection"
+    ],
+    "title": "Generally revise data center permitting laws"
+  },
+  "id": "LC2988",
+  "log": {
+    "action": {
+      "description": "(LC) Drafter Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-07T03:22:55+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC2988"
+        }
+      ]
+    },
+    "bill_id": "LC2988"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC2988/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC2988/action_logs.jsonl#20261207T032255Z_lc_drafter_assigned"
+  },
+  "timestamp": "20261207T032255Z",
+  "posted_text": "🏢 MT LC2988 — Generally revise data center permitting laws ...\n...",
+  "posted_link": "https://leg.mt.gov/",
+  "posted_url": "https://x.com/i/web/status/2130302204557095155"
+}

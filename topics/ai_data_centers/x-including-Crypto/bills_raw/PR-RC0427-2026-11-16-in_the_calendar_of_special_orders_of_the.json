@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "RC0427",
+    "legislative_session": "2025-2028",
+    "title": "Para ordenar a la Comisión de Gobierno de la Cámara de Representantes de Puerto Rico realizar una investigación exhaustiva sobre la extensión e implementación en Puerto Rico de la legislación federal “Guiding and Establishing National Innovation for U.S. Stablecoins Act of 2025”, S. 1582, 119th Cong. (2025) (conocido como GENIUS Act of 2025); los parámetros regulatorios y de supervisión de los stablecoins respaldados por activos de alta calidad, como bonos y notas del Tesoro de los Estados Unidos; el rol de la Oficina del Comisionado de Instituciones Financieras en dicho marco; y para otros fines relacionados."
+  },
+  "id": "RC0427",
+  "log": {
+    "action": {
+      "description": "En el Calendario de Ordenes Especiales de la Cámara",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-16T04:00:00+00:00",
+      "session_id": "2025-2028",
+      "sources": [
+        {
+          "url": "https://sutra.oslpr.org/medidas/158350"
+        }
+      ]
+    },
+    "bill_id": "RC0427"
+  },
+  "sources": {
+    "bill": "pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0427/metadata.json",
+    "log": "pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/RC0427/action_logs.jsonl#20261116T040000Z_en_el_calendario_de_ordenes_especiales_de_la_cámara"
+  },
+  "timestamp": "20261116T040000Z",
+  "posted_text": "🪙 PR RC0427 — Puerto Rico to Investigate Stablecoins\n\nPuerto Rico is launching a probe into how the federal GENIUS Act – also known as S. 1582 – is being carried out on the island. The investigation will focus on stablecoins backed by U.S. Treasury assets, the role of the local financial regulator, and the overall implementation of the federal law. ...\n...",
+  "posted_link": "https://sutra.oslpr.org/medidas/158350",
+  "posted_url": "https://x.com/i/web/status/2130300907644678284"
+}
