@@ -49,6 +49,28 @@ check("an old index means everything", a.plan(old, TODAY, 45), (None, []))
 check("a malformed index means everything", a.plan({"repos": {}}, TODAY, 45), (None, []))
 check("an empty index means everything", a.plan({}, TODAY, 45), (None, []))
 
+built = a.parse_time("2026-12-07T05:45:30Z")
+repos = {
+    "de": {"repo": "govbot-history/de-legislation-data", "sessions": {"153": "govbot-data/de-153"}},
+    "ia": {"repo": "govbot-history/ia-legislation-data", "sessions": {"2025": "govbot-data/ia-2025-2026"}},
+    "ok": {"repo": "govbot-history/ok-legislation-data", "sessions": {"2025": "govbot-archive/ok-2025"}},
+    "vi": {"repo": "govbot-history/vi-legislation-data"},
+}
+pushed_after_index = {                                       # what GitHub's lists return
+    "govbot-data": ["govbot-data/de-153", "govbot-data/xx-2027"],  # de: changed after the index
+    "govbot-history": [],                                    # ia stays quiet
+}
+seen = []
+def lister(org, since):
+    seen.append(org)
+    return pushed_after_index[org]
+check("a quiet state pushed after the index is downloaded",
+      a.changed_since_index(["de", "ia", "ok"], repos, built, lister), ["de"])
+check("one listing per data account, never the archives", sorted(seen), ["govbot-data", "govbot-history"])
+check("GitHub unreadable: every quiet state is downloaded",
+      a.changed_since_index(["de", "ia"], repos, built, lambda org, since: None), ["de", "ia"])
+check("no quiet states, no lookups", a.changed_since_index([], repos, built, lister), [])
+
 day = 86400
 cutoff = int(datetime(2026, 10, 18, tzinfo=timezone.utc).timestamp())
 newest = {"MA": cutoff + 3 * day, "US": cutoff - 90 * day}
