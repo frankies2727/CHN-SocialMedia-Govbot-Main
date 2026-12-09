@@ -1,0 +1,46 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HJR 83",
+    "legislative_session": "90R",
+    "subject": [
+      "Congress (I0085)",
+      "EDUCATION, STATE BOARD OF (V0086)",
+      "Governor (I0375)",
+      "LEGISLATIVE REDISTRICTING BOARD (V0033)",
+      "Legislature (I0520)",
+      "REDISTRICTING COMMISSION, TEXAS (V0201)",
+      "Redistricting (I0645)",
+      "Resolutions--Constitutional Amendments (I0661)",
+      "State Agencies, Boards & Commissions--Newly Proposed (I0773)"
+    ],
+    "title": "Proposing a constitutional amendment establishing the Texas Redistricting Commission to redistrict the Texas Legislature, Texas congressional districts, and State Board of Education districts and revising procedures for redistricting."
+  },
+  "id": "HJR 83",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-02",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_joint_resolutions/HJR00001_HJR00099/HJR 83.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR83"
+        }
+      ]
+    },
+    "bill_id": "HJR 83"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HJR83/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HJR83/action_logs.jsonl#20261202T000000Z_filed"
+  },
+  "timestamp": "20261202T000000Z"
+}

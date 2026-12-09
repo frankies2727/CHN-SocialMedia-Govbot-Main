@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "PR26-0841",
+    "legislative_session": "26",
+    "title": "Collective Bargaining Agreement between the Public Service Commission and the American Federation of Government Employees, Local 1403, Compensation Unit 34 Approval Resolution of 2026"
+  },
+  "id": "PR26-0841",
+  "log": {
+    "action": {
+      "description": "Notice of Intent to Act on PR26-0841 Published in the District of Columbia Register",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-27T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/PR26-0841"
+        }
+      ]
+    },
+    "bill_id": "PR26-0841"
+  },
+  "sources": {
+    "bill": "dc-legislation/country:us/state:dc/sessions/26/bills/PR26-0841/metadata.json",
+    "log": "dc-legislation/country:us/state:dc/sessions/26/bills/PR26-0841/action_logs.jsonl#20261127T050000Z_notice_of_intent_to_act_on_pr260841_published_in_the_district_of_columbia_register"
+  },
+  "timestamp": "20261127T050000Z"
+}

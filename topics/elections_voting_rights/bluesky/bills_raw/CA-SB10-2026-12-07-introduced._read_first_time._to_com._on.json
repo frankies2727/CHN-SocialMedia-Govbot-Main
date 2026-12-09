@@ -1,0 +1,52 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Existing law requires an elections official, beginning no later than the Thursday following an election, to post updated election results on their internet website at least two times by the following Thursday and at least twice a week thereafter until publication of the certified statement of results or until the only ballots left to count are vote by mail ballots for which a voter has the opportunity either to verify or provide their signature.\n\nThis bill would instead require an elections official to post updated election results on the Thursday following the election, at least two additional times by the following Thursday, and at least three times a week thereafter, until publication of the certified statement of results or until the only ballots left to count are vote by mail ballots for which a voter has the opportunity either to verify or provide their signature. By increasing the duties on local elections officials, this bill would impose a state-mandated local program.\n\nWith certain exceptions, it is a felony for a person in possession of a firearm, peace officer, private guard, or security personnel, or any person wearing the uniform of a peace officer, guard, or security personnel, to be stationed in the immediate vicinity of a polling place. It is also a felony for a person to hire or arrange for such a person to be stationed in the immediate vicinity of a polling place.\n\nThis bill would also make it a felony for a person wearing body armor or a facial covering, as defined, to be stationed in the immediate vicinity of a polling place and for another person to hire or arrange for a person wearing body armor or a facial covering to be stationed in the immediate vicinity of a polling place. By creating new crimes, this bill would impose a state-mandated local program.\n\nThe California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.\n\nThis bill would provide that with regard to certain mandates no reimbursement is required by this act for a specified reason.\n\nWith regard to any other mandates, this bill would provide that, if the Commission on State Mandates determines that the bill contains costs so mandated by the state, reimbursement for those costs shall be made pursuant to the statutory provisions noted above.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB10",
+    "legislative_session": "20272028",
+    "subject": [
+      "Elections",
+      "pollingplaces",
+      "reportingelectionresults"
+    ],
+    "title": "Elections: reporting election results: polling places."
+  },
+  "id": "SB10",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-07",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Rules",
+          "organization_id": "~{\"name\": \"Rules\"}"
+        }
+      ],
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB10"
+        }
+      ]
+    },
+    "bill_id": "SB10"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB10/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB10/action_logs.jsonl#20261207T000000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261207T000000Z"
+}
