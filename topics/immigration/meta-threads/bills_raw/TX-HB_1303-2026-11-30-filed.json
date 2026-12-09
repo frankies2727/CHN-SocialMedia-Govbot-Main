@@ -1,0 +1,44 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1303",
+    "legislative_session": "90R",
+    "subject": [
+      "Aliens (I0032)",
+      "IMMIGRATION LAW (S0674)",
+      "Law Enforcement (I0510)",
+      "Religion (I0646)"
+    ],
+    "title": "Relating to the assistance or cooperation of campus police departments, certain local governmental entities, and personnel of places of worship with federal immigration officers at a place of worship."
+  },
+  "id": "HB 1303",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-30",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01300_HB01399/HB 1303.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1303"
+        }
+      ]
+    },
+    "bill_id": "HB 1303"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1303/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1303/action_logs.jsonl#20261130T000000Z_filed"
+  },
+  "timestamp": "20261130T000000Z",
+  "posted_text": "👮 Immigration\nTX HB 1303 — Texas Bill Would Let Police & Faith Groups Aid Immigration Raids\n\nTexas could allow campus police, local government agencies, and people working at places of worship to assist federal immigration officers when entering a place of worship. Currently, local entities can't help without a warrant, but this bill would change that. It would also allow place of worship personnel to prevent federal immigration officers from entering without a warrant. ...\n...",
+  "posted_link": "https://capitol.texas.gov/",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DgtUKPamVFY"
+}

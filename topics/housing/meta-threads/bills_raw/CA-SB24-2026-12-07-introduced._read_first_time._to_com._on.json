@@ -1,0 +1,53 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Existing law generally provides for services for individuals experiencing homelessness, including the Homeless Emergency Aid program, which provides localities with one-time flexible block grant funds to address their immediate homelessness challenges, the Emergency Housing and Assistance Program, which provides moneys for the provision of shelter to homeless persons, and authorization for a county to establish a homeless adult and family multidisciplinary personnel team with the goal of facilitating the expedited identification, assessment, and linkage of homeless individuals to housing and supportive services within that county.\n\nThis bill would establish the State Action for Facilitation on Encampments (SAFE) Task Force. The bill would specify agencies and departments to provide appropriate support to the task force.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB24",
+    "legislative_session": "20272028",
+    "subject": [
+      "StateActionforFacilitationonEncampments(SAFE)TaskForce"
+    ],
+    "title": "State Action for Facilitation on Encampments (SAFE) Task Force."
+  },
+  "id": "SB24",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-07",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Rules",
+          "organization_id": "~{\"name\": \"Rules\"}"
+        }
+      ],
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB24"
+        }
+      ]
+    },
+    "bill_id": "SB24"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB24/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB24/action_logs.jsonl#20261207T000000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261207T000000Z",
+  "posted_text": "🏚️ Housing\nCA SB24 — California Creates Task Force to Tackle Homeless Encampments\n\nCalifornia is launching a new task force to address the issue of homeless encampments. The State Action for Facilitation on Encampements (SAFE) Task Force will receive support from specific agencies and departments within the state government. ...\n...",
+  "posted_link": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB24",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DgtTys3mbVo"
+}
