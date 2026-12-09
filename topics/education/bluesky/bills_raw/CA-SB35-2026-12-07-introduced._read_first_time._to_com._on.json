@@ -1,0 +1,52 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Existing law establishes the University of California Kern County Medical Education Endowment Fund. Upon appropriation by the Legislature, existing law requires moneys in the endowment fund to be allocated to the University of California to support the annual operating costs for the development, operation, and maintenance of a branch campus of an existing University of California School of Medicine in the County of Kern, and to conduct a feasibility study related to that campus.\n\nThis bill would require the University of California, on or before January 1, 2029, to complete a feasibility study, and reasonably attempt to consult with local stakeholders, to determine the steps necessary to establish a branch campus of an existing University of California medical school in the County of Kern, and to submit the feasibility study, including detailed findings, recommendations, and an implementation timeline, to the Governor and the Legislature, as provided. The bill would require the feasibility study to include a comprehensive analysis of the requirements, challenges, and opportunities related to establishing a branch campus of an existing University of California medical school in the County of Kern, as provided.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB35",
+    "legislative_session": "20272028",
+    "subject": [
+      "UniversityofCalifornia",
+      "branchcampusofaschoolofmedicineintheCountyofKern",
+      "feasibilitystudy"
+    ],
+    "title": "University of California: branch campus of a school of medicine in the County of Kern: feasibility study."
+  },
+  "id": "SB35",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-07",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Rules",
+          "organization_id": "~{\"name\": \"Rules\"}"
+        }
+      ],
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB35"
+        }
+      ]
+    },
+    "bill_id": "SB35"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB35/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB35/action_logs.jsonl#20261207T000000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261207T000000Z"
+}

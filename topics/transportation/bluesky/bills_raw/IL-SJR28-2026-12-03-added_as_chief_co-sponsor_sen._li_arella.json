@@ -1,0 +1,29 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SJR28",
+    "legislative_session": "104th",
+    "title": "SHERIFF ROGER SCOTT HIGHWAY"
+  },
+  "id": "SJR28",
+  "log": {
+    "action": {
+      "description": "Added as Chief Co-Sponsor Sen. Li Arellano, Jr.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-03",
+      "session_id": "104th",
+      "sources": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus?DocNum=28&GAID=18&DocTypeID=SJR&LegId=163458&SessionID=114"
+        }
+      ]
+    },
+    "bill_id": "SJR28"
+  },
+  "sources": {
+    "bill": "il-104th/country:us/state:il/sessions/104th/bills/SJR28/metadata.json",
+    "log": "il-104th/country:us/state:il/sessions/104th/bills/SJR28/action_logs.jsonl#20261203T000000Z_added_as_chief_cosponsor_sen_li_arellano_jr"
+  },
+  "timestamp": "20261203T000000Z"
+}

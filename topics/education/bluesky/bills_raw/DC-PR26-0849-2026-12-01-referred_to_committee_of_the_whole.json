@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "PR26-0849",
+    "legislative_session": "26",
+    "title": "Public Charter School Board Michelle Yan Confirmation Resolution of 2026"
+  },
+  "id": "PR26-0849",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to Committee of the Whole",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-01T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/PR26-0849"
+        }
+      ]
+    },
+    "bill_id": "PR26-0849"
+  },
+  "sources": {
+    "bill": "dc-legislation/country:us/state:dc/sessions/26/bills/PR26-0849/metadata.json",
+    "log": "dc-legislation/country:us/state:dc/sessions/26/bills/PR26-0849/action_logs.jsonl#20261201T050000Z_referred_to_committee_of_the_whole"
+  },
+  "timestamp": "20261201T050000Z"
+}

@@ -1,0 +1,52 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To amend sections 4507.11, 4508.02, and 4511.522 of the Revised Code regarding electric bicycle operation, education, and traffic safety.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 948",
+    "legislative_session": "136",
+    "subject": [
+      "Highways, Roads, and Bridges",
+      "Public Safety",
+      "Transportation"
+    ],
+    "title": "Regards electric bicycle operation, education, and traffic safety"
+  },
+  "id": "HB 948",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Introduced",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-07T05:00:00+00:00",
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb948"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb948/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb948/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb948/"
+        }
+      ]
+    },
+    "bill_id": "HB 948"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/HB948/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/HB948/action_logs.jsonl#20261207T050000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261207T050000Z"
+}

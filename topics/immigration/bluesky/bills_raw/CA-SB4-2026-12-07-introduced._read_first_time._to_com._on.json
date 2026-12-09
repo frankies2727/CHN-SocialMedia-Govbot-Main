@@ -1,0 +1,52 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Existing law establishes the Medi-Cal program, which is administered by the State Department of Health Care Services and under which qualified low-income individuals receive health care services. The Medi-Cal program is, in part, governed and funded by federal Medicaid program provisions. Existing law sets a schedule of benefits that are covered by the Medi-Cal program.\n\nThe federal Medicaid program prohibits payment to a state for medical assistance furnished to an alien who is not lawfully admitted for permanent residence or otherwise permanently residing in the United States under color of law. Existing state law extends Medi-Cal eligibility for the full scope of Medi-Cal benefits to individuals who do not have satisfactory immigration status if they are otherwise eligible for those benefits, with the exception of specified dental benefits for individuals who are 19 years of age or older. Existing law makes an individual who is 19 years of age or older, who does not have satisfactory immigration status, and who applies for Medi-Cal on or after January 1, 2026, or loses eligibility for full-scope Medi-Cal on or after January 1, 2026, eligible only for pregnancy-related services and emergency medical treatment. Existing law, beginning no sooner than July 1, 2027, as specified, requires individuals who do not have satisfactory immigration status, who are not pregnant, and who are 19 to 59 years of age, inclusive, to pay a monthly premium of $30, subject to certain exceptions.\n\nThis bill would instead make an individual who is 19 years of age or older, who does not have satisfactory immigration status, eligible for the full scope of Medi-Cal benefits subject to certain limitations, such as the payment of premiums and certain dental benefits.\n\nBecause counties are required to make Medi-Cal eligibility determinations and this bill would alter Medi-Cal eligibility, the bill would impose a state-mandated local program.\n\nThe California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.\n\nThis bill would provide that, if the Commission on State Mandates determines that the bill contains costs mandated by the state, reimbursement for those costs shall be made pursuant to the statutory provisions noted above.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB4",
+    "legislative_session": "20272028",
+    "subject": [
+      "Medi-Cal",
+      "eligibility",
+      "immigrationstatus"
+    ],
+    "title": "Medi-Cal: eligibility: immigration status."
+  },
+  "id": "SB4",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-07",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Rules",
+          "organization_id": "~{\"name\": \"Rules\"}"
+        }
+      ],
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB4"
+        }
+      ]
+    },
+    "bill_id": "SB4"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB4/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB4/action_logs.jsonl#20261207T000000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261207T000000Z"
+}

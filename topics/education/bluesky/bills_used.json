@@ -44,6 +44,8 @@
     "CA|AB2726|2026-06-11|In Assembly. Ordered to Engrossing and E",
     "CA|AB302|2026-09-10",
     "CA|AB302|2026-09-10|Approved by the Governor.",
+    "CA|SB35|2026-12-07",
+    "CA|SB35|2026-12-07|Introduced. Read first time. To Com. on ",
     "CA|SCR128|2026-05-14|In Senate. Ordered to engrossing and enr",
     "CA|SCR128|2026-05-14|Read. Adopted. Ordered to the Senate.",
     "CA|SCR128|2026-05-21|Chaptered by Secretary of State. Res. Ch",
@@ -51,6 +53,8 @@
     "CO|SJR 020|2026-04-09|Senate Third Reading Passed - No Amendme",
     "CO|SR 003|2026-02-25|Senate Third Reading Laid Over to 03/02/",
     "CO|SR 008|2026-04-27|Senate Third Reading Laid Over to 05/05/",
+    "DC|PR26-0849|2026-12-01",
+    "DC|PR26-0849|2026-12-01|Referred to Committee of the Whole",
     "DE|HB 12|2026-03-18|Reported Out of Committee (Education) in",
     "DE|HB 178|2026-03-19|Stricken in House",
     "DE|HB 223|2026-03-18|Reported Out of Committee (Health & Huma",
@@ -443,7 +447,7 @@
     "|HR 9606|2026-07-09",
     "|HR 9606|2026-07-09|Referred to the House Committee on Educa"
   ],
-  "last_run": "2026-12-07T15:05:36.277322+00:00",
+  "last_run": "2026-12-09T14:38:50.181742+00:00",
   "state_last_posted": {
     "HI": "2026-05-16T02:57:07.992280+00:00",
     "NH": "2026-09-28T21:00:34.516919+00:00",
@@ -458,7 +462,7 @@
     "MS": "2026-06-16T11:55:49.830816+00:00",
     "DE": "2026-09-30T19:23:27.629364+00:00",
     "IA": "2026-06-20T09:59:38.102144+00:00",
-    "CA": "2026-10-21T18:51:29.546594+00:00",
+    "CA": "2026-12-09T14:33:21.651673+00:00",
     "NJ": "2026-11-18T21:56:56.009477+00:00",
     "WA": "2026-06-19T11:17:21.568835+00:00",
     "AL": "2026-06-17T11:34:31.742381+00:00",
@@ -483,6 +487,7 @@
     "NV": "2026-11-30T14:47:14.661291+00:00",
     "OK": "2026-12-02T14:42:12.787892+00:00",
     "AZ": "2026-12-07T14:48:35.778814+00:00",
-    "AR": "2026-12-07T14:48:35.778814+00:00"
+    "AR": "2026-12-07T14:48:35.778814+00:00",
+    "DC": "2026-12-09T14:33:21.651673+00:00"
   }
 }

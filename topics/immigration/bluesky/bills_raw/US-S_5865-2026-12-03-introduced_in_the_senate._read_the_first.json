@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S 5865",
+    "legislative_session": "119",
+    "title": "A bill to extend the authorization of the EB-5 Immigrant Investor Program, and for other purposes."
+  },
+  "id": "S 5865",
+  "log": {
+    "action": {
+      "description": "Introduced in the Senate. Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-03T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5865.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/senate-bill/5865"
+        }
+      ]
+    },
+    "bill_id": "S 5865"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/S5865/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/S5865/action_logs.jsonl#20261203T050000Z_introduced_in_the_senate_read_the_first_time_placed_on_senate_legislative_calendar_under_read_the_fi"
+  },
+  "timestamp": "20261203T050000Z"
+}
