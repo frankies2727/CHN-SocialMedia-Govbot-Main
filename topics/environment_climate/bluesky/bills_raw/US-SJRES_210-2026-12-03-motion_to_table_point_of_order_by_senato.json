@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SJRES 210",
+    "legislative_session": "119",
+    "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision\"."
+  },
+  "id": "SJRES 210",
+  "log": {
+    "action": {
+      "description": "Motion to table point of order by Senator Padilla that the motion to proceed to the measure is not entitled to expedited procedures under section 802 of the Congressional Review Act agreed to in Senate by Yea-Nay Vote. 52 - 45. Record Vote Number: 289.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-03T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sjres/BILLSTATUS-119sjres210.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/senate-joint-resolution/210"
+        }
+      ]
+    },
+    "bill_id": "SJRES 210"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/SJRES210/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/SJRES210/action_logs.jsonl#20261203T050000Z_motion_to_table_point_of_order_by_senator_padilla_that_the_motion_to_proceed_to_the_measure_is_not_e"
+  },
+  "timestamp": "20261203T050000Z"
+}
