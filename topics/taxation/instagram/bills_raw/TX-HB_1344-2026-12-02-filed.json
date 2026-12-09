@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1344",
+    "legislative_session": "90R",
+    "subject": [
+      "Housing--Finance (I0407)",
+      "Taxation--Property-Appraisals & Appraisal Districts (I0792)",
+      "Taxation--Property-Exemptions (I0793)"
+    ],
+    "title": "Relating to the continued ad valorem tax exemption of certain multifamily residential developments owned or controlled by housing finance corporations."
+  },
+  "id": "HB 1344",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-02",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01300_HB01399/HB 1344.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1344"
+        }
+      ]
+    },
+    "bill_id": "HB 1344"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1344/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1344/action_logs.jsonl#20261202T000000Z_filed"
+  },
+  "timestamp": "20261202T000000Z",
+  "posted_text": "💰 TX HB 1344 — Texas Keeps Tax Breaks for Housing Projects\n\nTexas will continue to shield certain apartment buildings owned by housing finance corporations from property taxes.\n\nThis means that developments held under agreements with these corporations – like deeds, leases, or loan documents – will remain exempt from ad valorem taxes, even after a change in state law in 2025.\n\nThis protection will last for the entire duration of the original agreement.\n\nIf a new law changes the rules, the exemption will continue until the agreement ends, and the housing finance corporation can get a refund of any taxes paid during the period when the exemption was temporarily suspended.\n\nDec. 2, 2026: Filed.\n\n🔗 Read the full bill: https://capitol.texas.gov/\n\n#Taxation #Texas #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://capitol.texas.gov/",
+  "posted_url": "https://www.instagram.com/p/DgvL-9kIE4k/"
+}

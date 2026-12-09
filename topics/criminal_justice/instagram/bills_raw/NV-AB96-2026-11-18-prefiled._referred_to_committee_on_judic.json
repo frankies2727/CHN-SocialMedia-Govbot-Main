@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "AB96",
+    "legislative_session": "84",
+    "title": "Revises provisions relating to domestic violence. (BDR 3-604)"
+  },
+  "id": "AB96",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "referral-committee"
+      ],
+      "description": "Prefiled. Referred to Committee on Judiciary. To printer.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-18T08:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Judiciary",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13286/Overview"
+        }
+      ]
+    },
+    "bill_id": "AB96"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/AB96/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/AB96/action_logs.jsonl#20261118T080000Z.classification.introduction.lower"
+  },
+  "timestamp": "20261118T080000Z",
+  "posted_text": "⚖️ NV AB96 — Nevada Courts Get New Tools for Domestic Violence Orders\n\nNevada is updating its rules for temporary and extended orders against domestic violence.\n\nNow, if a court denies an order, it *must* explain why in writing.\n\nIf someone isn't served with a temporary order through usual channels, the court can schedule a second hearing within 90 days.\n\nIf they still don't appear, a third hearing is possible.\n\nThe court can also transmit a copy of the order to law enforcement.\n\nImportantly, the law allows for a temporary order to be delivered electronically to a suspect in custody, and clarifies how service must be attempted – including leaving a notice at the suspect’s last known address with specific instructions for contact.\n\nNov. 18, 2026: Prefiled. Referred to Committee on Judiciary. To printer.\n\n🔗 Read the full bill: https://www.leg.state.nv.us/\n\n#CriminalJusticePolicing #Nevada #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://www.leg.state.nv.us/",
+  "posted_url": "https://www.instagram.com/p/DgvOHLFICVv/"
+}
