@@ -1,0 +1,33 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC3022",
+    "legislative_session": "2027",
+    "subject": [
+      "Abortion",
+      "State Finance"
+    ],
+    "title": "Establish defund planned parenthood act"
+  },
+  "id": "LC3022",
+  "log": {
+    "action": {
+      "description": "(LC) Drafter Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-07T03:41:19+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC3022"
+        }
+      ]
+    },
+    "bill_id": "LC3022"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC3022/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC3022/action_logs.jsonl#20261207T034119Z_lc_drafter_assigned"
+  },
+  "timestamp": "20261207T034119Z"
+}
