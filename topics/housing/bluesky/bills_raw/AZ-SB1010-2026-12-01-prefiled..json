@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB1010",
+    "legislative_session": "58th-1st-regular",
+    "title": "HOA voting; elections; ballot measures"
+  },
+  "id": "SB1010",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Prefiled.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-01",
+      "session_id": "58th-1st-regular",
+      "sources": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/BillOverview/85784?SessionId=131"
+        }
+      ]
+    },
+    "bill_id": "SB1010"
+  },
+  "sources": {
+    "bill": "az-58th-1st-regular/country:us/state:az/sessions/58th-1st-regular/bills/SB1010/metadata.json",
+    "log": "az-58th-1st-regular/country:us/state:az/sessions/58th-1st-regular/bills/SB1010/action_logs.jsonl#20261201T000000Z_prefiled"
+  },
+  "timestamp": "20261201T000000Z"
+}

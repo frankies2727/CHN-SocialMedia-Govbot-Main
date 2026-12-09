@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HR 11221",
+    "legislative_session": "119",
+    "title": "Federal Law Enforcement Information Sharing Act"
+  },
+  "id": "HR 11221",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "Referred to the House Committee on the Judiciary.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-03T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11221.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/house-bill/11221"
+        }
+      ]
+    },
+    "bill_id": "HR 11221"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/HR11221/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/HR11221/action_logs.jsonl#20261203T050000Z_referred_to_the_house_committee_on_the_judiciary"
+  },
+  "timestamp": "20261203T050000Z"
+}
