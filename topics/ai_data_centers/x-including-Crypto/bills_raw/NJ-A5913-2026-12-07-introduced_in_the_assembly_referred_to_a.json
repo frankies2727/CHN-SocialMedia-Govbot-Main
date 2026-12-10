@@ -1,0 +1,44 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "A5913",
+    "legislative_session": "222",
+    "subject": [
+      "CRIM PROCED",
+      "CRIMES",
+      "SCI AND TECH"
+    ],
+    "title": "Extends crime of identity theft to include fraudulent impersonation or false depiction by means of artificial intelligence or deepfake technology."
+  },
+  "id": "A5913",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "referral-committee"
+      ],
+      "description": "Introduced in the Assembly, Referred to Assembly Judiciary Committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-07T05:00:00+00:00",
+      "session_id": "222",
+      "sources": [
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/A5913"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/leg-databases/"
+        }
+      ]
+    },
+    "bill_id": "A5913"
+  },
+  "sources": {
+    "bill": "nj-legislation/country:us/state:nj/sessions/222/bills/A5913/metadata.json",
+    "log": "nj-legislation/country:us/state:nj/sessions/222/bills/A5913/action_logs.jsonl#20261207T050000Z.classification.introduction.lower"
+  },
+  "timestamp": "20261207T050000Z",
+  "posted_text": "🧠 NJ A5913 — NJ Could Now Criminalize Deepfake Impersonation\n\nNew Jersey is adding a new layer to identity theft: deepfakes. If someone creates a fake video or audio to impersonate you, or falsely depicts you using AI, it could be a crime. The severity depends on how many people are affected – one victim is a fourth-degree offense with a potential sentence of up to 18 months in jail and a $10,000 fine. ...\n...",
+  "posted_link": "https://www.njleg.state.nj.us/bill-search/2026/A5913",
+  "posted_url": "https://x.com/i/web/status/2131030530569236930"
+}
