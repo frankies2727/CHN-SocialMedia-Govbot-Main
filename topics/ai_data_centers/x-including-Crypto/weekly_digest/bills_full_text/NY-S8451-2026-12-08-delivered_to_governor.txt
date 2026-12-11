@@ -1,0 +1,95 @@
+AN ACT to amend the general business law, in relation to enacting the
+"New York fundamental artificial intelligence requirements in (FAIR)
+news act"
+The People of the State of New York, represented in Senate and Assem-
+bly, do enact as follows:
+Section 1. Short title. This act shall be known and may be cited as
+the "New York fundamental artificial intelligence requirements in (FAIR)
+news act".
+§ 2. The general business law is amended by adding a new article 48 to
+read as follows:
+ARTICLE 48
+ARTIFICIAL INTELLIGENCE IN NEWS MEDIA
+Section 1800. Legislative intent.
+1801. Definitions.
+1802. Transparency requirements.
+§ 1800. Legislative intent. The legislature hereby finds that:
+1. New York is the center of the American news industry and journal-
+ists are a key part of the state's workforce.
+2. Artificial intelligence can quickly generate articles, summaries,
+news scripts, audio/visual and other media content that may seem profes-
+sionally done to a lay observer. However, there is ample evidence that
+content created by generative artificial intelligence: (a) contains
+false or misleading content; and (b) plagiarizes by deriving its content
+from original source material without permission or proper citation.
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD13419-02-6
+
+S. 8451--A 2
+These failures are a disservice to the public who relies on the news for
+accurate information about the world.
+3. As such, the government has a strong interest in the preservation
+of human news work. There is an urgent need to prevent news companies
+from using artificial intelligence at the expense of both the broader
+public and of news workers, including human reporters, editors, news
+writers, directors, producers, voice actors, graphic designers and other
+newsroom professionals.
+4. It is therefore the intent of the legislature to establish clear,
+meaningful protections for both journalists and the broader public to
+ensure that the integrity of the news and its workforce are safeguarded.
+§ 1801. Definitions. For the purposes of this article, the following
+terms shall have the following meanings:
+1. "Artificial intelligence", "artificial intelligence technology", or
+"AI" means a machine-based system that can, for a given set of human-de-
+fined objectives, make predictions, recommendations, or decisions influ-
+encing real or virtual environments, and that uses machine- and human-
+based inputs to perceive real and virtual environments, abstract such
+perceptions into models through analysis in an automated manner, and use
+model inference to formulate options for information or action.
+2. "Automated employment decision-making tool" shall mean any software
+that uses algorithms, computational models, or artificial intelligence
+techniques, or a combination thereof, to materially automate or replace
+human decision-making regarding employment, including but not limited to
+wages and other compensation, hiring, selection for recruitment, disci-
+pline, promotion, and termination. "Automated employment decision-making
+tool" shall not include any software used primarily for basic computer-
+ized processes, such as calculators, spellcheck tools, autocorrect func-
+tions, spreadsheets, electronic communications, or any tool that relates
+only to internal management affairs such as ordering office supplies or
+processing payments, and that do not materially affect the rights,
+liberties, benefits, safety or welfare of any individual within the
+state.
+3. "Generative artificial intelligence" means a class of artificial
+intelligence models that are self-supervised and emulate the structure
+and characteristics of input data to generate derived synthetic content,
+including, but not limited to, images, videos, audio, text, and other
+digital content.
+4. "News media" shall mean any publication or programming, regardless
+of the medium or method of distribution, that provides news, weather,
+traffic, sports, or entertainment reports or programming. This includes
+but is not limited to newspapers, magazines, journals, periodicals,
+websites, newsletters, television or cable programming, radio or podcast
+programming, and internet or satellite-based content.
+§ 1802. Transparency requirements. Any news media content published,
+broadcast, or otherwise disseminated or accessible within the state of
+New York, which was substantially composed, authored, or otherwise
+created through the use of generative artificial intelligence shall
+conspicuously imprint on the top of the page, webpage, image, graphic,
+video or other visual or audio/visual content, or verbally orate at the
+onset of audio content, that such content was substantially created by
+generative artificial intelligence. If the content is eligible for copy-
+right registration such disclosure requirement shall not apply.
+§ 3. Severability clause. If any clause, sentence, paragraph, subdivi-
+sion or section of this act shall be adjudged by any court of competent
+jurisdiction to be invalid, such judgment shall not affect, impair, or
+
+S. 8451--A 3
+invalidate the remainder thereof, but shall be confined in its operation
+to the clause, sentence, paragraph, subdivision or section thereof
+directly involved in the controversy in which such judgment shall have
+been rendered. It is hereby declared to be the intent of the legislature
+that this act would have been enacted even if such invalid provisions
+had not been included herein.
+§ 4. This act shall take effect on the sixtieth day after it shall
+have become a law.

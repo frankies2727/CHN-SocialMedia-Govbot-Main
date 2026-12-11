@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Requires synthetic content creations system providers to include provenance data on synthetic content produced or modified by a synthetic content creations system that such provider makes available."
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S6954",
+    "legislative_session": "2025-2026",
+    "title": "Requires synthetic content creations system providers to include provenance data on certain content made available by the provider"
+  },
+  "id": "S6954",
+  "log": {
+    "action": {
+      "classifications": [
+        "executive-receipt"
+      ],
+      "description": "DELIVERED TO GOVERNOR",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-08",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S6954?summary=&detail="
+        },
+        {
+          "url": "http://www.nysenate.gov/legislation/bills/2025/S6954"
+        },
+        {
+          "url": "https://nyassembly.gov/leg/?bn=S06954&term=2025"
+        }
+      ]
+    },
+    "bill_id": "S6954"
+  },
+  "sources": {
+    "bill": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/S6954/metadata.json",
+    "log": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/S6954/action_logs.jsonl#20261208T000000Z.classification.executive-receipt.upper"
+  },
+  "timestamp": "20261208T000000Z"
+}

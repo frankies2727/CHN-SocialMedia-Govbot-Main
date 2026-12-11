@@ -1,0 +1,51 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Existing law, the Transparency in Frontier Artificial Intelligence Act, among other things related to the safety of artificial intelligence models, requires a developer, as defined, to clearly and conspicuously publish on its internet website a frontier AI framework, including cybersecurity practices to secure unreleased model weights from unauthorized modification or transfer by internal or external parties. Existing law prohibits a frontier developer from making, adopting, enforcing, or entering into a rule, regulation, policy, or contract that prevents a covered employee from disclosing, or retaliates against a covered employee for disclosing, information to the Attorney General, a federal authority, a person with authority over the covered employee, or another covered employee who has authority to investigate, discover, or correct the reported issue, if the covered employee has reasonable cause to believe that the information discloses that the frontier developer's activities pose a specific and substantial danger to the public health or safety resulting from a catastrophic risk or that the frontier developer has violated the Transparency in Frontier Artificial Intelligence Act. Existing law defines \"covered employee\" for this purpose to mean an employee responsible for assessing, managing, or addressing risk of critical safety incidents. Existing law defines \"critical safety incident\" to include, among other incidents, loss of control of a foundation model causing death or bodily injury.\n\nThis bill would expand the scope of the above-described employment protections for disclosures. Specifically, the bill would expand the definition of covered employee to include an employee, contractor, subcontractor, and an independent evaluator of a frontier developer with access to information concerning activities by the frontier developer that pose a catastrophic risk or other substantial danger to public health or safety. The bill would expand the definition of \"critical safety incident\" to include loss of control of a foundation model, regardless of whether or not it causes death or bodily injury. The bill would expand the entities to whom a covered employees disclosures are protected to include an independent verification organization, the Legislature, and the Office of Emergency Services. The bill would also expand the types of information that is protected to include information that discloses a critical safety incident involving a frontier model or unauthorized access to, or exfiltration of, model weights. The bill would prohibit a frontier developer from requiring a covered employee to obtain approval or provide advance notice before disclosing information. The bill would require a frontier developer to provide a covered employee with notice of the employee's rights if the developer requires the employee to sign a nondisclosure or confidentiality agreement, as specified.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB28",
+    "legislative_session": "20272028",
+    "subject": [
+      "Artificialintelligencemodels",
+      "whistleblowerprotections"
+    ],
+    "title": "Artificial intelligence models: whistleblower protections."
+  },
+  "id": "SB28",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-07",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Rules",
+          "organization_id": "~{\"name\": \"Rules\"}"
+        }
+      ],
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB28"
+        }
+      ]
+    },
+    "bill_id": "SB28"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB28/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB28/action_logs.jsonl#20261207T000000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261207T000000Z"
+}

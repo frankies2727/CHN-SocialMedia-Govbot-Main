@@ -1,0 +1,52 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "The California Consumer Privacy Act of 2018 (CCPA) grants to a consumer various rights with respect to personal information, as defined, that is collected by a business, as defined, including the right to direct a business that collects sensitive personal information about the consumer to limit its use of the consumer's sensitive personal information to that use which is necessary to perform the services or provide the goods reasonably expected by an average consumer who requests those goods or services, to perform certain other services, and as authorized by certain regulation. The California Privacy Rights Act of 2020, approved by the voters as Proposition 24 at the November 3, 2020, statewide general election, amended, added to, and reenacted the CCPA. The CCPA establishes the California Privacy Protection Agency (CPPA) and vests it with full administrative power, authority, and jurisdiction to implement and enforce the CCPA.\n\nThis bill would provide that a consumer has the right to not have their personal information used or transferred to train an artificial intelligence system, as defined. The bill would prohibit a business from using or transferring to a third party any personal information of a consumer to train an artificial intelligence system, unless the business obtains the consumer's consent for the business or third party to use the consumer's personal information and provides the consumer with a clear and conspicuous disclosure of how the business or third party will use the consumer's personal information, as provided. The bill would require the CPPA to make and prescribe reasonable rules and regulations as may be necessary to implement, administer, and enforce those provisions.\n\nThe California Privacy Rights Act of 2020 authorizes the Legislature to amend the act to further the purposes and intent of the act by a majority vote of both houses of the Legislature, as specified.\n\nThis bill would declare that its provisions further the purposes and intent of the California Privacy Rights Act of 2020.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB30",
+    "legislative_session": "20272028",
+    "subject": [
+      "Consumerprivacy",
+      "personalinformation",
+      "trainingartificialintelligencesystems"
+    ],
+    "title": "Consumer privacy: personal information: training artificial intelligence systems."
+  },
+  "id": "SB30",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-07",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Rules",
+          "organization_id": "~{\"name\": \"Rules\"}"
+        }
+      ],
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB30"
+        }
+      ]
+    },
+    "bill_id": "SB30"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB30/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB30/action_logs.jsonl#20261207T000000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261207T000000Z"
+}
