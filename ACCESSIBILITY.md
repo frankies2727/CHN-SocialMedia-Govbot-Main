@@ -28,7 +28,7 @@ We publish through each platform's own tools, so how a post reads also depends o
 If a post or the dashboard gets in your way, please tell us. You don't need to tell us anything about yourself or your disability, and you don't need to send a screenshot.
 
 - **Email:** [chn.govbot@gmail.com](mailto:chn.govbot@gmail.com)
-- **GitHub:** open an issue with the [Accessibility barrier](https://github.com/frankies2727/CHN-SocialMedia-Govbot-Main/issues/new?template=accessibility.md) template.
+- **GitHub:** open an issue with the [Accessibility barrier](https://github.com/frankies2727/govbot-social-media-trackers/issues/new?template=accessibility.md) template.
 
 It helps to say which account or post, and what got in the way.
 
